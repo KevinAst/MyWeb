@@ -1,4 +1,5 @@
 ## Questions and Answers
+{{book.divider_page}}
 
 {{book.CornerstoneChapel}} holds annual Q&A services _(Mid-Year and
 Year-End)_, where Pastor Gary _(joined by sons Tyler and Austin)_
@@ -46,6 +47,7 @@ The questions cataloged on this page begin in 2021 and continue forward.
 -->
 
 ### At a Glance
+{{book.divider_TOC}}
 
 - 2021 Q&A
   * [Year-End](#qa-2021-year-end)
@@ -63,9 +65,8 @@ The questions cataloged on this page begin in 2021 and continue forward.
   * [Mid-Year](#qa-2026-mid-year)
 
 
-{{book.SectionDivider}}
-
 ### Q&A 2021 (Year-End)
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -108,9 +109,8 @@ The questions cataloged on this page begin in 2021 and continue forward.
 1. [Recommended Resources]({{book.QAURL_2021_YE}}&t=01h30m03s)
 
 
-{{book.SectionDivider}}
-
 ### Q&A 2022 (Mid-Year)
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -239,9 +239,8 @@ The questions cataloged on this page begin in 2021 and continue forward.
 
 
 
-{{book.SectionDivider}}
-
 ### Q&A 2022 (Year-End)
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -295,9 +294,8 @@ The questions cataloged on this page begin in 2021 and continue forward.
 
 
 
-{{book.SectionDivider}}
-
 ### Q&A 2023 (Year-End)
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -346,9 +344,8 @@ The questions cataloged on this page begin in 2021 and continue forward.
 1. [More Resources]({{book.QAURL_2023_YE}}&t=01h57m41s)
 
 
-{{book.SectionDivider}}
-
 ### Q&A 2024 (Year-End)
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -441,9 +438,8 @@ The questions cataloged on this page begin in 2021 and continue forward.
 1. [Are There Still Demon Possessed People Today?]({{book.QAURL_2024_2YE}}&t=00h51m14s)
 
 
-{{book.SectionDivider}}
-
 ### Q&A 2025 (Mid-Year)
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -480,9 +476,8 @@ The questions cataloged on this page begin in 2021 and continue forward.
 1. [What Version Of The Bible Would You Recommend?]({{book.QAURL_2025_MID}}&t=00h46m08s)
 
 
-{{book.SectionDivider}}
-
 ### Q&A 2025 (Year-End)
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -539,9 +534,8 @@ The questions cataloged on this page begin in 2021 and continue forward.
 1. [What Is a Good Devotional Series?]({{book.QAURL_2025_YE}}&t=02h03m02s)
 
 
-{{book.SectionDivider}}
-
 ### Q&A 2026 (Mid-Year)
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

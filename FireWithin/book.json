@@ -35,8 +35,21 @@
   },
   "variables": { 
 
-    "SectionDivider":     "---",
-    "SectionDividerSWAP": "<hr style='height: 9px; background-color: #616a6b; border: none; width: 90%; margin: 20px auto; border-radius: 5px;'>",
+    "divider_page_REM":    "used on ALL page tops ... keep it more subtle",
+    "divider_page":        "<hr style='height:  8px; background-color: #616a6b; border: none; width:  10%; margin: 20px auto; border-radius: 5px;'>",
+
+    "divider_TOC_REM":     "used on ALL TOC ... not too outstanding (close to divider_page)",
+    "divider_TOC":         "<hr style='height:  8px; background-color: #616a6b; border: none; width:  20%; margin: 20px auto; border-radius: 5px;'>",
+
+    "divider_major_REM":   "major visual break ... mostly used on Sermon Series in Bible pages",
+    "divider_major":       "<hr style='height:  8px; background-color: #616a6b; border: none; width: 100%; margin: 20px auto; border-radius: 5px;'>",
+
+    "divider_minor_REM":   "minor visual break ... used in various sub-sections -and- Bible Overview sub-sections",
+    "divider_minor":       "<hr style='height:  8px; background-color: #616a6b; border: none; width:  50%; margin: 20px auto; border-radius: 5px;'>",
+
+    "divider_template_REM":                "Various Styles ... simply documentation, to be swapped in real entries (above)",
+    "divider_templateSwap_plainMarkDown":  "---",
+    "divider_templateSwap_fancyHTML":      "<hr style='height:  8px; background-color: #616a6b; border: none; width:  50%; margin: 20px auto; border-radius: 5px;'>",
 
     "FireWithin":         "[Fire Within](/intro.md)",
     "Welcome":            "[Welcome](/intro.md)",

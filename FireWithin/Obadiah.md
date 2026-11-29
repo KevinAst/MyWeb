@@ -1,4 +1,5 @@
 # M{ bibleLink(`oba.1@@Obadiah`) }M
+{{book.divider_page}}
 
 The book of Obadiah condemns the arrogance and pride of Edom, a
 brother nation to God’s chosen people, Israel. But Obadiah’s critique
@@ -9,12 +10,17 @@ Jesus, will be raised.
 ... _from {{book.SpokenGospel}}_
 
 ### At a Glance
+{{book.divider_TOC}}
 
 - [Obadiah Overview](#obadiah-overview)
+  * [NIV](#Obadiah_Overview_NIV)
+  * [Bible Project](#Obadiah_Overview_BP)
+  * [Spoken Gospel](#Obadiah_Overview_SG)
 - [2012 Obadiah Series (Mid Week)](#2012-obadiah-series-mid-week)
 - [2019 Obadiah Series (Sundays)](#2019-obadiah-series-sundays)
 
 ## Obadiah Overview
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -22,6 +28,7 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -48,6 +55,7 @@ P{ collapsibleSection({
   label:  'Bible Project Intro',
   initialExpansion: 'close',
 }) }P
+{{book.divider_minor}}
 
 **{{book.BibleProject}}**
 
@@ -66,6 +74,7 @@ P{ collapsibleSection({
   label:  'Spoken Gospel Intro',
   initialExpansion: 'close',
 }) }P
+{{book.divider_minor}}
 
 **{{book.SpokenGospel}}**
 M{ youTube(`9gR7F6L56C0`) }M
@@ -74,6 +83,7 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2012 Obadiah Series (Mid Week)
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -89,6 +99,7 @@ M{ sermonSeries({
 
 
 ## 2019 Obadiah Series (Sundays)
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

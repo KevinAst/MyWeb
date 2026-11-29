@@ -142,6 +142,8 @@ Release           | What                 | *When*
 - All {{book.BibleProject}} links now reference the site entry point.
 
 
+- Visually enhanced the sections of all pages with stylized horizontal dividers.
+
 - ?? Work-In-Progress: itemize MORE feature enhancements :-)
 
 

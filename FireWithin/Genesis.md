@@ -1,4 +1,5 @@
 # M{ bibleLink(`gen.1@@Genesis`) }M
+{{book.divider_page}}
 
 In the first part of Genesis _(1-11)_, we see that God creates a good
 world and commissions humans to rule it, but they choose rebellion
@@ -17,13 +18,19 @@ resurrection.
 ... _from {{book.SpokenGospel}}_
 
 ### At a Glance
+{{book.divider_TOC}}
 
 - [Genesis Overview](#genesis-overview)
+  * [NIV](#Genesis_Overview_NIV)
+  * [Bible Project](#Genesis_Overview_BP)
+  * [Spoken Gospel](#Genesis_Overview_SG)
+  * [Genealogy of Abraham](#Genesis_Overview_Abraham)
 - [2010 Genesis Series (Mid Week)](#2010-genesis-series-mid-week)
 - [2011 Genesis Series (Sundays)](#2011-genesis-series-sundays)
 
 
 ## Genesis Overview
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -31,6 +38,7 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -60,13 +68,13 @@ humanity and their place in his world through Israel.
 
 P{ collapsibleSectionEnd() }P
 
-
 <!-- *** Bible Project Intro ****************************** -->
 P{ collapsibleSection({
   id:     'Genesis_Overview_BP',
   label:  'Bible Project Intro',
   initialExpansion: 'close',
 }) }P
+{{book.divider_minor}}
 
 **{{book.BibleProject}}**
 
@@ -81,13 +89,13 @@ M{ youTube(`F4isSyennFo`) }M
 
 P{ collapsibleSectionEnd() }P
 
-
 <!-- *** Spoken Gospel Intro ****************************** -->
 P{ collapsibleSection({
   id:     'Genesis_Overview_SG',
   label:  'Spoken Gospel Intro',
   initialExpansion: 'close',
 }) }P
+{{book.divider_minor}}
 
 **{{book.SpokenGospel}}**
 
@@ -102,6 +110,7 @@ P{ collapsibleSection({
   label:  'Genealogy of Abraham',
   initialExpansion: 'open',
 }) }P
+{{book.divider_minor}}
 
 M{ zoomableImg(`GenealogyAbraham`) }M
 
@@ -110,6 +119,7 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2010 Genesis Series (Mid Week)
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -166,6 +176,7 @@ M{ sermonSeries({
 
 
 ## 2011 Genesis Series (Sundays)
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
