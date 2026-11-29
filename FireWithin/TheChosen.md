@@ -838,7 +838,17 @@ M{ sermonSeries({
 //?   studyGuide:         `https://www.bible.com/reading-plans/58733-the-chosen-bibleproject-season-5-reading-plan/day/1@@Devo-1`,
       date:               `11/22/2026`,
     },
-    { divider: `Episode 5 will be available on 11/29/2026`,},
+    {
+      id:                 `TC-S6-E5`, 
+      sermon:             `https://www.amazon.com/gp/video/detail/0FVIX6AGKOAR66E4M06HEBXV62?ref_=atv_plr_detail_play@@6:00am-7:00am`,
+//?   sermon:             `https://watch.thechosen.tv/video/184683621777@@Entry`,
+//?   extraSermonLink:    `https://watch.thechosen.tv/video/184683636503@@&#10022;RoundTable&#10022;`,
+      desc:               `Pilate folds under pressure and gives the crowd what they want-and what the disciples fear most.`,
+//?   scripture:          `jhn.12.12-36@@John 12:12-36##zec.9.9-10@@CR:Zechariah 9:9-10`,
+      studyGuide:         `NONE`,
+//?   studyGuide:         `https://www.bible.com/reading-plans/58733-the-chosen-bibleproject-season-5-reading-plan/day/1@@Devo-1`,
+      date:               `DeepDive:abzdWLoYgOw@@HerodMocksJesus`,
+    },
     { divider: `Episode 6 will be available on 12/06/2026`,},
     { divider: `The Chosen Season 6 Finale (The Crucifixion)<br/>will be initially released in Theaters on 03/12/2027`,},
   ]
