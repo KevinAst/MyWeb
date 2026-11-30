@@ -1,5 +1,7 @@
 # M{ bibleLink(`neh.1@@Nehemiah`) }M
 
+{{book.divider_page}}
+
 God wants to live with us. We see this truth in Ezra and
 Nehemiah. Ezra and Nehemiah are two books that tell one story—the
 story of Israel coming home. Israel had been exiled from their land
@@ -15,12 +17,19 @@ makes a way for us to live in his presence.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Nehemiah Overview](#nehemiah-overview)
+  * [NIV](#Nehemiah_Overview_NIV)
+  * [Bible Project](#Nehemiah_Overview_BP)
+  * [Spoken Gospel](#Nehemiah_Overview_SG)
 - [2016 Nehemiah Series (Sundays)](#2016-nehemiah-series-sundays)
 - [2026 Nehemiah Series (Mid Week)](#2026-nehemiah-series-mid-week)
 
 
 ## Nehemiah Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -28,6 +37,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -85,6 +96,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Nehemiah Diagram**
@@ -103,6 +116,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 **{{book.SpokenGospel}}**
 M{ youTube(`bszz_ReGfXQ`) }M
@@ -111,6 +126,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2016 Nehemiah Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -136,6 +153,8 @@ M{ sermonSeries({
 
 
 ## 2026 Nehemiah Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

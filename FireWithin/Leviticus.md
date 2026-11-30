@@ -1,5 +1,7 @@
 # M{ bibleLink(`lev.1@@Leviticus`) }M
 
+{{book.divider_page}}
+
 Leviticus can be summed up with God’s repeated command: “Be holy, as I
 am holy.” Leviticus is a book of laws, but it’s also a book of
 worship. This book is filled with details on how the people of God
@@ -16,11 +18,18 @@ took on our darkness to make us holy like him.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Leviticus Overview](#leviticus-overview)
+  * [NIV](#Leviticus_Overview_NIV)
+  * [Bible Project](#Leviticus_Overview_BP)
+  * [Spoken Gospel](#Leviticus_Overview_SG)
 - [2013 Leviticus Series (Sundays)](#2013-leviticus-series-sundays)
 
 
 ## Leviticus Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -28,6 +37,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -72,6 +83,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Leviticus Diagram**
@@ -90,6 +103,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`9UKwweQFOec`) }M
 
@@ -97,6 +112,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2013 Leviticus Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

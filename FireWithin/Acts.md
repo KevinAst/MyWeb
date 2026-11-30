@@ -1,5 +1,7 @@
 # M{ bibleLink(`act.1@@Acts`) }M
 
+{{book.divider_page}}
+
 The book of Acts is a continuation of the Gospel of {{book.Luke}}.
 Major themes include: Jesus returns to the Father &bull; the Holy
 Spirit comes to the church &bull; and Jesus' followers spread his
@@ -18,7 +20,13 @@ Jesus, the Gospel, and his Church.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Acts Overview](#acts-overview)
+  * [NIV](#Acts_Overview_NIV)
+  * [Bible Project](#Acts_Overview_BP)
+  * [Spoken Gospel](#Acts_Overview_SG)
+  * [Other Intros](#Acts_Overview_OTHER)
 - [Books](#books)
 - [2016 Acts Series (Mid Week)](#2016-acts-series-mid-week)
 - [2023 Acts Series (Sundays)](#2023-acts-series-sundays)
@@ -26,12 +34,16 @@ Jesus, the Gospel, and his Church.
 
 ## Acts Overview
 
+{{book.divider_major}}
+
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
   id:     'Acts_Overview_NIV',
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -67,6 +79,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Acts Diagram**
@@ -88,6 +102,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`lnCAkeBido0`) }M
 
@@ -100,6 +116,8 @@ P{ collapsibleSection({
   label:  'Other Intros',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 
 **{{book.EyeWitness}}**
@@ -116,6 +134,8 @@ P{ collapsibleSectionEnd() }P
 
 ## Books
 
+{{book.divider_major}}
+
 Pastor Gary has written a book on Acts!
 
 - [Walking in the Spirit’s Power](https://www.amazon.com/Walking-Spirits-Power-Experiencing-Christianity-ebook/dp/B0H1F38CMY/):
@@ -123,6 +143,8 @@ Pastor Gary has written a book on Acts!
 
 
 ## 2016 Acts Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -160,6 +182,8 @@ M{ sermonSeries({
 
 
 ## 2023 Acts Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 M{ sermonSeries({

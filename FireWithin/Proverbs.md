@@ -1,5 +1,7 @@
 # M{ bibleLink(`pro.1@@Proverbs`) }M
 
+{{book.divider_page}}
+
 The Book of Proverbs is trying to get anyone who will listen back to
 the Tree of Life and off the path to death. This effort is personified
 through two main characters: Lady Wisdom and Lady Folly. Those who
@@ -11,11 +13,18 @@ by Adam and Eve, earning the same result - death.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Proverbs Overview](#proverbs-overview)
+  * [NIV](#Proverbs_Overview_NIV)
+  * [Bible Project](#Proverbs_Overview_BP)
+  * [Spoken Gospel](#Proverbs_Overview_SG)
 - [2017 Proverbs Series (Sundays)](#2017-proverbs-series-sundays)
 
 
 ## Proverbs Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -23,6 +32,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -62,6 +73,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Proverbs Diagram**
@@ -80,6 +93,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`JpEMDQsTy6k`) }M
 
@@ -88,6 +103,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2017 Proverbs Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

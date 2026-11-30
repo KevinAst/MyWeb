@@ -1,5 +1,7 @@
 # M{ bibleLink(`gal.1@@Galatians`) }M
 
+{{book.divider_page}}
+
 The book of Galatians reminds Jesus’ followers to embrace the Gospel
 message of the crucified Messiah, that justifies all people through
 faith and empowers them to live like Jesus did.
@@ -30,12 +32,19 @@ becomes more and more beautiful to you.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Galatians Overview](#galatians-overview)
+  * [NIV](#Galatians_Overview_NIV)
+  * [Bible Project](#Galatians_Overview_BP)
+  * [Spoken Gospel](#Galatians_Overview_SG)
 - [2017 Galatians Series (Mid Week)](#2017-galatians-series-mid-week)
 - [2025 Galatians Series (Sundays)](#2025-galatians-series-sundays)
 
 
 ## Galatians Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -43,6 +52,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -83,6 +94,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Galatians Diagram**
@@ -101,6 +114,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`SnBQG07x0ow`) }M
 
@@ -109,6 +124,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2017 Galatians Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -127,6 +144,8 @@ M{ sermonSeries({
 
 
 ## 2025 Galatians Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

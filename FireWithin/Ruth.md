@@ -1,5 +1,7 @@
 # M{ bibleLink(`rut.1@@Ruth`) }M
 
+{{book.divider_page}}
+
 The book of Ruth is a love story between Ruth and Naomi, but even more
 importantly it's a story about God's loyal love for his people. Ruth
 was written when there was no king in Israel, during the evil and
@@ -11,18 +13,28 @@ a hope for a nation on the brink.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Ruth Overview](#ruth-overview)
+  * [NIV](#Ruth_Overview_NIV)
+  * [Bible Project](#Ruth_Overview_BP)
+  * [Spoken Gospel](#Ruth_Overview_SG)
 - [2014 Ruth Series (Sundays)](#2014-ruth-series-sundays)
 - [2022 Ruth Series (Mid Week)](#2022-ruth-series-mid-week)
 
 
 ## Ruth Overview
+
+{{book.divider_major}}
+
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
   id:     'Ruth_Overview_NIV',
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -63,6 +75,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Ruth Diagram**
@@ -81,6 +95,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`x-JKBeTpO6I`) }M
 
@@ -88,6 +104,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2014 Ruth Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -104,6 +122,8 @@ M{ sermonSeries({
 
 
 ## 2022 Ruth Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

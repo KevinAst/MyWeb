@@ -1,5 +1,7 @@
 # M{ bibleLink(`zec.1@@Zechariah`) }M
 
+{{book.divider_page}}
+
 The book of Zechariah introduces us to God's promises to rebuild his
 ruined temple and restore his kingdom through a coming priest and
 king. Through a series of visions and prophecies, Zechariah encourages
@@ -11,12 +13,19 @@ day encompass all nations.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Zechariah Overview](#zechariah-overview)
+  * [NIV](#Zechariah_Overview_NIV)
+  * [Bible Project](#Zechariah_Overview_BP)
+  * [Spoken Gospel](#Zechariah_Overview_SG)
 - [2013 Zechariah Series (Mid Week)](#2013-zechariah-series-mid-week)
 - [2020 Zechariah Series (Sundays)](#2020-zechariah-series-sundays)
 
 
 ## Zechariah Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -24,6 +33,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -65,6 +76,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Zechariah Diagram**
@@ -83,6 +96,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`RCZCbeHdzTQ`) }M
 
@@ -91,6 +106,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2013 Zechariah Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -110,6 +127,8 @@ M{ sermonSeries({
 
 
 ## 2020 Zechariah Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

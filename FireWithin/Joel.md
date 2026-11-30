@@ -1,5 +1,7 @@
 # M{ bibleLink(`jol.1@@Joel`) }M
 
+{{book.divider_page}}
+
 Joel prophesies about a coming day of the Lord — a day of both justice
 and mercy. On that day, there will be justice against those who have
 made themselves God's enemies and mercy for all those who lament and
@@ -11,12 +13,19 @@ the book of Joel is that everyone who calls out to God will be saved.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Joel Overview](#joel-overview)
+  * [NIV](#Joel_Overview_NIV)
+  * [Bible Project](#Joel_Overview_BP)
+  * [Spoken Gospel](#Joel_Overview_SG)
 - [2012 Joel Series (Mid Week)](#2012-joel-series-mid-week)
 - [2019 Joel Series (Sundays)](#2019-joel-series-sundays)
 
 
 ## Joel Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -24,6 +33,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -56,6 +67,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Joel Diagram**
@@ -74,6 +87,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`Hag-esKhP_U`) }M
 
@@ -82,6 +97,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2012 Joel Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -97,6 +114,8 @@ M{ sermonSeries({
 
 
 ## 2019 Joel Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

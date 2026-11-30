@@ -1,5 +1,7 @@
 # M{ bibleLink(`sng.1@@Song of Solomon`) }M
 
+{{book.divider_page}}
+
 Song of Songs tells a story about love, longing, passion, and waiting
 through a collection of songs about a bride and a groom. People often
 think this book is only about sexual intimacy or only a metaphor for
@@ -25,11 +27,18 @@ the person of Jesus.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Song of Solomon Overview](#song-of-solomon-overview)
+  * [NIV](#SongOfSolomon_Overview_NIV)
+  * [Bible Project](#SongOfSolomon_Overview_BP)
+  * [Spoken Gospel](#SongOfSolomon_Overview_SG)
 - [2018 Song of Solomon Series (Sundays)](#2018-song-of-solomon-series-sundays)
 
 
 ## Song of Solomon Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -37,6 +46,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -73,6 +84,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Song of Solomon Diagram**
@@ -91,6 +104,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`FH4kaV5D5dM`) }M
 
@@ -98,6 +113,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2018 Song of Solomon Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

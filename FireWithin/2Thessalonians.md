@@ -1,5 +1,7 @@
 # M{ bibleLink(`2th.1@@2 Thessalonians`) }M
 
+{{book.divider_page}}
+
 Paul addresses three troubles the church in Thessalonica faced:
 Persecution from outside
 &bull; Despair from false doctrine
@@ -16,7 +18,12 @@ oppressing them.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [2 Thessalonians Overview](#2-thessalonians-overview)
+  * [NIV](#2Thessalonians_Overview_NIV)
+  * [Bible Project](#2Thessalonians_Overview_BP)
+  * [Spoken Gospel](#2Thessalonians_Overview_SG)
 - [2010 2 Thessalonians Series (Sundays)](#2010-2-thessalonians-series-sundays)
 - [2018 2 Thessalonians Series (Mid Week)](#2018-2-thessalonians-series-mid-week)
 - [2026 2 Thessalonians Series (Sundays)](#2026-2-thessalonians-series-sundays)
@@ -24,12 +31,16 @@ oppressing them.
 
 ## 2 Thessalonians Overview
 
+{{book.divider_major}}
+
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
   id:     '2Thessalonians_Overview_NIV',
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -65,6 +76,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **2 Thessalonians Diagram**
@@ -83,6 +96,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`Wb6Hhzl8Gyk`) }M
 
@@ -91,6 +106,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2010 2 Thessalonians Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -113,6 +130,8 @@ M{ sermonSeries({
 
 ## 2018 2 Thessalonians Series (Mid Week)
 
+{{book.divider_major}}
+
 {{book.CornerstoneChapel}}
 
 M{ sermonSeries({
@@ -127,6 +146,8 @@ M{ sermonSeries({
 
 
 ## 2026 2 Thessalonians Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

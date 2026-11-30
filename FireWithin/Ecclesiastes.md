@@ -1,5 +1,7 @@
 # M{ bibleLink(`ecc.1@@Ecclesiastes`) }M
 
+{{book.divider_page}}
+
 What is the meaning of life? Ecclesiastes asks this and other
 difficult questions but is unique in the way it answers them. The
 author of Ecclesiastes aims to show us how vain life "under the sun"
@@ -13,11 +15,18 @@ way that escapes vanity and builds meaning.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Ecclesiastes Overview](#ecclesiastes-overview)
+  * [NIV](#Ecclesiastes_Overview_NIV)
+  * [Bible Project](#Ecclesiastes_Overview_BP)
+  * [Spoken Gospel](#Ecclesiastes_Overview_SG)
 - [2018 Ecclesiastes Series (Sundays)](#2018-ecclesiastes-series-sundays)
 
 
 ## Ecclesiastes Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -25,6 +34,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -62,6 +73,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Ecclesiastes Diagram**
@@ -80,6 +93,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`mCrtxkeQE_8`) }M
 
@@ -88,6 +103,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2018 Ecclesiastes Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

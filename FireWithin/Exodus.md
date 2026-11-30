@@ -1,5 +1,7 @@
 # M{ bibleLink(`exo.1@@Exodus`) }M
 
+{{book.divider_page}}
+
 The book of Exodus is the story of God rescuing the children of Israel
 from Egypt and making them His covenant people. Exodus is where we
 find the stories of the Ten Plagues, the first Passover, the parting
@@ -14,11 +16,18 @@ a new and better salvation.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Exodus Overview](#exodus-overview)
+  * [NIV](#Exodus_Overview_NIV)
+  * [Bible Project](#Exodus_Overview_BP)
+  * [Spoken Gospel](#Exodus_Overview_SG)
 - [The Ten Commandments](#the-ten-commandments)
 - [Exodus Series (Sundays)](#exodus-series-sundays)
 
 ## Exodus Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -26,6 +35,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -70,6 +81,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Exodus Diagram**
@@ -91,6 +104,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`LpS50a4CmXM`) }M
 
@@ -100,6 +115,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## The Ten Commandments
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -123,6 +140,8 @@ M{ sermonSeries({
 
 
 ## Exodus Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

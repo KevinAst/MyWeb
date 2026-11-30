@@ -1,5 +1,7 @@
 # M{ bibleLink(`luk.1@@Luke`) }M
 
+{{book.divider_page}}
+
 Luke is the story of Jesus Christ - exactly as it happened ... written
 by the physician Luke.  It emphasizes the upside-down nature of God’s
 Kingdom - a place where all are welcome and power structures are
@@ -16,12 +18,19 @@ blindness, we can see him and the scriptures as they truly are.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Luke Overview](#luke-overview)
+  * [NIV](#Luke_Overview_NIV)
+  * [Bible Project](#Luke_Overview_BP)
+  * [Spoken Gospel](#Luke_Overview_SG)
 - [2014 Luke Series (Mid Week)](#2014-luke-series-mid-week)
 - [2022 Luke Series (Sundays)](#2022-luke-series-sundays)
 
 
 ## Luke Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -29,6 +38,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -72,6 +83,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Luke Diagram**
@@ -93,6 +106,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`4kMbN9bwgM8`) }M
 
@@ -101,6 +116,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2014 Luke Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -146,6 +163,8 @@ M{ sermonSeries({
 
 
 ## 2022 Luke Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

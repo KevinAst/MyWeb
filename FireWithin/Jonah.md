@@ -1,5 +1,7 @@
 # M{ bibleLink(`jon.1@@Jonah`) }M
 
+{{book.divider_page}}
+
 **Do we really want God to love our enemies?**
 
 Jonah is a prophet who is called to deliver a warning of judgment to a
@@ -25,11 +27,18 @@ on the surface.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Jonah Overview](#jonah-overview)
+  * [NIV](#Jonah_Overview_NIV)
+  * [Bible Project](#Jonah_Overview_BP)
+  * [Spoken Gospel](#Jonah_Overview_SG)
 - [Jonah Series](#jonah-series)
 
 
 ## Jonah Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -37,6 +46,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -74,6 +85,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Jonah Diagram**
@@ -92,6 +105,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`GO3VbTkBHBQ`) }M
 
@@ -99,6 +114,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## Jonah Series
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

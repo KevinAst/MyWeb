@@ -1,5 +1,7 @@
 # M{ bibleLink(`mrk.1@@Mark`) }M
 
+{{book.divider_page}}
+
 The author of Mark, John Mark, wrote this book based on the apostle
 Peter’s memories of Jesus’ words and deeds.
 
@@ -13,12 +15,19 @@ did in his life prepares us for and informs us about his death.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Mark Overview](#mark-overview)
+  * [NIV](#Mark_Overview_NIV)
+  * [Bible Project](#Mark_Overview_BP)
+  * [Spoken Gospel](#Mark_Overview_SG)
 - [2014 Mark Series (Mid Week)](#2014-mark-series-mid-week)
 - [2021 Mark Series (Sundays)](#2021-mark-series-sundays)
 
 
 ## Mark Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -26,6 +35,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -67,6 +78,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Mark Diagram**
@@ -85,6 +98,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`ZBLKrNVffgo`) }M
 
@@ -93,6 +108,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2014 Mark Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -123,6 +140,8 @@ M{ sermonSeries({
 
 
 ## 2021 Mark Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

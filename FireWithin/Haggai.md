@@ -1,5 +1,7 @@
 # M{ bibleLink(`hag.1@@Haggai`) }M
 
+{{book.divider_page}}
+
 The book of Haggai addresses God's people who have returned from exile
 but stopped rebuilding God's temple. Through the prophet Haggai, God
 shows his people that their failure to prioritize God's presence among
@@ -9,12 +11,19 @@ them is the reason behind their diminishing quality of life.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Haggai Overview](#haggai-overview)
+  * [NIV](#Haggai_Overview_NIV)
+  * [Bible Project](#Haggai_Overview_BP)
+  * [Spoken Gospel](#Haggai_Overview_SG)
 - [2012 Haggai Series (Mid Week)](#2012-haggai-series-mid-week)
 - [2020 Haggai Series (Sundays)](#2020-haggai-series-sundays)
 
 
 ## Haggai Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -22,6 +31,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -57,6 +68,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Haggai Diagram**
@@ -75,12 +88,16 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`m4qH5zSqgpc`) }M
 
 P{ collapsibleSectionEnd() }P
 
 ## 2012 Haggai Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -95,6 +112,8 @@ M{ sermonSeries({
 
 
 ## 2020 Haggai Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

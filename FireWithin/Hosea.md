@@ -1,5 +1,7 @@
 # M{ bibleLink(`hos.1@@Hosea`) }M
 
+{{book.divider_page}}
+
 God promised to protect Israel, but the kings of Israel drained their
 own people to buy weapons and protection from foreign lords
 instead. God is angry. The prophet Hosea calls this type of idolatrous
@@ -14,11 +16,18 @@ loves us with great compassion.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Hosea Overview](#hosea-overview)
+  * [NIV](#Hosea_Overview_NIV)
+  * [Bible Project](#Hosea_Overview_BP)
+  * [Spoken Gospel](#Hosea_Overview_SG)
 - [Hosea Series](#hosea-series)
 
 
 ## Hosea Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -26,6 +35,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -66,6 +77,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Hosea Diagram**
@@ -84,6 +97,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`rcgm96YYflk`) }M
 
@@ -91,6 +106,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## Hosea Series
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

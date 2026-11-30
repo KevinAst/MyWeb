@@ -1,5 +1,7 @@
 # M{ bibleLink(`1th.1@@1 Thessalonians`) }M
 
+{{book.divider_page}}
+
 Paul has heard a good report on the church at Thessalonica, and
 encourages the persecuted believers to "excel still more" in faith,
 hope, and love.
@@ -15,7 +17,12 @@ oppressing them.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [1 Thessalonians Overview](#1-thessalonians-overview)
+  * [NIV](#1Thessalonians_Overview_NIV)
+  * [Bible Project](#1Thessalonians_Overview_BP)
+  * [Spoken Gospel](#1Thessalonians_Overview_SG)
 - [2010 1 Thessalonians Series (Sundays)](#2010-1-thessalonians-series-sundays)
 - [2018 1 Thessalonians Series (Mid Week)](#2018-1-thessalonians-series-mid-week)
 - [2026 1 Thessalonians Series (Sundays)](#2026-1-thessalonians-series-sundays)
@@ -23,12 +30,16 @@ oppressing them.
 
 ## 1 Thessalonians Overview
 
+{{book.divider_major}}
+
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
   id:     '1Thessalonians_Overview_NIV',
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -70,6 +81,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **1 Thessalonians Diagram**
@@ -88,6 +101,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`Wb6Hhzl8Gyk`) }M
 
@@ -96,6 +111,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2010 1 Thessalonians Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -118,6 +135,8 @@ M{ sermonSeries({
 
 ## 2018 1 Thessalonians Series (Mid Week)
 
+{{book.divider_major}}
+
 {{book.CornerstoneChapel}}
 
 M{ sermonSeries({
@@ -133,6 +152,8 @@ M{ sermonSeries({
 
 
 ## 2026 1 Thessalonians Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

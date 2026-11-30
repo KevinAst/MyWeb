@@ -1,5 +1,7 @@
 # M{ bibleLink(`hab.1@@Habakkuk`) }M
 
+{{book.divider_page}}
+
 In the book of Habakkuk God’s prophet asks why God tolerates evil and
 why he seems slow in punishing injustice. God responds that he has a
 plan to judge all evil thoroughly and finally. But God also says that
@@ -16,12 +18,19 @@ people.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Habakkuk Overview](#habakkuk-overview)
+  * [NIV](#Habakkuk_Overview_NIV)
+  * [Bible Project](#Habakkuk_Overview_BP)
+  * [Spoken Gospel](#Habakkuk_Overview_SG)
 - [2012 Habakkuk Series (Mid Week)](#2012-habakkuk-series-mid-week)
 - [2020 Habakkuk Series (Sundays)](#2020-habakkuk-series-sundays)
 
 
 ## Habakkuk Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -29,6 +38,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -65,6 +76,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Habakkuk Diagram**
@@ -83,6 +96,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`zXasC09Gi34`) }M
 
@@ -91,6 +106,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2012 Habakkuk Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -105,6 +122,8 @@ M{ sermonSeries({
 
 
 ## 2020 Habakkuk Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

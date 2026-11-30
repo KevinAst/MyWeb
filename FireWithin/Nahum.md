@@ -1,5 +1,7 @@
 # M{ bibleLink(`nam.1@@Nahum`) }M
 
+{{book.divider_page}}
+
 The book of Nahum reveals that God will bring justice against evil and
 comfort to his oppressed people. When enemy nations rise up against
 God's people, God rises up against those nations. Evil will be judged
@@ -10,11 +12,18 @@ by evil until Jesus comes to end all oppression forever.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Nahum Overview](#nahum-overview)
+  * [NIV](#Nahum_Overview_NIV)
+  * [Bible Project](#Nahum_Overview_BP)
+  * [Spoken Gospel](#Nahum_Overview_SG)
 - [2012 Nahum Series (Mid Week)](#2012-nahum-series-mid-week)
 - [2020 Nahum Series (Sundays)](#2020-nahum-series-sundays)
 
 ## Nahum Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -22,6 +31,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -52,6 +63,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Nahum Diagram**
@@ -70,6 +83,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`8Udp9PWAYpQ`) }M
 
@@ -77,6 +92,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2012 Nahum Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -91,6 +108,8 @@ M{ sermonSeries({
 
 
 ## 2020 Nahum Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

@@ -1,5 +1,7 @@
 # M{ bibleLink(`amo.1@@Amos`) }M
 
+{{book.divider_page}}
+
 **Israel has been unfaithful to Yahweh.**
 
 Amos is called to announce God’s coming judgment on the northern
@@ -24,11 +26,18 @@ through renewed hearts.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Amos Overview](#amos-overview)
+  * [NIV](#Amos_Overview_NIV)
+  * [Bible Project](#Amos_Overview_BP)
+  * [Spoken Gospel](#Amos_Overview_SG)
 - [Amos Series](#amos-series)
 
 
 ## Amos Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -36,6 +45,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -75,6 +86,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Amos Diagram**
@@ -93,6 +106,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`73ubNEt_DB0`) }M
 
@@ -100,6 +115,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## Amos Series
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

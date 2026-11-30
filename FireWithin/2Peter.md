@@ -1,5 +1,7 @@
 # M{ bibleLink(`2pe.1@@2 Peter`) }M
 
+{{book.divider_page}}
+
 2 Peter asks hard questions: _"If God is just, why does so much evil go
 unpunished?"_ and _"Isn't Hell just hateful religion?"_ Peter answers
 that while God's judgment is real and terrifying, that also means
@@ -10,12 +12,19 @@ world.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [2 Peter Overview](#2-peter-overview)
+  * [NIV](#2Peter_Overview_NIV)
+  * [Bible Project](#2Peter_Overview_BP)
+  * [Spoken Gospel](#2Peter_Overview_SG)
 - [2011 2 Peter Series (Sundays)](#2011-2-peter-series-sundays)
 - [2019 2 Peter Series (Mid Week)](#2019-2-peter-series-mid-week)
 
 
 ## 2 Peter Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -23,6 +32,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -58,6 +69,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **2 Peter Diagram**
@@ -76,6 +89,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`6aS82DAJcX0`) }M
 
@@ -84,6 +99,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2011 2 Peter Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -97,6 +114,8 @@ M{ sermonSeries({
 
 
 ## 2019 2 Peter Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

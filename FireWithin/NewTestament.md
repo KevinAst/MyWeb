@@ -1,19 +1,23 @@
 # New Testament
 
+{{book.divider_page}}
+
 The New Testament includes 27 books about Jesus’ ministry and what it
 means to follow him. 
-
-> see: {{book.LanguagesOfTheBible}}
 
 <p style="text-align: center;">
 <img class="diagram"
      src="NewTestament.jpg"
      alt="New Testament"
-     width="80%">
+     width="40%">
 </p>
+
+{{book.divider_minor}}
 
 The New Testament books fall into five general categories
 _([find out more](https://overviewbible.com/new-testament-books/))_:
+
+> see: {{book.LanguagesOfTheBible}}
 
 1. The Gospels:
    - M{ completedCheckBox(`Matthew`) }M         {{book.Matthew}}

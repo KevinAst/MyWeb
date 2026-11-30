@@ -1,5 +1,7 @@
 # M{ bibleLink(`mat.1@@Matthew`) }M
 
+{{book.divider_page}}
+
 Matthew shows us how Jesus fulfills the Old Testament. He pictures the
 Old Testament like a treasure chest that contain old and new treasure
 (M{ bibleLink(`mat.13.52@@Matthew 13:52`) }M). The old treasure in the Hebrew scriptures hasn't gone
@@ -12,12 +14,19 @@ how Jesus fulfills it.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Matthew Overview](#matthew-overview)
+  * [NIV](#Matthew_Overview_NIV)
+  * [Bible Project](#Matthew_Overview_BP)
+  * [Spoken Gospel](#Matthew_Overview_SG)
 - [2013 Matthew Series (Mid Week)](#2013-matthew-series-mid-week)
 - [2020 Matthew Series (Sundays)](#2020-matthew-series-sundays)
 
 
 ## Matthew Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -25,6 +34,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -63,6 +74,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Matthew Diagram**
@@ -84,6 +97,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`F8QsCLwSMVM`) }M
 
@@ -93,6 +108,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2013 Matthew Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -138,6 +155,8 @@ M{ sermonSeries({
 
 
 ## 2020 Matthew Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

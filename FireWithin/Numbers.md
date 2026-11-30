@@ -1,5 +1,7 @@
 # M{ bibleLink(`num.1@@Numbers`) }M
 
+{{book.divider_page}}
+
 Numbers tells the story of Israel’s wanderings through the wilderness
 en route to the promised land of Canaan. Numbers begins and ends with
 Moses counting all the people in the nation, which is how the book
@@ -15,10 +17,17 @@ to himself.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Numbers Overview](#numbers-overview)
+  * [NIV](#Numbers_Overview_NIV)
+  * [Bible Project](#Numbers_Overview_BP)
+  * [Spoken Gospel](#Numbers_Overview_SG)
 - [2013 Numbers Series (Sundays)](#2013-numbers-series-sundays)
 
 ## Numbers Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -26,6 +35,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -71,6 +82,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Numbers Diagram**
@@ -90,6 +103,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`3PfJ14JcLwE`) }M
 
@@ -99,6 +114,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2013 Numbers Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

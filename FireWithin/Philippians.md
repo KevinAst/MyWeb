@@ -1,5 +1,7 @@
 # M{ bibleLink(`php.1@@Philippians`) }M
 
+{{book.divider_page}}
+
 Philippians contains one of the oldest Christian hymns. It speaks of
 how Jesus, though exalted, was humbled to the cross. But because he
 was, God exalted him above every name. Philippians, along with its
@@ -11,12 +13,19 @@ of persecution because they know they will be exalted with Christ.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Philippians Overview](#philippians-overview)
+  * [NIV](#Philippians_Overview_NIV)
+  * [Bible Project](#Philippians_Overview_BP)
+  * [Spoken Gospel](#Philippians_Overview_SG)
 - [2017 Philippians Series (Mid Week)](#2017-philippians-series-mid-week)
 - [2026 Philippians Series (Sundays)](#2026-philippians-series-sundays)
 
 
 ## Philippians Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -24,6 +33,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -62,6 +73,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Philippians Diagram**
@@ -80,6 +93,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`mbtdp1LdeAQ`) }M
 
@@ -88,6 +103,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2017 Philippians Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -105,6 +122,8 @@ M{ sermonSeries({
 }) }M
 
 ## 2026 Philippians Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

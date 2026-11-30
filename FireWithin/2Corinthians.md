@@ -1,5 +1,7 @@
 # M{ bibleLink(`2co.1@@2 Corinthians`) }M
 
+{{book.divider_page}}
+
 Paul’s message to the Corinthians encourages them to live in a new
 way, embracing the cruciform life of Jesus. Through the cross and
 resurrection, Jesus’ followers can live differently and model
@@ -18,12 +20,19 @@ Christ, true power comes in weakness.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [2 Corinthians Overview](#2-corinthians-overview)
+  * [NIV](#2Corinthians_Overview_NIV)
+  * [Bible Project](#2Corinthians_Overview_BP)
+  * [Spoken Gospel](#2Corinthians_Overview_SG)
 - [2017 2 Corinthians Series (Mid Week)](#2017-2-corinthians-series-mid-week)
 - [2025 2 Corinthians Series (Sundays)](#2025-2-corinthians-series-sundays)
 
 
 ## 2 Corinthians Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -31,6 +40,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -69,6 +80,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **2 Corinthians Diagram**
@@ -87,6 +100,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`nmdsoTt_gv0`) }M
 
@@ -95,6 +110,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2017 2 Corinthians Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -117,6 +134,8 @@ M{ sermonSeries({
 
 
 ## 2025 2 Corinthians Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

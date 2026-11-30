@@ -1,5 +1,7 @@
 # M{ bibleLink(`deu.1@@Deuteronomy`) }M
 
+{{book.divider_page}}
+
 Israel is about to finally enter the promised land of Canaan. Before
 they do, Moses rallies the people to remind them of God’s law—and why
 they should obey Him. This is how the book of Deuteronomy gets its
@@ -16,10 +18,17 @@ instead of Law breakers.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Deuteronomy Overview](#deuteronomy-overview)
+  * [NIV](#Deuteronomy_Overview_NIV)
+  * [Bible Project](#Deuteronomy_Overview_BP)
+  * [Spoken Gospel](#Deuteronomy_Overview_SG)
 - [2013 Deuteronomy Series (Sundays)](#2013-deuteronomy-series-sundays)
 
 ## Deuteronomy Overview
+
+{{book.divider_major}}
 
 
 <!-- *** NIV Intro ****************************** -->
@@ -28,6 +37,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -65,6 +76,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Deuteronomy Diagram**
@@ -83,6 +96,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`DfHlvrAKMoU`) }M
 
@@ -91,6 +106,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2013 Deuteronomy Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

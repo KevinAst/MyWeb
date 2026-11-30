@@ -1,5 +1,7 @@
 # M{ bibleLink(`zep.1@@Zephaniah`) }M
 
+{{book.divider_page}}
+
 The book of Zephaniah contains some of the most intense images of
 God's justice and hope found in the prophetic books. Zephaniah warns
 Israel and the surrounding nations that the Day of the Lord is
@@ -14,12 +16,19 @@ humanity can flourish in peace.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Zephaniah Overview](#zephaniah-overview)
+  * [NIV](#Zephaniah_Overview_NIV)
+  * [Bible Project](#Zephaniah_Overview_BP)
+  * [Spoken Gospel](#Zephaniah_Overview_SG)
 - [2012 Zephaniah Series (Mid Week)](#2012-zephaniah-series-mid-week)
 - [2020 Zephaniah Series (Sundays)](#2020-zephaniah-series-sundays)
 
 
 ## Zephaniah Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -27,6 +36,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -64,6 +75,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Zephaniah Diagram**
@@ -82,6 +95,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`eENvjSouW9Y`) }M
 
@@ -89,6 +104,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2012 Zephaniah Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -104,6 +121,8 @@ M{ sermonSeries({
 
 
 ## 2020 Zephaniah Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

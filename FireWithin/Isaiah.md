@@ -1,5 +1,7 @@
 # M{ bibleLink(`isa.1@@Isaiah`) }M
 
+{{book.divider_page}}
+
 Isaiah prophesied during a pivotal point in Israel's history. Because
 of their sin, God sent Babylon to judge Israel. But Isaiah's ministry
 held out hope that God would save them through judgement. Isaiah told
@@ -13,11 +15,18 @@ cross.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Isaiah Overview](#isaiah-overview)
+  * [NIV](#Isaiah_Overview_NIV)
+  * [Bible Project](#Isaiah_Overview_BP)
+  * [Spoken Gospel](#Isaiah_Overview_SG)
 - [2018 Isaiah Series (Sundays)](#2018-isaiah-series-sundays)
 
 
 ## Isaiah Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -25,6 +34,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -63,6 +74,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Isaiah Diagram**
@@ -88,6 +101,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`4jfKdCEGwF0`) }M
 
@@ -97,6 +112,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2018 Isaiah Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

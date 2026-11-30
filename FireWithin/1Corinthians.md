@@ -1,5 +1,7 @@
 # M{ bibleLink(`1co.1@@1 Corinthians`) }M
 
+{{book.divider_page}}
+
 1 Corinthians challenges believers to examine every area of life
 through the lens of the Gospel. Specifically, Paul addresses divisions
 among believers, food, sexual integrity, worship gatherings, and the
@@ -17,12 +19,19 @@ cross is the wisest thing that has ever happened.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [1 Corinthians Overview](#1-corinthians-overview)
+  * [NIV](#1Corinthians_Overview_NIV)
+  * [Bible Project](#1Corinthians_Overview_BP)
+  * [Spoken Gospel](#1Corinthians_Overview_SG)
 - [2017 1 Corinthians Series (Mid Week)](#2017-1-corinthians-series-mid-week)
 - [2024 1 Corinthians Series (Sundays)](#2024-1-corinthians-series-sundays)
 
 
 ## 1 Corinthians Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -30,6 +39,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -67,6 +78,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **1 Corinthians Diagram**
@@ -85,6 +98,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`0_LhiD-XNr0`) }M
 
@@ -93,6 +108,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2017 1 Corinthians Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -125,6 +142,8 @@ M{ sermonSeries({
 
 
 ## 2024 1 Corinthians Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
