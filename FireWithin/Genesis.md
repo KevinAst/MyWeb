@@ -1,4 +1,5 @@
 # M{ bibleLink(`gen.1@@Genesis`) }M
+
 {{book.divider_page}}
 
 In the first part of Genesis _(1-11)_, we see that God creates a good
@@ -18,6 +19,7 @@ resurrection.
 ... _from {{book.SpokenGospel}}_
 
 ### At a Glance
+
 {{book.divider_TOC}}
 
 - [Genesis Overview](#genesis-overview)
@@ -30,6 +32,7 @@ resurrection.
 
 
 ## Genesis Overview
+
 {{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
@@ -38,6 +41,7 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
 {{book.divider_minor}}
 
 **{{book.NivBible}}**
@@ -74,6 +78,7 @@ P{ collapsibleSection({
   label:  'Bible Project Intro',
   initialExpansion: 'close',
 }) }P
+
 {{book.divider_minor}}
 
 **{{book.BibleProject}}**
@@ -95,6 +100,7 @@ P{ collapsibleSection({
   label:  'Spoken Gospel Intro',
   initialExpansion: 'close',
 }) }P
+
 {{book.divider_minor}}
 
 **{{book.SpokenGospel}}**
@@ -110,6 +116,7 @@ P{ collapsibleSection({
   label:  'Genealogy of Abraham',
   initialExpansion: 'open',
 }) }P
+
 {{book.divider_minor}}
 
 M{ zoomableImg(`GenealogyAbraham`) }M
@@ -119,6 +126,7 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2010 Genesis Series (Mid Week)
+
 {{book.divider_major}}
 
 {{book.CornerstoneChapel}}
@@ -176,6 +184,7 @@ M{ sermonSeries({
 
 
 ## 2011 Genesis Series (Sundays)
+
 {{book.divider_major}}
 
 {{book.CornerstoneChapel}}

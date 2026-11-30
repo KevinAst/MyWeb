@@ -1,4 +1,5 @@
 ## Questions and Answers
+
 {{book.divider_page}}
 
 {{book.CornerstoneChapel}} holds annual Q&A services _(Mid-Year and
@@ -47,6 +48,7 @@ The questions cataloged on this page begin in 2021 and continue forward.
 -->
 
 ### At a Glance
+
 {{book.divider_TOC}}
 
 - 2021 Q&A
@@ -66,6 +68,7 @@ The questions cataloged on this page begin in 2021 and continue forward.
 
 
 ### Q&A 2021 (Year-End)
+
 {{book.divider_major}}
 
 {{book.CornerstoneChapel}}
@@ -110,6 +113,7 @@ The questions cataloged on this page begin in 2021 and continue forward.
 
 
 ### Q&A 2022 (Mid-Year)
+
 {{book.divider_major}}
 
 {{book.CornerstoneChapel}}
@@ -240,6 +244,7 @@ The questions cataloged on this page begin in 2021 and continue forward.
 
 
 ### Q&A 2022 (Year-End)
+
 {{book.divider_major}}
 
 {{book.CornerstoneChapel}}
@@ -295,6 +300,7 @@ The questions cataloged on this page begin in 2021 and continue forward.
 
 
 ### Q&A 2023 (Year-End)
+
 {{book.divider_major}}
 
 {{book.CornerstoneChapel}}
@@ -345,6 +351,7 @@ The questions cataloged on this page begin in 2021 and continue forward.
 
 
 ### Q&A 2024 (Year-End)
+
 {{book.divider_major}}
 
 {{book.CornerstoneChapel}}
@@ -439,6 +446,7 @@ The questions cataloged on this page begin in 2021 and continue forward.
 
 
 ### Q&A 2025 (Mid-Year)
+
 {{book.divider_major}}
 
 {{book.CornerstoneChapel}}
@@ -477,6 +485,7 @@ The questions cataloged on this page begin in 2021 and continue forward.
 
 
 ### Q&A 2025 (Year-End)
+
 {{book.divider_major}}
 
 {{book.CornerstoneChapel}}
@@ -535,6 +544,7 @@ The questions cataloged on this page begin in 2021 and continue forward.
 
 
 ### Q&A 2026 (Mid-Year)
+
 {{book.divider_major}}
 
 {{book.CornerstoneChapel}}

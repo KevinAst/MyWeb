@@ -1,4 +1,5 @@
 # Getting Started
+
 {{book.divider_page}}
 
 FireWithin is a site designed to help believers study, remember, and
@@ -37,6 +38,7 @@ Among other things, FireWithin:
 
 
 ## At a Glance
+
 {{book.divider_TOC}}
 
 - [Quick Start](#quick-start)
@@ -53,6 +55,7 @@ Among other things, FireWithin:
 
 
 ## Quick Start
+
 {{book.divider_minor}}
 
 If you are visually inclined, watch this presentation on how to use
@@ -153,6 +156,7 @@ M{ youTube(`mpLuM7uXTq8`) }M
 
 
 ## Basic Appearance
+
 {{book.divider_minor}}
 
 You can change the basic appearance of the site through the **Text
@@ -169,6 +173,7 @@ the "Night" theme, giving you a dark mode)_.
 </center>
 
 ## Going Home
+
 {{book.divider_minor}}
 
 The **Home** menu _(found in the upper-right of the page)_ will take
@@ -183,6 +188,7 @@ you back to the wiiBridges home page.
 </center>
 
 ## Left Nav Bar
+
 {{book.divider_minor}}
 
 The books of the Bible are accessed through the **Left Nav Bar**.
@@ -215,6 +221,7 @@ expand or contract the **Left Nav Bar**.
 
 
 ## Scripture References
+
 {{book.divider_minor}}
 
 Throughout this site, there are over 3,000 scripture references!
@@ -236,6 +243,7 @@ As an example, consider: M{ bibleLink(`jhn.3.16@@John 3:16`) }M
 
 
 ## Bible Translation
+
 {{book.divider_minor}}
 
 The YouVersion Bible App supports many different Bible Translations.
@@ -250,6 +258,7 @@ Check out the {{book.BibleTranslation}} setting!!
 <!-- 
 
 ## Search
+
 {{book.divider_minor}}
 
 KJB: Search feature does NOT work very well ... nix this (commented out)
@@ -266,6 +275,7 @@ pros.
 
 
 ## Resource Links
+
 {{book.divider_minor}}
 
 As mentioned in the [Welcome Page](intro.md), this site is merely an
@@ -289,6 +299,7 @@ track of where you are your study.
 
 
 ## Where Am I?
+
 {{book.divider_minor}}
 
 It can sometimes be hard to remember where you left off in your study
@@ -314,6 +325,7 @@ M{ injectSyncNote(`completed checks`) }M
 
 
 ## Cell Phones
+
 {{book.divider_minor}}
 
 Fire Within is capable of running on many different device types,
@@ -347,6 +359,7 @@ in many different situations:
 
 
 ## More on Left Nav Bar
+
 {{book.divider_minor}}
 
 One of the biggest differences of Cell Phone usage is the **Left Nav
@@ -367,6 +380,7 @@ estate you have:
 
 
 ## Diagrams
+
 {{book.divider_minor}}
 
 In some cases, a presentation or sermon series will use a detailed

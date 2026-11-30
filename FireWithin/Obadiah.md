@@ -1,4 +1,5 @@
 # M{ bibleLink(`oba.1@@Obadiah`) }M
+
 {{book.divider_page}}
 
 The book of Obadiah condemns the arrogance and pride of Edom, a
@@ -10,6 +11,7 @@ Jesus, will be raised.
 ... _from {{book.SpokenGospel}}_
 
 ### At a Glance
+
 {{book.divider_TOC}}
 
 - [Obadiah Overview](#obadiah-overview)
@@ -20,6 +22,7 @@ Jesus, will be raised.
 - [2019 Obadiah Series (Sundays)](#2019-obadiah-series-sundays)
 
 ## Obadiah Overview
+
 {{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
@@ -28,6 +31,7 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
 {{book.divider_minor}}
 
 **{{book.NivBible}}**
@@ -55,6 +59,7 @@ P{ collapsibleSection({
   label:  'Bible Project Intro',
   initialExpansion: 'close',
 }) }P
+
 {{book.divider_minor}}
 
 **{{book.BibleProject}}**
@@ -74,6 +79,7 @@ P{ collapsibleSection({
   label:  'Spoken Gospel Intro',
   initialExpansion: 'close',
 }) }P
+
 {{book.divider_minor}}
 
 **{{book.SpokenGospel}}**
@@ -83,6 +89,7 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2012 Obadiah Series (Mid Week)
+
 {{book.divider_major}}
 
 {{book.CornerstoneChapel}}
@@ -99,6 +106,7 @@ M{ sermonSeries({
 
 
 ## 2019 Obadiah Series (Sundays)
+
 {{book.divider_major}}
 
 {{book.CornerstoneChapel}}
