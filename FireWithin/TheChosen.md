@@ -2,6 +2,8 @@
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Overview](#overview)
 - [Usage](#usage)
 - [Season 1](#season-1)
@@ -14,6 +16,8 @@
 
 
 ## Overview
+
+{{book.divider_minor}}
 
 - **What is it?** ... _from [The Chosen](https://thechosen.tv/) site:_
 
@@ -87,6 +91,8 @@
 
 
 ## Usage
+
+{{book.divider_minor}}
 
 - **Install the Apps?**
   
@@ -178,6 +184,8 @@
 
 
 ## Season 1 
+
+{{book.divider_minor}}
 
 P{ inject('<div data-fw-desc style="display: none;">') }P
 
@@ -311,6 +319,8 @@ M{ sermonSeries({
 
 ## Season 2
 
+{{book.divider_minor}}
+
 P{ inject('<div data-fw-desc style="display: none;">') }P
 
 Beginning in Samaria, Season 2 moves into nearby regions such as Syria
@@ -420,6 +430,8 @@ M{ sermonSeries({
 
 
 ## Season 3
+
+{{book.divider_minor}}
 
 P{ inject('<div data-fw-desc style="display: none;">') }P
 
@@ -537,6 +549,8 @@ M{ sermonSeries({
 
 ## Season 4
 
+{{book.divider_minor}}
+
 <mark><b>Please NOTE:</b></mark> Season 4 requires you to **sign-in** to stream the episodes _(it's a free account)_.
 
 P{ inject('<div data-fw-desc style="display: none;">') }P
@@ -647,6 +661,8 @@ M{ sermonSeries({
 
 
 ## Season 5
+
+{{book.divider_minor}}
 
 <!-- Temporarly Promote THIS NOTE
 <mark><b>Please NOTE:</b></mark> Currently Season 5 is only available on Amazon Prime (which requires a subscription to view).  After 09/13/2025 these links will be updated to the free Chosen App.
@@ -767,6 +783,8 @@ M{ sermonSeries({
 
 ## Season 6
 
+{{book.divider_minor}}
+
 <!-- Temporarly Promote THIS NOTE -->
 <mark><b>Please NOTE:</b></mark> Currently Season 6 is only available on Amazon Prime (which requires a subscription to view).  When available these links will be updated to the free Chosen App.
 
@@ -858,6 +876,8 @@ M{ sermonSeries({
 
 
 ## Characters
+
+{{book.divider_minor}}
 
 The Chosen features many characters, and it’s easy to lose track. This
 visual guide highlights the key players to help you follow the story
@@ -1222,9 +1242,10 @@ click to learn more** about their role in the series, including:
 </div>
 
 
----
 
 ### Jesus & The Apostles
+
+{{book.divider_minor}}
 
 
 <!-- CHARACTER -->
@@ -1987,9 +2008,10 @@ click to learn more** about their role in the series, including:
 </div>
 
 
----
 
 ### The Women In Jesus's Ministry
+
+{{book.divider_minor}}
 
 <!-- CHARACTER -->
 
@@ -2257,9 +2279,10 @@ click to learn more** about their role in the series, including:
 </div>
 
 
----
 
 ### Jesus's Family
+
+{{book.divider_minor}}
 
 
 <!-- CHARACTER -->
@@ -2528,9 +2551,10 @@ click to learn more** about their role in the series, including:
 
 
 
----
 
 ### Jesus's Friends
+
+{{book.divider_minor}}
 
 <!-- CHARACTER -->
 
@@ -2772,9 +2796,10 @@ click to learn more** about their role in the series, including:
 </div>
 
 
----
 
 ### Religious Leaders
+
+{{book.divider_minor}}
 
 <!-- CHARACTER -->
 
@@ -3075,9 +3100,10 @@ click to learn more** about their role in the series, including:
 </div>
 
 
----
 
 ### The Romans and Herodians
+
+{{book.divider_minor}}
 
 
 <!-- CHARACTER -->
@@ -3414,9 +3440,10 @@ click to learn more** about their role in the series, including:
 </div>
 
 
----
 
 ### Miracle Recipients
+
+{{book.divider_minor}}
 
 
 <!-- CHARACTER -->

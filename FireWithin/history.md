@@ -1,7 +1,18 @@
 # Revision History
 
-Each release of my _**"Fire Within"**_ Bible Study Guide is documented
+{{book.divider_page}}
+
+Each release of the _**Fire Within**_ Bible Study Guide is documented
 on this page.
+
+**A NOTE on Version Numbering:** _**Fire Within**_ uses a
+`vMajor.Minor` versioning scheme. 
+Major releases will end in a `.0` version number 
+_(e.g., [v24.0](#v24_0))_, 
+while subsequent minor releases increment the second number 
+_(e.g., [v24.1](#v24_1), [v24.2](#v24_2))_.
+
+
 
 <!-- 
 
@@ -24,6 +35,8 @@ on this page.
 
 
 ## Summary:
+
+{{book.divider_minor}}
 
 Release           | What                 | *When*
 ------------------|----------------------|------------------
@@ -93,13 +106,15 @@ Release           | What                 | *When*
 
 ## Details:
 
+{{book.divider_minor}}
+
 
 <!-- ************************************************************* -->
 <br/>
 <h3 id="v28_2" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v28.2 - The Chosen Season 6, Site Enhancements & more <i>(TBD)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - {{book.TCSeason6}} is now being released - _covering the 24 hours of
   the events surrounding Jesus’ death_.  Episodes and additional content
@@ -153,7 +168,7 @@ Release           | What                 | *When*
 <h3 id="v28_1" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v28.1 - Add "The Singing Bible" Resource <i>(Oct 15, 2026)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added new {{book.TheSingingBible}} resource in the {{book.BibleResources}} section.
 
@@ -173,7 +188,7 @@ Release           | What                 | *When*
 <h3 id="v28_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v28.0 - Removal of Daily Devotions <i>(Oct 1, 2026)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Removal of Daily Devotions
 
@@ -213,7 +228,7 @@ Release           | What                 | *When*
 <h3 id="v27_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v27.0 - Incremental Sermon Series Synchronization <i>(Sep 22, 2026)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - **Incremental Sermon Series Synchronization**
 
@@ -272,7 +287,7 @@ Release           | What                 | *When*
 <h3 id="v26_4" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v26.4 - Sync Sermons and Various Fixes <i>(Sep 34 2026)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Synced Current Sermon Series
   * {{book.Colossians}} Series (Sundays)
@@ -335,7 +350,7 @@ Release           | What                 | *When*
 <h3 id="v26_3" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v26.3 - Sync Sermons and Small Group <i>(Aug 25, 2026)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Synced Current Sermon Series
   * {{book.Colossians}} Series (Sundays)
@@ -362,7 +377,7 @@ Release           | What                 | *When*
 <h3 id="v26_2" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v26.2 - Sync Sermons <i>(June 16, 2026)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Synced Current Sermon Series
   * {{book.Colossians}} Series (Sundays)
@@ -382,7 +397,7 @@ Release           | What                 | *When*
 <h3 id="v26_1" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v26.1 - Sync Sermons, Easter & more <i>(April 14, 2026)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Synced Current Sermon Series
   * {{book.Philippians}} Series (Sundays)
@@ -401,7 +416,7 @@ Release           | What                 | *When*
 <h3 id="v26_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v26.0 - Daily Devotions <i>(Mar 17, 2026)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - {{book.DailyDevotions}} from Gary Hamrick are now available!!
 
@@ -412,7 +427,7 @@ Release           | What                 | *When*
 <h3 id="v25_6" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v25.6 - Sync Sermons, Small Group & more <i>(Mar 10, 2026)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Synced Current Sermon Series
   * {{book.Philippians}} Series (Sundays)
@@ -432,7 +447,7 @@ Release           | What                 | *When*
 <h3 id="v25_5" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v25.5 - Sync Sermons, Thanksgiving, Christmas, End Times, Q&A <i>(Jan 7, 2026)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Synced Current Sermon Series
   * {{book.Ephesians}} Series (Sundays) _... nothing new this iteration_
@@ -454,7 +469,7 @@ Release           | What                 | *When*
 <h3 id="v25_4" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v25.4 - Sync Sermons, Small Group, The Chosen <i>(Dec 1, 2025)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Synced Current Sermon Series
   * {{book.Ephesians}} Series (Sundays)
@@ -473,7 +488,7 @@ Release           | What                 | *When*
 <h3 id="v25_3" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v25.3 - Billion Bible App Installs, Sync Sermons, Chosen Updates <i>(Nov 19, 2025)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added new {{book.SpecialEvents}} Page: {{book.billion}}
 
@@ -492,7 +507,7 @@ Release           | What                 | *When*
 <h3 id="v25_2" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v25.2 - Sync Sermons, Chosen Updates, Memory Verses <i>(Oct 20, 2025)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Synced Current Sermon Series
   * {{book.Galatians}} Series (Sundays)
@@ -516,7 +531,7 @@ Release           | What                 | *When*
 <h3 id="v25_1" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v25.1 - Sync Sermons, Sept Memory Verses, Deep Dives & more <i>(Aug 24, 2025)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Synced Current Sermon Series
   * {{book.2Kings}} Series (Mid Week)
@@ -540,7 +555,7 @@ Release           | What                 | *When*
 <h3 id="v25_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v25.0 - Chosen Season 5, House of David, Aug Mem Verses & more <i>(July 25, 2025)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - **{{book.TheChosen}}** page was updated to include {{book.TCSeason5M}}!
 
@@ -563,7 +578,7 @@ Release           | What                 | *When*
 <h3 id="v24_9" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v24.9 - July Memory Verses & Sync Current Sermon Series <i>(July 3, 2025)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added FBM's July Memory Verses in {{book.Memorization}} page -
   Psalms 18:30, 2 Peter 3:9, 1 Thessalonians 3:13
@@ -600,7 +615,7 @@ Release           | What                 | *When*
 <h3 id="v24_8" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v24.8 - June Memory Verses & Sync Current Sermon Series <i>(May 22, 2025)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added FBM's June Memory Verses in {{book.Memorization}} page - Ephesians 4:31-32 & Hebrews 3:12-14
 
@@ -623,7 +638,7 @@ Release           | What                 | *When*
 <h3 id="v24_7" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v24.7 - Chosen Updates, Memory Verse, & Sermon Sync <i>(May 1, 2025)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - **{{book.TheChosen}}** page was updated as follows
   * a new **{{book.TCCharactersM}}** section promotes a **Visual Guide**
@@ -652,7 +667,7 @@ Release           | What                 | *When*
 <h3 id="v24_6" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v24.6 - April Memory Verses & Sync Current Sermon Series <i>(Mar 26, 2025)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added FBM's April Memory Verses in {{book.Memorization}} page - 1 John 1:9 & Romans 3:21-23
 
@@ -670,7 +685,7 @@ Release           | What                 | *When*
 <h3 id="v24_5" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v24.5 - Released FBM "25 in 25" Memorization App & more <i>(Feb 25, 2025)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Released {{book.FBM}} {{book.25in25}} **Isolated** Memorization App.
 
@@ -683,7 +698,7 @@ Release           | What                 | *When*
 <h3 id="v24_4" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v24.4 - March Memory Verses & more <i>(Feb 22, 2025)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Enhanced {{book.Memorization}} page as follows:
 
@@ -705,7 +720,7 @@ Release           | What                 | *When*
 <h3 id="v24_3" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v24.3 - Web-Site Analytics & more <i>(Feb 18, 2025)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Enabled Google Analytics for wiiBridges.com (and FireWithin) to
   monitor overall activity (unfortunately NOT bandwidth).
@@ -726,7 +741,7 @@ Release           | What                 | *When*
 <h3 id="v24_2" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v24.2 - Memorization Page Enhancements & more <i>(Feb 13, 2025)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Enhanced {{book.Memorization}} page as follows:
 
@@ -745,7 +760,7 @@ Release           | What                 | *When*
 <h3 id="v24_1" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v24.1 - Memorization Page Enhancements & more <i>(Feb 6, 2025)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Enhanced {{book.Memorization}} page as follows:
 
@@ -798,7 +813,7 @@ Release           | What                 | *When*
 <h3 id="v24_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v24.0 - Memorize God's Word & more <i>(Jan 29, 2025)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added new {{book.Memorization}} page.
 - Update Current {{book.2Corinthians}} Series (Sundays)
@@ -812,7 +827,7 @@ Release           | What                 | *When*
 <h3 id="v23_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v23.0 - Questions and Answers & more <i>(Jan 7, 2025)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added new {{book.QA}} section.
 - Update Current {{book.2Corinthians}} Series (Sundays)
@@ -824,7 +839,7 @@ Release           | What                 | *When*
 <h3 id="v22_7" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v22.7 - Update Current Sermon Series <i>(Jan 1, 2025)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Update Current {{book.1Corinthians}} Series (Sundays)
 - Update Current {{book.1Kings}} Series (Mid Week)
@@ -835,7 +850,7 @@ Release           | What                 | *When*
 <h3 id="v22_6" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v22.6 - Update Current Sermon Series <i>(Dec 3, 2024)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Update Current {{book.1Corinthians}} Series (Sundays)
 - Update Current {{book.1Kings}} Series (Mid Week)
@@ -848,7 +863,7 @@ Release           | What                 | *When*
 <h3 id="v22_5" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v22.5 - Update Current Sermon Series <i>(Nov 13, 2024)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Update Current {{book.1Corinthians}} Series (Sundays)
 - Update Current {{book.1Kings}} Series (Mid Week)
@@ -859,7 +874,7 @@ Release           | What                 | *When*
 <h3 id="v22_4" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v22.4 - Update Current Sermon Series <i>(Oct 19, 2024)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Update Current {{book.1Corinthians}} Series (Sundays)
 - Update Current {{book.1Kings}} Series (Mid Week)
@@ -872,7 +887,7 @@ Release           | What                 | *When*
 <h3 id="v22_3" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v22.3 - Added Election Day Sermons for 2024 <i>(Sep 14, 2024)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added {{book.ElectionDaySermons}} for 2024
 - Added delayed Study Guide for {{book.Romans}} sermon: "Crushing Satan"
@@ -884,7 +899,7 @@ Release           | What                 | *When*
 <h3 id="v22_2" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v22.2 - Update Current Sermon Series <i>(Sep 4, 2024)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Update Current {{book.Romans}} Series (Sundays)
 - Update Current {{book.1Kings}} Series (Mid Week) **NO CHANGE**
@@ -895,7 +910,7 @@ Release           | What                 | *When*
 <h3 id="v22_1" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v22.1 - Chosen Season 4 & Sermon Series Updates <i>(July 30, 2024)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - **{{book.TheChosen}}** page was updated to include {{book.TCSeason4M}}
 - <mark>Exciting:</mark> **{{book.TheChosen}}** page now includes
@@ -911,7 +926,7 @@ Release           | What                 | *When*
 <h3 id="v22_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v22.0 - Email/Password Authentication <i>(July 23, 2024)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 User account authentication has moved from a phone-based SMS text
 message, to an email/password.  This enhancement avoids additional
@@ -972,7 +987,7 @@ sign-ins are "long lived".
 <h3 id="v21_4" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v21.4 - Update Current Sermon Series <i>(May 22, 2024)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Update Current {{book.Romans}} Series (Sundays)
 - Update Current {{book.1Kings}} Series (Mid Week)
@@ -984,7 +999,7 @@ sign-ins are "long lived".
 <h3 id="v21_3" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v21.3 - Update Current Sermon Series <i>(May 13, 2024)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Update Current {{book.Romans}} Series (Sundays)
 - Update Current {{book.2Samuel}} Series (Mid Week)
@@ -996,7 +1011,7 @@ sign-ins are "long lived".
 <h3 id="v21_2" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v21.2 - Misc <i>(Mar 5, 2024)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - **{{book.TheChosen}}** refinements:
   * Re-formated the sections of the {{book.TCOverviewM}}/{{book.TCUsageM}} and added "Casting Instructions".
@@ -1012,7 +1027,7 @@ sign-ins are "long lived".
 <h3 id="v21_1" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v21.1 - The Chosen, & more <i>(Feb 27, 2024)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - **{{book.TheChosen}}** page is now available, that consolidates
   links for the series/episodes, and devotions!
@@ -1036,7 +1051,7 @@ sign-ins are "long lived".
 <h3 id="v21_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v21.0 - Device Sync <i>(Feb 21, 2024)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - This is a **Major Release** that allows you to **synchronize your state
   across all of your devices** _(laptop, phone, tablet, etc.)_!  Your state
@@ -1051,7 +1066,7 @@ sign-ins are "long lived".
 <h3 id="v20_1" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v20.1 - Misc <i>(Dec 22, 2023)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Minor adjustments to the {{book.MyFaith}} page.
 
@@ -1061,7 +1076,7 @@ sign-ins are "long lived".
 <h3 id="v20_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v20.0 - Book Completion <i>(Dec 16, 2023)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 This is a **Major Release** that finialized **All Books of the Bible**!
 This includes:
@@ -1126,7 +1141,7 @@ Other enhancements include:
 <h3 id="v19_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v19.0 - Selectable Translations, Book Completions, & more <i>(Dec 5, 2023)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - **User Preferences** are now supported through the {{book.Settings}} page!
   Through this resource, you may now:
@@ -1156,7 +1171,7 @@ Other enhancements include:
 <h3 id="v18_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v18.0 - Lamentations, Current Events & more <i>(Aug 23, 2023)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added {{book.Lamentations}} to my Study Guide, done in conjunction with
   my local Church's Small Group _(cooresponding to this time)_.
@@ -1174,7 +1189,7 @@ Other enhancements include:
 <h3 id="v17_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v17.0 - Jeremiah <i>(Jun 3, 2023)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added {{book.Jeremiah}} to my Study Guide, done in conjunction with
   my local Church's Small Group _(cooresponding to this time)_.
@@ -1187,7 +1202,7 @@ Other enhancements include:
 <h3 id="v16_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v16.0 - Complete the Torah <i>(Mar 1, 2023)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added the remaining books of the Tora _(the Old Testament Law of Moses)_:
   * {{book.Leviticus}}
@@ -1202,7 +1217,7 @@ Other enhancements include:
 <h3 id="v15_1" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v15.1 - Misc <i>(Dec 8, 2022)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Refined {{book.MyFaith}} section.
 
@@ -1212,7 +1227,7 @@ Other enhancements include:
 <h3 id="v15_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v15.0 - Misc <i>(Dec 2, 2022)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added {{book.CurrentEvents}} to my Study Guide.
 - Added "My Small Group" section to the {{book.John}} study.
@@ -1223,7 +1238,7 @@ Other enhancements include:
 <h3 id="v14_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v14.0 - John <i>(Nov 30, 2022)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added {{book.John}} to my Study Guide.
 
@@ -1236,7 +1251,7 @@ Other enhancements include:
 <h3 id="v13_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v13.0 - Exodus <i>(Nov 24, 2022)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added {{book.Exodus}} to my Study Guide.
 
@@ -1249,7 +1264,7 @@ Other enhancements include:
 <h3 id="v12_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v12.0 - Specials <i>(Nov 23, 2022)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added Specials to my Study Guide ({{book.Thanksgiving}},
   {{book.Christmas}}).
@@ -1262,7 +1277,7 @@ Other enhancements include:
 <h3 id="v11_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v11.0 - Minor Prophets <i>(Oct 25, 2022)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added the Minor Prophets to my Study Guide ({{book.Hosea}},
   {{book.Amos}}, {{book.Jonah}}, {{book.Micah}}).
@@ -1276,7 +1291,7 @@ Other enhancements include:
 <h3 id="v10_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v10.0 - Genesis <i>(Aug 17, 2022)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added {{book.Genesis}} to my Study Guide.
 
@@ -1288,7 +1303,7 @@ Other enhancements include:
 <h3 id="v9_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v9.0 - Galatians <i>(May 3, 2022)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added {{book.Galatians}} to my Study Guide.
 
@@ -1301,7 +1316,7 @@ Other enhancements include:
 <h3 id="v8_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v8.0 - Romans <i>(Apr 30, 2022)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added {{book.Romans}} to my Study Guide.
 
@@ -1314,7 +1329,7 @@ Other enhancements include:
 <h3 id="v7_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v7.0 - Corinthians <i>(Mar 28, 2022)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added {{book.1Corinthians}} and {{book.2Corinthians}} to my Study Guide.
 
@@ -1327,7 +1342,7 @@ Other enhancements include:
 <h3 id="v6_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v6.0 - Thessalonians <i>(Mar 6, 2022)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added {{book.1Thessalonians}} and {{book.2Thessalonians}} to my Study Guide.
 
@@ -1341,7 +1356,7 @@ Other enhancements include:
 <h3 id="v5_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v5.0 - Daniel <i>(Jan 23, 2022)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added {{book.Daniel}} to my Study Guide.
 
@@ -1355,7 +1370,7 @@ Other enhancements include:
 <h3 id="v4_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v4.0 - Mark <i>(Jan 9, 2022)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added {{book.Mark}} to my Study Guide.
 
@@ -1368,7 +1383,7 @@ Other enhancements include:
 <h3 id="v3_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v3.0 - Acts <i>(Oct 4, 2021)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added {{book.Acts}} to my Study Guide.
 
@@ -1382,7 +1397,7 @@ Other enhancements include:
 <h3 id="v2_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v2.0 - Luke <i>(Aug 1, 2021)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 - Added {{book.Luke}} to my Study Guide.
 
@@ -1396,7 +1411,7 @@ Other enhancements include:
 <h3 id="v1_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
   v1.0 - Revelation <i>(Nov 15, 2020)</i>
 </h3>
-<br/>
+<br/>[Back to Summary](#summary)
 
 **This is where it all began ... _my initial release_**
 

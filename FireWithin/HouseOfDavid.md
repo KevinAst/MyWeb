@@ -2,10 +2,14 @@
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Overview](#overview)
 - [Season 1](#season-1)
 
 ## Overview
+
+{{book.divider_minor}}
 
 **House of David** tells the story of the ascent of the biblical
 figure, David, who becomes the most celebrated king of Israel. The
@@ -27,6 +31,8 @@ All Deep Dives _(see DD links)_ are provided by
 a popular YouTube Channel that reviews Christian Media content.
 
 ## Season 1
+
+{{book.divider_minor}}
 
 P{ inject('<div data-fw-desc style="display: none;">') }P
 

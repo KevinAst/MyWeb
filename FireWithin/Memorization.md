@@ -5,6 +5,8 @@ P{ inject('<span id="ContainsReflectiveMemorizationData"></span>') }P
 
 ## At a Glance
 
+{{book.divider_TOC}}
+
 M{ toc({
    entries: [
     { href: `#overview`,    label: `Overview`,                                           },
