@@ -1,5 +1,7 @@
 ## Beyond the Series
 
+{{book.divider_page}}
+
 Beyond the Series is a collection of sermons that fall outside of
 Cornerstone's normal verse-by-verse studies.  These sermons provide
 additional opportunities to dig into God's Word, and are arranged
@@ -7,6 +9,8 @@ chronologically by date.
 
 
 ### At a Glance
+
+{{book.divider_TOC}}
 
 - [2021](#2021-beyond-the-series)
 - [2022](#2022-beyond-the-series)
@@ -17,6 +21,8 @@ chronologically by date.
 
 
 ## 2021 Beyond the Series
+
+{{book.divider_minor}}
 
 {{book.CornerstoneChapel}}
 
@@ -38,6 +44,8 @@ M{ sermonSeries({
 
 ## 2022 Beyond the Series
 
+{{book.divider_minor}}
+
 {{book.CornerstoneChapel}}
 
 M{ sermonSeries({
@@ -56,6 +64,8 @@ M{ sermonSeries({
 
 
 ## 2023 Beyond the Series
+
+{{book.divider_minor}}
 
 {{book.CornerstoneChapel}}
 
@@ -77,6 +87,8 @@ M{ sermonSeries({
 
 ## 2025 Beyond the Series
 
+{{book.divider_minor}}
+
 {{book.CornerstoneChapel}}
 
 M{ sermonSeries({
@@ -92,6 +104,8 @@ M{ sermonSeries({
 
 
 ## 2026 Beyond the Series
+
+{{book.divider_minor}}
 
 {{book.CornerstoneChapel}}
 

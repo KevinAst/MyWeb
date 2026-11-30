@@ -1,6 +1,10 @@
 ## BEYOND a Billion - the Bible App reaches a billion installs!
 
+{{book.divider_page}}
+
 ### At a Glance
+
+{{book.divider_TOC}}
 
 - [The Bible App](#the-bible-app)
 - [The Milestone](#the-milestone)
@@ -10,6 +14,8 @@
 
 
 ### The Bible App
+
+{{book.divider_minor}}
 
 How do **you** use the
 [Bible App](https://www.bible.com/)
@@ -26,6 +32,8 @@ opened the door for billions to access God’s Word like never before.
 
 ### The Milestone
 
+{{book.divider_minor}}
+
 In November of 2025, a major milestone was achieved: **One Billion
 Installs of the Bible App!** YouVersion **celebrated this
 milestone with a [live stream event](https://www.bible.com/billion).**
@@ -36,6 +44,8 @@ memorable worship experience I’ve seen in years**.
 
 
 ### The Focus
+
+{{book.divider_minor}}
 
 While technology made this achievement possible _(just as the printing
 press did in the late 1400s)_, the focus of this event was NOT
@@ -53,6 +63,8 @@ Center](https://en.wikipedia.org/wiki/Paycom_Center), packed with
 historic celebration of the Bible through worship and storytelling.
 
 ### The People
+
+{{book.divider_minor}}
 
 There were **many worship leaders present**, like **Phil Wickham**
 _(This Is Our God)_, **Cece Winans** _(Goodness of God)_, **Brooke
@@ -92,6 +104,8 @@ however that **two stood out** _for me_:
   - M{ bibleLink(`rom.10.13@@Romans 10:14`) }M ... _all who call on the name of the Lord shall be saved_
 
 ### Watch It
+
+{{book.divider_minor}}
 
 **I would encourage everyone to make time and watch this event.**  You can
 replay it here: [BEYOND a Billion](https://www.bible.com/billion)

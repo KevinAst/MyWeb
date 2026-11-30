@@ -1,7 +1,11 @@
 ## Bible Resources
 
+{{book.divider_page}}
+
 
 ### At a Glance
+
+{{book.divider_TOC}}
 
 - [Languages of the Bible](#languages-of-the-bible)
 - [Bible Commentary](#bible-commentary)
@@ -10,9 +14,9 @@
 - [My Small Group](MySmallGroup.md)
 
 
----
-
 ### Languages of the Bible
+
+{{book.divider_major}}
 
 Using the following Historical Categories:
 
@@ -98,9 +102,9 @@ and spreading the Christian Scriptures throughout the early church.
    - **Additional Note:** Helped Christianity spread throughout the eastern regions beyond the Greek- and Latin-speaking churches.
 
 
----
-
 ### Bible Commentary
+
+{{book.divider_major}}
 
 A Bible Commentary for Everyone _(by David Guzik)_!
 
@@ -110,9 +114,9 @@ Site: <a title="Launch this site in a new window" target="_blank" href="https://
 > - Simply select a Bible Book & Chapter!
 
 
----
-
 ### Eye Witness Bible Series
+
+{{book.divider_major}}
 
 A fascinating behind-the-scenes study of the people and stories that
 are bedrock to the Christian faith. Ancient stories that still echo
@@ -124,9 +128,9 @@ Site: <a title="Launch this site in a new window" target="_blank" href="https://
 > - Select a series & play!
 
 
----
-
 ### The Singing Bible
+
+{{book.divider_major}}
 
 Experience God's Word in a unique and memorable way — **the entire
 Bible set to song!**
@@ -171,8 +175,9 @@ Greek and Hebrew in clear, natural English, with an emphasis on
 reading, study, memorization, and evangelism.
 
 
----
 ### My Small Group
+
+{{book.divider_major}}
 
 This is the Study Guide for My Small Group at {{book.FBM}}.
 

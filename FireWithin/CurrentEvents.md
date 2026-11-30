@@ -1,6 +1,10 @@
 # Current Events
 
+{{book.divider_page}}
+
 ### At a Glance
+
+{{book.divider_TOC}}
 
 - [Life](#life)
 - [Marriage & Divorce](#marriage--divorce)
@@ -9,6 +13,8 @@
 - [Moral Decay](#moral-decay)
 
 ## Life
+
+{{book.divider_minor}}
 
 {{book.CornerstoneChapel}}
 
@@ -25,6 +31,8 @@ M{ sermonSeries({
 
 ## Marriage & Divorce
 
+{{book.divider_minor}}
+
 {{book.CornerstoneChapel}}
 
 M{ sermonSeries({
@@ -40,6 +48,8 @@ M{ sermonSeries({
 
 
 ## Election Day Sermons
+
+{{book.divider_minor}}
 
 {{book.CornerstoneChapel}}
 
@@ -89,6 +99,8 @@ M{ sermonSeries({
 
 ## LGBTQ
 
+{{book.divider_minor}}
+
 {{book.CornerstoneChapel}}
 
 M{ sermonSeries({
@@ -104,6 +116,8 @@ M{ sermonSeries({
 
 
 ## Moral Decay
+
+{{book.divider_minor}}
 
 M{ sermonSeries({
   includeStudyGuide: true,

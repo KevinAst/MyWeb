@@ -1,8 +1,12 @@
 # My Small Group
 
+{{book.divider_page}}
+
 This is the Study Guide of My Small Group at {{book.FBM}}.
 
 ### At a Glance
+
+{{book.divider_TOC}}
 
 > **NOTE:** *Entries are in chronological order of study*
 
@@ -23,6 +27,8 @@ This is the Study Guide of My Small Group at {{book.FBM}}.
 
 
 ## John Series (12/2022)
+
+{{book.divider_major}}
 
 {{book.FBM}} ... FireWithin Study Link: {{book.John}}
 
@@ -64,6 +70,8 @@ M{ sermonSeries({
 
 ## Jeremiah/Lamentations Series (06/2023)
 
+{{book.divider_major}}
+
 {{book.FBM}} ... FireWithin Study Link: {{book.Jeremiah}}, {{book.Lamentations}}
 
 M{ sermonSeries({
@@ -89,6 +97,8 @@ M{ sermonSeries({
 
 ## Mark Series (09/2023)
 
+{{book.divider_major}}
+
 {{book.FBM}} ... FireWithin Study Link: {{book.Mark}}
 
 M{ sermonSeries({
@@ -113,6 +123,8 @@ M{ sermonSeries({
 
 
 ## Genesis Series (12/2023)
+
+{{book.divider_major}}
 
 {{book.FBM}} ... FireWithin Study Link: {{book.Genesis}}
 
@@ -154,6 +166,8 @@ M{ sermonSeries({
 
 ## Acts Series (06/2024)
 
+{{book.divider_major}}
+
 {{book.FBM}} ... FireWithin Study Link: {{book.Acts}}
 
 M{ sermonSeries({
@@ -192,6 +206,8 @@ M{ sermonSeries({
 
 ## Exodus/Leviticus Series (12/2024)
 
+{{book.divider_major}}
+
 {{book.FBM}} ... FireWithin Study Link: {{book.Exodus}}, {{book.Leviticus}}
 
 M{ sermonSeries({
@@ -217,6 +233,8 @@ M{ sermonSeries({
 
 ## 1/2 Peter Series (03/2025)
 
+{{book.divider_major}}
+
 {{book.FBM}} ... FireWithin Study Link: {{book.1Peter}}, {{book.2Peter}}
 
 M{ sermonSeries({
@@ -240,6 +258,8 @@ M{ sermonSeries({
 }) }M
 
 ## Psalms Series (06/2025)
+
+{{book.divider_major}}
 
 {{book.FBM}} ... FireWithin Study Link: {{book.Psalms}}
 
@@ -267,6 +287,8 @@ M{ sermonSeries({
 
 ## Numbers & Deuteronomy Series (09/2025)
 
+{{book.divider_major}}
+
 {{book.FBM}} ... FireWithin Study Link: {{book.Numbers}}, {{book.Deuteronomy}}
 
 M{ sermonSeries({
@@ -291,6 +313,8 @@ M{ sermonSeries({
 
 
 ## Matthew Series (12/2025)
+
+{{book.divider_major}}
 
 {{book.FBM}} ... FireWithin Study Link: {{book.Matthew}}
 
@@ -330,6 +354,8 @@ M{ sermonSeries({
 
 ## Joshua, Judges, & Ruth Series (06/2026)
 
+{{book.divider_major}}
+
 {{book.FBM}} ... FireWithin Study Link: {{book.Joshua}}, {{book.Judges}}, {{book.Ruth}}
 
 M{ sermonSeries({
@@ -355,6 +381,8 @@ M{ sermonSeries({
 
 ## Romans Series (09/2026)
 
+{{book.divider_major}}
+
 {{book.FBM}} ... FireWithin Study Link: {{book.Romans}}
 
 M{ sermonSeries({
@@ -379,6 +407,9 @@ M{ sermonSeries({
 
 
 ## 1 Samuel Series (12/2026)
+
+{{book.divider_major}}
+
 {{book.FBM}} ... FireWithin Study Link: {{book.1Samuel}}
 
 M{ sermonSeries({

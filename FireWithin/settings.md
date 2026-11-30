@@ -1,5 +1,7 @@
 # Settings
 
+{{book.divider_page}}
+
 The _**"Fire Within"**_ Bible Study Guide has a small number of **User
 Preference** settings _(found here)_, which are retained between
 sessions.  In other words, you can leave the site and come back, and
@@ -7,7 +9,18 @@ these settings will be remembered.
 
 M{ injectSyncNote(`settings`) }M
 
+
+## At a Glance
+
+{{book.divider_TOC}}
+
+- [Bible Translation](#bible-translation)
+- [User Account](#user-account)
+
+
 ## Bible Translation
+
+{{book.divider_major}}
 
 All scripture references within this site utilize the [YouVersion
 Bible App](https://www.youversion.com/), which supports many different
@@ -36,6 +49,8 @@ Bar.
 
 
 ## User Account
+
+{{book.divider_major}}
 
 P{ inject('<div class="panel guest" id="sign-in-form-guest">') }P
 
