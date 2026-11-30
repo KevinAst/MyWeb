@@ -175,10 +175,18 @@ NO RAW DATA HERE ... QA.md is our master
 
 
   X  7. 08/10/2022                             <<< Part 6/6     <<< NO YouTube TIME SLICE ... Focus: Difficult Bible Questions -and- Practical Questions living out your Christian walk
-        Questions, Answers and More                                 DO THIS: just embed it without questions?
+        Questions, Answers and More
         Pastor Jimmy Mullen
         ... CS: https://cornerstonechapel.net/teaching/20220810/
         ... YT: https://www.youtube.com/watch?v=lvI_lW3PiwE
+        NOTE: There is NO YouTube TIME SLICE
+              - INITIALLY I embedded the video without the questions
+              - TODO: ?? Listen to this session AND manually recordthe TIME SLICE
+                * ? retain same format as YouTube HERE:
+                  00:00 - Introduction
+                  00:49 - 1. Question 1
+                * ? update FireWithin with all questions
+                * ? email cornerstone with YouTube update -also- highlighting FireWithin Q&A Resource
 
 
       >> Q&A 2022 (Year-End) ... KJB: added 11/26/2026

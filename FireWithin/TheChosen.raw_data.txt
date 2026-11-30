@@ -1289,7 +1289,12 @@ M - Members Only Content ... Minimum $5/mo
     * Episode 5
     *-----------
 
-  - JESUS MOCKED BY HEROD, Worshipped By David | The Chosen Season 6 Episode 5 DEEP DIVE
+  > KJB: OUCH - this was initally `open to all` and the next day it was `Members Only` 
+         * ?? should I leave this in
+           - I don't really understand their heuristics
+             ... they may switch back-and-forth over time (not sure)
+             >>> KEY: A quick check of `Members Only` from last year is STILL `Members Only`
+M - JESUS MOCKED BY HEROD, Worshipped By David | The Chosen Season 6 Episode 5 DEEP DIVE
     ... https://www.youtube.com/watch?v=abzdWLoYgOw
     abzdWLoYgOw@@HerodMocksJesus
 

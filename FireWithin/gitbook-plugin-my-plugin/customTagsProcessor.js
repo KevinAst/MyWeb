@@ -1356,6 +1356,18 @@ function summarizeSermonSeries() {
   // start our table
   content += `<table class="sermon-history"><tbody>`;
 
+  // identify the current Sunday/MidWeek sermonSeries entry
+  let curSundayEntry  = undefined;
+  let curMidWeekEntry = undefined;
+  sortedSeries.forEach( (sermonSeries) => {
+    if (sermonSeries.sundays) {
+      curSundayEntry = sermonSeries;
+    }
+    else {
+      curMidWeekEntry = sermonSeries;
+    }
+  });
+
   // enumerate each table entry
   sortedSeries.forEach( (sermonSeries) => {
 
@@ -1377,6 +1389,9 @@ function summarizeSermonSeries() {
     var   bookLink      = `<a title="${bookHoverText}" href="${book}.html">${bookLabel}</a>`
     if (archived) {
       bookLink = `<s>${bookLink}</s>`; // visually strike-out entries that have been archived
+    }
+    if (sermonSeries === curSundayEntry || sermonSeries === curMidWeekEntry) {
+      bookLink = `<r>${bookLink}</r>`; // visually color current series in red
     }
 
     // generate header when year changes
