@@ -41,5 +41,8 @@ M{ sermonSeries({
     {                 divider: `2025` },
     { id: `20251126`, sermon: `Thanksgiving Eve Service 2025`,                                                                },
     { id: `20251130`, sermon: `Sunday Service Of Thanksgiving (Pastor Andy Wagner)`,                                          },
+    {                 divider: `2026` },
+    { id: `20261125`, sermon: `Thanksgiving Eve Service 2026`,                                                                },
+    { id: `20261129`, sermon: `Sunday Thanksgiving Service (Pastor Andy Wagner)`,      scripture: `deu.8@@Deuteronmoy 8`,     },
   ]
 }) }M
