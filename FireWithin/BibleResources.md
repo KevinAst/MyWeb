@@ -8,7 +8,7 @@
 {{book.divider_TOC}}
 
 - [Languages of the Bible](#languages-of-the-bible)
-- [Bible Commentary](#bible-commentary)
+- [Enduring Word Bible Commentary](#enduring-word-bible-commentary)
 - [Eye Witness Bible Series](#eye-witness-bible-series)
 - [The Singing Bible](#the-singing-bible)
 - [My Small Group](MySmallGroup.md)
@@ -102,7 +102,7 @@ and spreading the Christian Scriptures throughout the early church.
    - **Additional Note:** Helped Christianity spread throughout the eastern regions beyond the Greek- and Latin-speaking churches.
 
 
-### Bible Commentary
+### Enduring Word Bible Commentary
 
 {{book.divider_major}}
 

@@ -134,8 +134,8 @@ Release                 | What                 | *When*
       languages in use during the writing of the Bible. This section
       is also referenced from both the {{book.OldTestament}} and
       {{book.NewTestament}} pages.
-    - Bible Commentary - The existing content has been retained, with
-      an updated name (previously called Bible Commentary). ?? provide newly renamed link
+    - {{book.EnduringWordBibleCommentary}} - The existing content has been retained, with
+      an updated name (previously called Bible Commentary).
     - {{book.EyeWitnessBibleSeries}} - A new resource highlighting the
       people and stories central to the Christian faith.
     - {{book.TheSingingBible}} - The existing content has been
