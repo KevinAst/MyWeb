@@ -69,7 +69,9 @@ function preProcessPage(page) {
                        page.path === 'start.md'    || // Getting Started
                        page.path === 'MyFaith.md'  || // My Faith
                        page.path === 'history.md';    // Revision History
-  upperRightContent += (upperRightContent ? `<br/>` : ``) + currentSermonSeries;
+  if (!excludedPage) {
+    upperRightContent += (upperRightContent ? `<br/>` : ``) + currentSermonSeries;
+  }
 
   //***
   //*** Generate our Upper Right Content on select pages (when defined)
