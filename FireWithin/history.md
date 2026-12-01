@@ -43,7 +43,7 @@ on this page.
 
 Release                 | What                 | *When*
 ------------------------|----------------------|------------------
-<r>[v29.0](#v29_0)</r>  | The Chosen Season 6, Bible Resources, Site Enhancements & more | *TBD*
+<r>[v29.0](#v29_0)</r>  | The Chosen Season 6, Bible Resources, Site Enhancements & more | *Dec 1, 2026*
 [v28.1](#v28_1)         | Add "The Singing Bible" Resource          | *Oct 15, 2026*
 <r>[v28.0](#v28_0)</r>  | Removal of Daily Devotions                | *Oct 1, 2026*
 <r>[v27.0](#v27_0)</r>  | Incremental Sermon Series Synchronization | *Sep 22, 2026*
@@ -115,7 +115,7 @@ Release                 | What                 | *When*
 <!-- ************************************************************* -->
 <br/>
 <h3 id="v29_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
-  <r>v29.0</r> - The Chosen Season 6, Bible Resources, Site Enhancements & more <i>(TBD)</i>
+  <r>v29.0</r> - The Chosen Season 6, Bible Resources, Site Enhancements & more <i>(Dec 1, 2026)</i>
 </h3>
 <br/>[Back to Summary](#summary)
 
@@ -181,8 +181,6 @@ Release                 | What                 | *When*
 
   {{book.divider_TOC}}
 
-
-- ?? Work-In-Progress: itemize MORE feature enhancements :-)
 
 
 
