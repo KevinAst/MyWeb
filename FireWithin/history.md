@@ -5,12 +5,13 @@
 Each release of the _**Fire Within**_ Bible Study Guide is documented
 on this page.
 
-**A NOTE on Version Numbering:** _**Fire Within**_ uses a
-`vMajor.Minor` versioning scheme. 
-Major releases will end in a `.0` version number 
-_(e.g., [v24.0](#v24_0))_, 
-while subsequent minor releases increment the second number 
-_(e.g., [v24.1](#v24_1), [v24.2](#v24_2))_.
+> **A NOTE on Version Numbers:** _**Fire Within**_ uses a
+> `vMajor.Minor` versioning scheme. 
+>
+> - Major releases will end in a `.0` version number 
+>   _(e.g., [v24.0](#v24_0))_, 
+> - while subsequent minor releases increment the second number 
+>   _(e.g., [v24.1](#v24_1), [v24.2](#v24_2), etc.)_.
 
 
 
@@ -40,7 +41,7 @@ _(e.g., [v24.1](#v24_1), [v24.2](#v24_2))_.
 
 Release           | What                 | *When*
 ------------------|----------------------|------------------
-[v28.2](#v28_2)   | The Chosen Season 6, Site Enhancements & more | *TBD*
+[v29.0](#v29_0)   | The Chosen Season 6, Bible Resources, Site Enhancements & more | *TBD*
 [v28.1](#v28_1)   | Add "The Singing Bible" Resource          | *Oct 15, 2026*
 [v28.0](#v28_0)   | Removal of Daily Devotions                | *Oct 1, 2026*
 [v27.0](#v27_0)   | Incremental Sermon Series Synchronization | *Sep 22, 2026*
@@ -111,53 +112,67 @@ Release           | What                 | *When*
 
 <!-- ************************************************************* -->
 <br/>
-<h3 id="v28_2" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
-  v28.2 - The Chosen Season 6, Site Enhancements & more <i>(TBD)</i>
+<h3 id="v29_0" style="margin: 10px 0px; border-width: 5px 0px; padding: 5px; border-style: solid;">
+  v29.0 - The Chosen Season 6, Bible Resources, Site Enhancements & more <i>(TBD)</i>
 </h3>
 <br/>[Back to Summary](#summary)
 
-- {{book.TCSeason6}} is now being released - _covering the 24 hours of
-  the events surrounding Jesus’ death_.  Episodes and additional content
-  will be added as it is available.
+- {{book.TCSeason6}} is now being released, _covering the 24 hours
+  surrounding the events of Jesus' death_. The season will be
+  introduced progressively, with episodes and additional content added
+  as they become available.
 
 
-- The {{book.SpecialEvents}} section was re-organized as follows:
-  * {{book.BeyondTheSeries}} has moved out of {{book.SpecialEvents}}, and now resides just below {{book.SermonSeries}}.
-    <br/>This section is now indexed by year.
-  * {{book.BibleResources}} has moved out of {{book.SpecialEvents}}, and now resides just below {{book.SpecialEvents}}.
-  * {{book.QA}} has moved just below {{book.EndTimes}}.
+- The {{book.BibleResources}} page has undergone a significant enhancement and reorganization.
+  * The page has been moved out of the {{book.SpecialEvents}} section
+    and promoted to a top-level entry (positioned just below
+    {{book.SpecialEvents}}).
+  * The page now includes the following resources:
+    - {{book.LanguagesOfTheBible}} - A new section exploring the
+      languages in use during the writing of the Bible. This section
+      is also referenced from both the {{book.OldTestament}} and
+      {{book.NewTestament}} pages.
+    - Bible Commentary - The existing content has been retained, with
+      an updated name (previously called Bible Commentary). ?? provide newly renamed link
+    - {{book.EyeWitnessBibleSeries}} - A new resource highlighting the
+      people and stories central to the Christian faith.
+    - {{book.TheSingingBible}} - The existing content has been
+      retained, with a streamlined overview.
+    - {{book.MySmallGroup}} - Relocated from the {{book.SpecialEvents}} page.
+      * Each study series now includes its starting date.
+      * Added the new 2026 Winter series (M{ bibleLink(`1sa.1@@1 Samuel`) }M).
 
 
-- The {{book.TheSingingBible}} overview has been streamlined.
+- The {{book.BeyondTheSeries}} page has been enhanced and
+  reorganized as follows:
+  * The page has been moved out of the {{book.SpecialEvents}} section
+    and promoted to a top-level entry (positioned just below
+    {{book.SermonSeries}}). Since it serves as a corollary to the
+    {{book.SermonSeries}} page, this placement provides a more logical
+    organization.
+  * It's content is now indexed by year.
 
 
-- The {{book.CurSermonSeries}} quick reference links has expanded to include most FireWithin pages _(please refer to the top-right of each page)_.
+- The {{book.CurSermonSeries}} quick-reference links (located
+  at the top-right of the page) are now available on most FireWithin
+  pages. Given the value of this resource, its visibility has been
+  expanded to make it more readily accessible. A few exceptions
+  remain, primarily on selected introductory pages.
 
 
-- The {{book.MySmallGroup}} section was enhanced as follows:
-  * This guide was moved to the {{book.BibleResources}} section (from {{book.SpecialEvents}}).
-  * The starting date was correlated to each of the series.
-  * The new 2026 winter series was added (M{ bibleLink(`1sa.1@@1 Samuel`) }M).
+- The {{book.QA}} page has been restructured and enhanced as follows:
+  * All entries are now cataloged by year (both Mid-Year and Year-End).
+  * The previously missing 2022 Q&A series have been added.
+  * The page has been repositioned just below {{book.EndTimes}}.
 
 
-- The {{book.QA}} page has been restructured as follows:
-  * All entries are now cataloged by year _(both Mid-Year and Year-End)_
-  * 2022 Q&A series were added _(previously all 2022 were missing)_
+- All {{book.BibleProject}} links, throughout FireWithin, now direct
+  users to the site's main entry point.
 
 
-- A new {{book.LanguagesOfTheBible}} section was created in
-  {{book.BibleResources}}, and referenced in both the
-  {{book.OldTestament}} and {{book.NewTestament}}.
-
-
-- A new {{book.EyeWitnessBibleSeries}} resource was added to the
-  {{book.BibleResources}} page.
-
-
-- All {{book.BibleProject}} links now reference the site entry point.
-
-
-- Visually enhanced the sections of all pages with stylized horizontal dividers.  For example:
+- All FireWithin pages have been visually enhanced with stylized
+  horizontal dividers to provide clearer distinction between
+  sections. For example:
 
   {{book.divider_TOC}}
 
