@@ -1,5 +1,7 @@
 # M{ bibleLink(`ezk.1@@Ezekiel`) }M
 
+{{book.divider_page}}
+
 The book of Ezekiel wrestles with the exile of God's people into
 Assyria and the departure of God's presence from the
 temple. Eventually, the temple will be destroyed, and it's Ezekiel's
@@ -19,11 +21,18 @@ in Jesus!
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Ezekiel Overview](#ezekiel-overview)
+  * [NIV](#Ezekiel_Overview_NIV)
+  * [Bible Project](#Ezekiel_Overview_BP)
+  * [Spoken Gospel](#Ezekiel_Overview_SG)
 - [2019 Ezekiel Series (Sundays)](#2019-ezekiel-series-sundays)
 
 
 ## Ezekiel Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -31,6 +40,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -68,6 +79,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Ezekiel Diagram**
@@ -93,6 +106,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`EfIJsnuzHCk`) }M
 
@@ -101,6 +116,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2019 Ezekiel Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

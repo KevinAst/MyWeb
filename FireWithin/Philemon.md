@@ -1,5 +1,7 @@
 # M{ bibleLink(`phm.1@@Philemon`) }M
 
+{{book.divider_page}}
+
 The letter of Philemon is written to the master of a runaway slave. In
 it, the apostle Paul asks the master to accept his runaway not as a
 slave but as a brother and partner.
@@ -8,12 +10,19 @@ slave but as a brother and partner.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Philemon Overview](#philemon-overview)
+  * [NIV](#Philemon_Overview_NIV)
+  * [Bible Project](#Philemon_Overview_BP)
+  * [Spoken Gospel](#Philemon_Overview_SG)
 - [2010 Philemon Series (Sundays)](#2010-philemon-series-sundays)
 - [2018 Philemon Series (Mid Week)](#2018-philemon-series-mid-week)
 
 
 ## Philemon Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -21,6 +30,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -59,6 +70,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Philemon Diagram**
@@ -77,6 +90,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`uXdzpJqgRwk`) }M
 
@@ -84,6 +99,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2010 Philemon Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -98,6 +115,8 @@ M{ sermonSeries({
 
 
 ## 2018 Philemon Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

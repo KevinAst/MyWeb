@@ -1,5 +1,7 @@
 # M{ bibleLink(`eph.1@@Ephesians`) }M
 
+{{book.divider_page}}
+
 Ephesians is written to a church divided. In fact, it’s written to a
 world divided. We are divided from God and each other because we are
 ruled by the author of division, Satan. But Ephesians says that in
@@ -12,12 +14,19 @@ and is working within us to bring unity where there was division.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Ephesians Overview](#ephesians-overview)
+  * [NIV](#Ephesians_Overview_NIV)
+  * [Bible Project](#Ephesians_Overview_BP)
+  * [Spoken Gospel](#Ephesians_Overview_SG)
 - [2017 Ephesians Series (Mid Week)](#2017-ephesians-series-mid-week)
 - [2025 Ephesians Series (Sundays)](#2025-ephesians-series-sundays)
 
 
 ## Ephesians Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -25,6 +34,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -64,6 +75,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Ephesians Diagram**
@@ -82,6 +95,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`oJUVc_fpA14`) }M
 
@@ -90,6 +105,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2017 Ephesians Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -110,6 +127,8 @@ M{ sermonSeries({
 
 
 ## 2025 Ephesians Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

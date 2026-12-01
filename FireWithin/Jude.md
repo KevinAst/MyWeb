@@ -1,5 +1,7 @@
 # M{ bibleLink(`jud.1@@Jude`) }M
 
+{{book.divider_page}}
+
 In Jude’s day, there was a destructive belief secretly spreading in
 the early church. A group of believers were teaching that God’s love
 on the cross effectively canceled his moral commands. So Jude, the
@@ -10,11 +12,18 @@ people to fight for the faith given to them by Jesus.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Jude Overview](#jude-overview)
+  * [NIV](#Jude_Overview_NIV)
+  * [Bible Project](#Jude_Overview_BP)
+  * [Spoken Gospel](#Jude_Overview_SG)
 - [2011 Jude Series (Sundays)](#2011-jude-series-sundays)
 - [2020 Jude Series (Mid Week)](#2020-jude-series-mid-week)
 
 ## Jude Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -22,6 +31,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -56,6 +67,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Jude Diagram**
@@ -74,6 +87,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`aU2OacXzgjk`) }M
 
@@ -81,6 +96,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2011 Jude Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -93,6 +110,8 @@ M{ sermonSeries({
 
 
 ## 2020 Jude Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

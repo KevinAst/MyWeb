@@ -1,5 +1,7 @@
 # M{ bibleLink(`lam.1@@Lamentations`) }M
 
+{{book.divider_page}}
+
 Lamentations is like a eulogy. But instead of mourning a loved one's
 passing, this book laments over the death of Israel and her
 temple. The mourners admit they are responsible for Israel's demise
@@ -11,10 +13,17 @@ hope–God's mercies are new every morning!
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Lamentations Overview](#lamentations-overview)
+  * [NIV](#Lamentations_Overview_NIV)
+  * [Bible Project](#Lamentations_Overview_BP)
+  * [Spoken Gospel](#Lamentations_Overview_SG)
 - [2019 Lamentations Series (Sundays)](#2019-lamentations-series-sundays)
 
 ## Lamentations Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -22,6 +31,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -56,6 +67,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Lamentations Diagram**
@@ -74,6 +87,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`ZjG3ys9DLcI`) }M
 
@@ -83,6 +98,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2019 Lamentations Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

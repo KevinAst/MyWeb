@@ -1,5 +1,7 @@
 # M{ bibleLink(`jas.1@@James`) }M
 
+{{book.divider_page}}
+
 The book of James introduces us to the wisdom of Jesus. Jesus’ wisdom
 is simple but revolutionary. Jesus’ wisdom says that, like flowers
 come from buried seeds, true life comes from death.
@@ -8,12 +10,19 @@ come from buried seeds, true life comes from death.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [James Overview](#james-overview)
+  * [NIV](#James_Overview_NIV)
+  * [Bible Project](#James_Overview_BP)
+  * [Spoken Gospel](#James_Overview_SG)
 - [2010 James Series (Sundays)](#2010-james-series-sundays)
 - [2019 James Series (Mid Week)](#2019-james-series-mid-week)
 
 
 ## James Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -21,6 +30,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -58,6 +69,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **James Diagram**
@@ -76,6 +89,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`ai7kRHaXjtI`) }M
 
@@ -84,6 +99,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2010 James Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -101,6 +118,8 @@ M{ sermonSeries({
 
 
 ## 2019 James Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

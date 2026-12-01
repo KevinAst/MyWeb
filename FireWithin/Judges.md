@@ -1,5 +1,7 @@
 # M{ bibleLink(`jdg.1@@Judges`) }M
 
+{{book.divider_page}}
+
 The book of Judges is a book of saviors and of judgments. Israel's
 leaders were supposed to save Israel from their sinful enemies in the
 Promised Land. But as the book goes on Israel's saviors, and Israel
@@ -12,11 +14,18 @@ who both saves us from our enemies and from God's judgment.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Judges Overview](#judges-overview)
+  * [NIV](#Judges_Overview_NIV)
+  * [Bible Project](#Judges_Overview_BP)
+  * [Spoken Gospel](#Judges_Overview_SG)
 - [2014 Judges Series (Sundays)](#2014-judges-series-sundays)
 - [2022 Judges Series (Mid Week)](#2022-judges-series-mid-week)
 
 ## Judges Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -24,6 +33,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -65,6 +76,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Judges Diagram**
@@ -83,6 +96,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`IRvDm7PJsAc`) }M
 
@@ -91,6 +106,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2014 Judges Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -112,6 +129,8 @@ M{ sermonSeries({
 
 
 ## 2022 Judges Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

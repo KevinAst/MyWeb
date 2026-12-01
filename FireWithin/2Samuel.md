@@ -1,5 +1,7 @@
 # M{ bibleLink(`2sa.1@@2 Samuel`) }M
 
+{{book.divider_page}}
+
 The books of 1&2 Samuel narrate the beginning of Israel's monarchy
 with the rise and fall of King Saul and King David. The true King of
 Israel will humbly listen to God's word, and God's Kingdom will be
@@ -13,12 +15,19 @@ every proud king to bow.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [2 Samuel Overview](#2-samuel-overview)
+  * [NIV](#2Samuel_Overview_NIV)
+  * [Bible Project](#2Samuel_Overview_BP)
+  * [Spoken Gospel](#2Samuel_Overview_SG)
 - [2014 2 Samuel Series (Sundays)](#2014-2-samuel-series-sundays)
 - [2023 2 Samuel Series (Mid Week)](#2023-2-samuel-series-mid-week)
 
 
 ## 2 Samuel Overview
+
+{{book.divider_major}}
 
 
 <!-- *** NIV Intro ****************************** -->
@@ -27,6 +36,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -74,6 +85,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **2 Samuel Diagram**
@@ -92,6 +105,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`I97PwEJ5Ok0`) }M
 
@@ -100,6 +115,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2014 2 Samuel Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -123,6 +140,8 @@ M{ sermonSeries({
 
 
 ## 2023 2 Samuel Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

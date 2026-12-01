@@ -1,5 +1,7 @@
 # M{ bibleLink(`2ch.1@@2 Chronicles`) }M
 
+{{book.divider_page}}
+
 The books of 1 and 2 Chronicles tell Israel's story from creation
 through exile, focusing on God's faithfulness to his promises despite
 his people's unfaithfulness. Written to returning exiles rebuilding
@@ -15,12 +17,19 @@ the true God.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [2 Chronicles Overview](#2-chronicles-overview)
+  * [NIV](#2Chronicles_Overview_NIV)
+  * [Bible Project](#2Chronicles_Overview_BP)
+  * [Spoken Gospel](#2Chronicles_Overview_SG)
 - [2015 2 Chronicles Series (Sundays)](#2015-2-chronicles-series-sundays)
 - [2026 2 Chronicles Series (Mid Week)](#2026-2-chronicles-series-mid-week)
 
 
 ## 2 Chronicles Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -28,6 +37,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -85,6 +96,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **2 Chronicles Diagram**
@@ -103,6 +116,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`DsJ1TKOr5wA`) }M
 
@@ -111,6 +126,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2015 2 Chronicles Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -128,6 +145,8 @@ M{ sermonSeries({
 }) }M
 
 ## 2026 2 Chronicles Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

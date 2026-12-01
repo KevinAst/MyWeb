@@ -1,5 +1,7 @@
 # M{ bibleLink(`neh.1@@Nehemiah`) }M
 
+{{book.divider_page}}
+
 God wants to live with us. We see this truth in Ezra and
 Nehemiah. Ezra and Nehemiah are two books that tell one story—the
 story of Israel coming home. Israel had been exiled from their land
@@ -15,11 +17,19 @@ makes a way for us to live in his presence.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Nehemiah Overview](#nehemiah-overview)
+  * [NIV](#Nehemiah_Overview_NIV)
+  * [Bible Project](#Nehemiah_Overview_BP)
+  * [Spoken Gospel](#Nehemiah_Overview_SG)
 - [2016 Nehemiah Series (Sundays)](#2016-nehemiah-series-sundays)
+- [2026 Nehemiah Series (Mid Week)](#2026-nehemiah-series-mid-week)
 
 
 ## Nehemiah Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -27,6 +37,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -84,6 +96,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Nehemiah Diagram**
@@ -102,6 +116,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 **{{book.SpokenGospel}}**
 M{ youTube(`bszz_ReGfXQ`) }M
@@ -110,6 +126,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2016 Nehemiah Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -129,5 +147,27 @@ M{ sermonSeries({
     { id: `20160417`, sermon: `Patient Perseverance`,                                                  scripture: `neh.6@@Nehemiah 6`,       },
     { id: `20160424`, sermon: `Building up our Spiritual Walls`,                                       scripture: `neh.7@@Nehemiah 7-10`,    },
     { id: `20160501`, sermon: `The Test of Time`,                                                      scripture: `neh.11@@Nehemiah 11-13`,  },
+  ]
+}) }M
+
+
+
+## 2026 Nehemiah Series (Mid Week)
+
+{{book.divider_major}}
+
+{{book.CornerstoneChapel}}
+
+**Note:** _This is the <mark>current Mid Week series</mark>, and will be updated as new sermons are published :-)_
+
+M{ sermonSeries({
+  // collapsibleSectionID: 'ss-neh-2026',
+  includeStudyGuide: false,
+  seriesType: 'MidWeek',
+  entries: [
+    { id: `20261028`, sermon: `A Burden, A Prayer, A Mission: Intro to Nehemiah`,                         scripture: `neh.1@@Nehemiah 1-2:10`,  },
+    { id: `20261104`, sermon: `Humility & Harmony (Pastor Andy Wagner)`,                                  scripture: `neh.2@@Nehemiah 2-3`,     },
+    { id: `20261111`, sermon: `Standing Strong in the Faith`,                                             scripture: `neh.4@@Nehemiah 4-5`,     },
+    { id: `20261118`, sermon: `Don't Let the Enemy Distract You`,                                         scripture: `neh.6@@Nehemiah 6-7`,     },
   ]
 }) }M

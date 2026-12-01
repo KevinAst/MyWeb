@@ -1,5 +1,7 @@
 # M{ bibleLink(`heb.1@@Hebrews`) }M
 
+{{book.divider_page}}
+
 The book of Hebrews was written to Jewish believers who were being
 persecuted for following Jesus. Through their Scriptures, priests, and
 prophets, God had given the Jewish people good things: a law, a
@@ -18,12 +20,19 @@ will they endure persecution to receive what is better in Jesus?
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Hebrews Overview](#hebrews-overview)
+  * [NIV](#Hebrews_Overview_NIV)
+  * [Bible Project](#Hebrews_Overview_BP)
+  * [Spoken Gospel](#Hebrews_Overview_SG)
 - [2010 Hebrews Series (Sundays)](#2010-hebrews-series-sundays)
 - [2019 Hebrews Series (Mid Week)](#2019-hebrews-series-mid-week)
 
 
 ## Hebrews Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -31,6 +40,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -74,6 +85,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Hebrews Diagram**
@@ -92,6 +105,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`Jssm1ZUDTW0`) }M
 
@@ -100,6 +115,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2010 Hebrews Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -123,6 +140,8 @@ M{ sermonSeries({
 
 
 ## 2019 Hebrews Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

@@ -1,16 +1,22 @@
 # Old Testament
 
+{{book.divider_page}}
+
 The Old Testament includes 39 books which were written long before Jesus was born.
 
 <p style="text-align: center;">
 <img class="diagram"
      src="OldTestament.jpg"
      alt="Old Testament"
-     width="80%">
+     width="40%">
 </p>
+
+{{book.divider_minor}}
 
 The Old Testament books are divided into five groups 
 _([find out more](https://overviewbible.com/old-testament-books/))_:
+
+> see: {{book.LanguagesOfTheBible}}
 
 1. Torah (Law of Moses):
    - M{ completedCheckBox(`Genesis`) }M        {{book.Genesis}}

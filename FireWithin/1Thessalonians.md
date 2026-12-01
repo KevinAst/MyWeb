@@ -1,5 +1,7 @@
 # M{ bibleLink(`1th.1@@1 Thessalonians`) }M
 
+{{book.divider_page}}
+
 Paul has heard a good report on the church at Thessalonica, and
 encourages the persecuted believers to "excel still more" in faith,
 hope, and love.
@@ -15,7 +17,12 @@ oppressing them.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [1 Thessalonians Overview](#1-thessalonians-overview)
+  * [NIV](#1Thessalonians_Overview_NIV)
+  * [Bible Project](#1Thessalonians_Overview_BP)
+  * [Spoken Gospel](#1Thessalonians_Overview_SG)
 - [2010 1 Thessalonians Series (Sundays)](#2010-1-thessalonians-series-sundays)
 - [2018 1 Thessalonians Series (Mid Week)](#2018-1-thessalonians-series-mid-week)
 - [2026 1 Thessalonians Series (Sundays)](#2026-1-thessalonians-series-sundays)
@@ -23,12 +30,16 @@ oppressing them.
 
 ## 1 Thessalonians Overview
 
+{{book.divider_major}}
+
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
   id:     '1Thessalonians_Overview_NIV',
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -70,6 +81,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **1 Thessalonians Diagram**
@@ -88,6 +101,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`Wb6Hhzl8Gyk`) }M
 
@@ -96,6 +111,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2010 1 Thessalonians Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -111,12 +128,14 @@ M{ sermonSeries({
   entries: [
     { id: `20100425`, sermon: `TXT@@Archived: What Does the Lord's Return Mean (Part 1)?`, scripture: `1th.1@@1 Thess 1-3`, },
     { id: `20100502`, sermon: `TXT@@Archived: What Does the Lord's Return Mean (Part 2)?`, scripture: `1th.4@@1 Thess 4-5`, },
-    { id: `20100509`, sermon:                `What Does the Lord's Return Mean (Part 3)?`, scripture: `2th.1@@2 Thess`,     },
+    { id: `20100509`, sermon: `TXT@@Archived: What Does the Lord's Return Mean (Part 3)?`, scripture: `2th.1@@2 Thess`,     },
   ]
 }) }M
 
 
 ## 2018 1 Thessalonians Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -134,9 +153,9 @@ M{ sermonSeries({
 
 ## 2026 1 Thessalonians Series (Sundays)
 
-{{book.CornerstoneChapel}}
+{{book.divider_major}}
 
-**Note:** _This is the <mark>current Sunday series</mark>, and will be updated as new sermons are published :-)_
+{{book.CornerstoneChapel}}
 
 M{ sermonSeries({
   seriesType: 'Sundays',
@@ -145,5 +164,6 @@ M{ sermonSeries({
     { id: `20260913`, sermon: `The Second Coming of Christ: Reasons to Rejoice`,                          scripture: `1th.2@@1 Thessalonians 2:19-20`,        },
     { id: `20261004`, sermon: `The Second Coming of Christ: Loving Others while Waiting for His Return`,  scripture: `1th.3.11-13@@1 Thessalonians 3:11-13`,  },
     { id: `20261011`, sermon: `The Second Coming of Christ: Ready for the Rapture`,                       scripture: `1th.4@@1 Thessalonians 4`,              },
+    { id: `20261101`, sermon: `The Second Coming of Christ: Body, Soul, and Spirit Sanctification`,       scripture: `1th.5@@1 Thessalonians 5`,              },
   ]
 }) }M

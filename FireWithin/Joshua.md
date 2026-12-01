@@ -1,5 +1,7 @@
 # M{ bibleLink(`jos.1@@Joshua`) }M
 
+{{book.divider_page}}
+
 Joshua is about how we can live with God again. Israel's ancestral
 land has been taken over by the Canaanites. But God appoints Joshua to
 lead his people back onto their land and into battle. This meant the
@@ -11,12 +13,19 @@ with God again.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Joshua Overview](#joshua-overview)
+  * [NIV](#Joshua_Overview_NIV)
+  * [Bible Project](#Joshua_Overview_BP)
+  * [Spoken Gospel](#Joshua_Overview_SG)
 - [2014 Joshua Series (Sundays)](#2014-joshua-series-sundays)
 - [2021 Joshua Series (Mid Week)](#2021-joshua-series-mid-week)
 
 
 ## Joshua Overview
+
+{{book.divider_major}}
 
 
 <!-- *** NIV Intro ****************************** -->
@@ -25,6 +34,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -66,6 +77,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Joshua Diagram**
@@ -84,6 +97,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`TtgQDsPO2G4`) }M
 
@@ -91,6 +106,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2014 Joshua Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -113,6 +130,8 @@ M{ sermonSeries({
 
 
 ## 2021 Joshua Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

@@ -1,5 +1,7 @@
 # M{ bibleLink(`mal.1@@Malachi`) }M
 
+{{book.divider_page}}
+
 What happens when the priests who are supposed to clean others have
 become polluted themselves? Throughout Israel's history, the Levitical
 priests were meant to remove the stain of sin through sacrifice. But
@@ -14,12 +16,19 @@ whole world.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Malachi Overview](#malachi-overview)
+  * [NIV](#Malachi_Overview_NIV)
+  * [Bible Project](#Malachi_Overview_BP)
+  * [Spoken Gospel](#Malachi_Overview_SG)
 - [2013 Malachi Series (Mid Week)](#2013-malachi-series-mid-week)
 - [2020 Malachi Series (Sundays)](#2020-malachi-series-sundays)
 
 
 ## Malachi Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -27,6 +36,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -61,6 +72,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Malachi Diagram**
@@ -79,6 +92,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`cglQ0KKr1Bw`) }M
 
@@ -86,6 +101,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2013 Malachi Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -102,6 +119,8 @@ M{ sermonSeries({
 
 
 ## 2020 Malachi Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

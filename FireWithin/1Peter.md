@@ -1,5 +1,7 @@
 # M{ bibleLink(`1pe.1@@1 Peter`) }M
 
+{{book.divider_page}}
+
 Peter the apostle begins his letter to churches enduring hostility,
 telling them that being chosen in Jesus means choosing to be
 exiled. He does this to show them they are not alone. The good news of
@@ -10,12 +12,19 @@ been joined to a new family grounded in Jesus.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [1 Peter Overview](#1-peter-overview)
+  * [NIV](#1Peter_Overview_NIV)
+  * [Bible Project](#1Peter_Overview_BP)
+  * [Spoken Gospel](#1Peter_Overview_SG)
 - [2011 1 Peter Series (Sundays)](#2011-1-peter-series-sundays)
 - [2019 1 Peter Series (Mid Week)](#2019-1-peter-series-mid-week)
 
 
 ## 1 Peter Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -23,6 +32,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -63,6 +74,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **1 Peter Diagram**
@@ -81,6 +94,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`763lN1683rI`) }M
 
@@ -89,6 +104,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2011 1 Peter Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -105,6 +122,8 @@ M{ sermonSeries({
 
 
 ## 2019 1 Peter Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

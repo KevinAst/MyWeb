@@ -1,5 +1,7 @@
 # M{ bibleLink(`1jn.1@@1 John`) }M
 
+{{book.divider_page}}
+
 In his letters, John encourages a congregation under attack by a group
 of false teachers he calls antichrists. These antichrists are
 preaching a message contrary to the Gospel and doing all they can to
@@ -12,12 +14,19 @@ around us.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [1 John Overview](#1-john-overview)
+  * [NIV](#1John_Overview_NIV)
+  * [Bible Project](#1John_Overview_BP)
+  * [Spoken Gospel](#1John_Overview_SG)
 - [2011 1 John Series (Sundays)](#2011-1-john-series-sundays)
 - [2020 1 John Series (Mid Week)](#2020-1-john-series-mid-week)
 
 
 ## 1 John Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -25,6 +34,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -59,6 +70,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **1 John Diagram**
@@ -77,6 +90,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`V2qam7JV2as`) }M
 
@@ -84,6 +99,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2011 1 John Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -99,6 +116,8 @@ M{ sermonSeries({
 
 
 ## 2020 1 John Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

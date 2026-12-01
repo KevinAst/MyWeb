@@ -115,14 +115,19 @@
 - [Sermon Series](SermonSeries.md)
   * [Current Series](SermonSeries.md#current-series)
   * [Series History](SermonSeries.md#series-history)
+    - [Latest Series](SermonSeries.md#current-entries)
+
+----
+- [Beyond the Series](BeyondTheSeries.md)
+  * [2021](BeyondTheSeries.md#2021-beyond-the-series)
+  * [2022](BeyondTheSeries.md#2022-beyond-the-series)
+  * [2023](BeyondTheSeries.md#2023-beyond-the-series)
+  * [2025](BeyondTheSeries.md#2025-beyond-the-series)
+  * [2026](BeyondTheSeries.md#2026-beyond-the-series)
+
 
 ----
 - [Specials](SpecialEvents.md)
-  * [Beyond the Series](BeyondTheSeries.md)
-  * [Questions and Answers](QA.md)
-  * [Bible Resources](BibleResources.md)
-    - [Bible Commentary](BibleResources.md#bible-commentary)
-    - [The Singing Bible](BibleResources.md#the-singing-bible)
   * [Holidays](Holidays.md)
     - [Thanksgiving](Thanksgiving.md)
     - [Christmas](Christmas.md)
@@ -134,7 +139,16 @@
     - [LGBTQ](CurrentEvents.md#lgbtq)
     - [Moral Decay](CurrentEvents.md#moral-decay)
   * [End Times](EndTimes.md)
+  * [Questions and Answers](QA.md)
   * [BEYOND a Billion](billion.md)
+
+----
+- [Bible Resources](BibleResources.md)
+  * [Languages of the Bible](BibleResources.md#languages-of-the-bible)
+  * [Through the Word](BibleResources.md#through-the-word)
+  * [Enduring Word Bible Commentary](BibleResources.md#enduring-word-bible-commentary)
+  * [Eye Witness Bible Series](BibleResources.md#eye-witness-bible-series)
+  * [The Singing Bible](BibleResources.md#the-singing-bible)
   * [My Small Group](MySmallGroup.md)
 
 ----

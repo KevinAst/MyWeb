@@ -1,5 +1,7 @@
 # Getting Started
 
+{{book.divider_page}}
+
 FireWithin is a site designed to help believers study, remember, and
 apply God's Word through carefully organized biblical resources. In
 essence, it is a collection of trusted resources designed for Bible
@@ -37,6 +39,8 @@ Among other things, FireWithin:
 
 ## At a Glance
 
+{{book.divider_TOC}}
+
 - [Quick Start](#quick-start)
 - [Basic Appearance](#basic-appearance)
 - [Going Home](#going-home)
@@ -51,6 +55,8 @@ Among other things, FireWithin:
 
 
 ## Quick Start
+
+{{book.divider_minor}}
 
 If you are visually inclined, watch this presentation on how to use
 Fire Within.  It will walk you through all the details!
@@ -151,6 +157,8 @@ M{ youTube(`mpLuM7uXTq8`) }M
 
 ## Basic Appearance
 
+{{book.divider_minor}}
+
 You can change the basic appearance of the site through the **Text
 Menu**, found in the upper-left of the page.  You can change the
 &bull; text size &bull; display font &bull; and color theme _(I prefer
@@ -166,6 +174,8 @@ the "Night" theme, giving you a dark mode)_.
 
 ## Going Home
 
+{{book.divider_minor}}
+
 The **Home** menu _(found in the upper-right of the page)_ will take
 you back to the wiiBridges home page.
 
@@ -178,6 +188,8 @@ you back to the wiiBridges home page.
 </center>
 
 ## Left Nav Bar
+
+{{book.divider_minor}}
 
 The books of the Bible are accessed through the **Left Nav Bar**.
 They are found in the Old and New Testament sections, which are
@@ -210,6 +222,8 @@ expand or contract the **Left Nav Bar**.
 
 ## Scripture References
 
+{{book.divider_minor}}
+
 Throughout this site, there are over 3,000 scripture references!
 
 As an example, consider: M{ bibleLink(`jhn.3.16@@John 3:16`) }M
@@ -230,6 +244,8 @@ As an example, consider: M{ bibleLink(`jhn.3.16@@John 3:16`) }M
 
 ## Bible Translation
 
+{{book.divider_minor}}
+
 The YouVersion Bible App supports many different Bible Translations.
 
 FireWithin allows you to specify which translation you wish to use
@@ -242,6 +258,8 @@ Check out the {{book.BibleTranslation}} setting!!
 <!-- 
 
 ## Search
+
+{{book.divider_minor}}
 
 KJB: Search feature does NOT work very well ... nix this (commented out)
 
@@ -257,6 +275,8 @@ pros.
 
 
 ## Resource Links
+
+{{book.divider_minor}}
 
 As mentioned in the [Welcome Page](intro.md), this site is merely an
 accumulation of resource links that guide me through the books of the
@@ -279,6 +299,8 @@ track of where you are your study.
 
 
 ## Where Am I?
+
+{{book.divider_minor}}
 
 It can sometimes be hard to remember where you left off in your study
 ... especially when there are a large number of lessons in a series.
@@ -303,6 +325,8 @@ M{ injectSyncNote(`completed checks`) }M
 
 
 ## Cell Phones
+
+{{book.divider_minor}}
 
 Fire Within is capable of running on many different device types,
 including Mobile Devices _(such as Cell Phones and Tablets)_.
@@ -336,6 +360,8 @@ in many different situations:
 
 ## More on Left Nav Bar
 
+{{book.divider_minor}}
+
 One of the biggest differences of Cell Phone usage is the **Left Nav
 Bar** - which behaves differently, depending on how much screen real
 estate you have:
@@ -354,6 +380,8 @@ estate you have:
 
 
 ## Diagrams
+
+{{book.divider_minor}}
 
 In some cases, a presentation or sermon series will use a detailed
 diagram to get their points across.  When this happens _(and I have

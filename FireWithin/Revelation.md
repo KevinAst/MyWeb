@@ -1,5 +1,7 @@
 # M{ bibleLink(`rev.1@@Revelation`) }M
 
+{{book.divider_page}}
+
 The book of Revelation was written to encourage suffering Christians
 with visions that reveal the enthroned Jesus who rules over their
 persecutors and death itself.
@@ -14,7 +16,13 @@ reign with Jesus.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Revelation Overview](#revelation-overview)
+  * [NIV](#Revelation_Overview_NIV)
+  * [Bible Project](#Revelation_Overview_BP)
+  * [Spoken Gospel](#Revelation_Overview_SG)
+  * [Revelation Timeline](#Revelation_Timeline)
 - [Books](#books)
 - [2011 Revelation Series (Sundays)](#2011-revelation-series-sundays)
 - [2020 Revelation Series (Mid Week)](#2020-revelation-series-mid-week)
@@ -22,12 +30,16 @@ reign with Jesus.
 
 ## Revelation Overview
 
+{{book.divider_major}}
+
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
   id:     'Revelation_Overview_NIV',
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -71,6 +83,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Revelation Diagram**
@@ -92,6 +106,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`yb8IBvdFC2Y`) }M
 
@@ -105,6 +121,8 @@ P{ collapsibleSection({
   initialExpansion: 'open',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.CornerstoneChapel}}**
 
 M{ zoomableImg(`RevelationTimeline_CS`) }M
@@ -115,6 +133,8 @@ P{ collapsibleSectionEnd() }P
 
 ## Books
 
+{{book.divider_major}}
+
 Pastor Gary has written a book on Revelation!
 
 - [Standing on the Edge of Eternity](https://www.amazon.com/Standing-Edge-Eternity-According-Revelation-ebook/dp/B0DX1XVLZJ/):
@@ -123,6 +143,8 @@ Pastor Gary has written a book on Revelation!
 
 
 ## 2011 Revelation Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -155,6 +177,8 @@ M{ sermonSeries({
 
 
 ## 2020 Revelation Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

@@ -1,5 +1,7 @@
 # M{ bibleLink(`col.1@@Colossians`) }M
 
+{{book.divider_page}}
+
 _"Jesus is not enough."_ This was the message of a group of Colossian
 heretics. So the apostle Paul writes to correct the error and remind a
 church in crisis that Jesus is always enough. He is the center of
@@ -10,12 +12,19 @@ there freedom from the powers of guilt and shame.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Colossians Overview](#colossians-overview)
+  * [NIV](#Colossians_Overview_NIV)
+  * [Bible Project](#Colossians_Overview_BP)
+  * [Spoken Gospel](#Colossians_Overview_SG)
 - [2018 Colossians Series (Mid Week)](#2018-colossians-series-mid-week)
 - [2026 Colossians Series (Sundays)](#2026-colossians-series-sundays)
 
 
 ## Colossians Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -23,6 +32,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -62,6 +73,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Colossians Diagram**
@@ -80,6 +93,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`EvR4tIZAw7Y`) }M
 
@@ -88,6 +103,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2018 Colossians Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -105,6 +122,8 @@ M{ sermonSeries({
 
 
 ## 2026 Colossians Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

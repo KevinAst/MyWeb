@@ -1,5 +1,7 @@
 # M{ bibleLink(`2ki.1@@2 Kings`) }M
 
+{{book.divider_page}}
+
 1 & 2 Kings form one book on Israel's history. But more importantly,
 they tell a story about death and life. In Kings, everything Israel
 hoped in as a nation fails them. The kings, the temple, the law, and
@@ -14,12 +16,19 @@ to us in the death and resurrection of Jesus.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [2 Kings Overview](#2-kings-overview)
+  * [NIV](#2Kings_Overview_NIV)
+  * [Bible Project](#2Kings_Overview_BP)
+  * [Spoken Gospel](#2Kings_Overview_SG)
 - [2015 2 Kings Series (Sundays)](#2015-2-kings-series-sundays)
 - [2025 2 Kings Series (Mid Week)](#2025-2-kings-series-mid-week)
 
 
 ## 2 Kings Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -27,6 +36,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -74,6 +85,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **2 Kings Diagram**
@@ -92,6 +105,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`kqRrBbYTfaE`) }M
 
@@ -100,6 +115,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2015 2 Kings Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -124,6 +141,8 @@ M{ sermonSeries({
 
 
 ## 2025 2 Kings Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

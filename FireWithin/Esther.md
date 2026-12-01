@@ -1,5 +1,7 @@
 # M{ bibleLink(`est.1@@Esther`) }M
 
+{{book.divider_page}}
+
 In the book of Esther, God is never mentioned, named, or prayed
 to. But despite this fact, God is always working to turn the plans of
 the enemy upside down. God's people are enslaved to the Persian Empire
@@ -14,11 +16,18 @@ upside down.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Esther Overview](#esther-overview)
+  * [NIV](#Esther_Overview_NIV)
+  * [Bible Project](#Esther_Overview_BP)
+  * [Spoken Gospel](#Esther_Overview_SG)
 - [2016 Esther Series (Sundays)](#2016-esther-series-sundays)
 
 
 ## Esther Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -26,6 +35,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -63,6 +74,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Esther Diagram**
@@ -81,6 +94,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`JTEIBAC6DU4`) }M
 
@@ -88,6 +103,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2016 Esther Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

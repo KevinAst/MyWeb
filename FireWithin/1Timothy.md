@@ -1,5 +1,7 @@
 # M{ bibleLink(`1ti.1@@1 Timothy`) }M
 
+{{book.divider_page}}
+
 The apostle Paul sends Timothy to lead a divided and broken church in
 his place. Timothy is inexperienced and overwhelmed by the
 challenge. But in his letters, Paul shows his protege how to remain
@@ -9,12 +11,19 @@ faithful and encourages him with the good news about Jesus.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [1 Timothy Overview](#1-timothy-overview)
+  * [NIV](#1Timothy_Overview_NIV)
+  * [Bible Project](#1Timothy_Overview_BP)
+  * [Spoken Gospel](#1Timothy_Overview_SG)
 - [2010 1 Timothy Series (Sundays)](#2010-1-timothy-series-sundays)
 - [2018 1 Timothy Series (Mid Week)](#2018-1-timothy-series-mid-week)
 
 
 ## 1 Timothy Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -22,6 +31,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -58,6 +69,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **1 Timothy Diagram**
@@ -76,6 +89,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`kr1YfYbSg94`) }M
 
@@ -84,6 +99,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2010 1 Timothy Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -100,6 +117,8 @@ M{ sermonSeries({
 
 
 ## 2018 1 Timothy Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

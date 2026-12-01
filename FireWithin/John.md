@@ -1,5 +1,7 @@
 # M{ bibleLink(`jhn.1@@John`) }M
 
+{{book.divider_page}}
+
 Jesus came to bring God's love and the gift of eternal life to the world.
 
 The Gospel of John shows us many of Jesus’ signs. These signs are
@@ -12,12 +14,19 @@ Jesus is the Son of God who died for our sins.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [John Overview](#john-overview)
+  * [NIV](#John_Overview_NIV)
+  * [Bible Project](#John_Overview_BP)
+  * [Spoken Gospel](#John_Overview_SG)
 - [2015 John Series (Mid Week)](#2015-john-series-mid-week)
 - [2022 John Series (Sundays)](#2022-john-series-sundays)
 
 
 ## John Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -25,6 +34,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -62,6 +73,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **John Diagram**
@@ -83,6 +96,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`Vi2bfQlGY4w`) }M
 
@@ -91,6 +106,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2015 John Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -126,6 +143,8 @@ M{ sermonSeries({
 
 
 ## 2022 John Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

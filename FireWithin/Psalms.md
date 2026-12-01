@@ -1,5 +1,7 @@
 # M{ bibleLink(`psa.1@@Psalms`) }M
 
+{{book.divider_page}}
+
 The Psalms are songs for a people waiting in exile. They spring from
 Israel's history, when people like King David wrote inspired songs
 giving thanks, repenting of sin, affirming God's promises, or asking
@@ -13,11 +15,18 @@ wait in this earthly exile for his return.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Psalms Overview](#psalms-overview)
+  * [NIV](#Psalms_Overview_NIV)
+  * [Bible Project](#Psalms_Overview_BP)
+  * [Spoken Gospel](#Psalms_Overview_SG)
 - [2017 Psalms Series (Sundays)](#2017-psalms-series-sundays)
 
 
 ## Psalms Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -25,6 +34,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -64,6 +75,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Psalms Diagram**
@@ -82,6 +95,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`L6NSw20AkJQ`) }M
 
@@ -90,6 +105,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2017 Psalms Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

@@ -1,5 +1,7 @@
 # M{ bibleLink(`dan.1@@Daniel`) }M
 
+{{book.divider_page}}
+
 Daniel is a collection of stories and visions that give us hope that
 God’s kingdom will eventually prevail over violent world
 goverments. And yes ... there’s a famous story about a lion’s den.
@@ -20,11 +22,18 @@ under his rule.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Daniel Overview](#daniel-overview)
+  * [NIV](#Daniel_Overview_NIV)
+  * [Bible Project](#Daniel_Overview_BP)
+  * [Spoken Gospel](#Daniel_Overview_SG)
 - [2012 Daniel Series (Mid Week)](#2012-daniel-series-mid-week)
 - [2019 Daniel Series (Sundays)](#2019-daniel-series-sundays)
 
 ## Daniel Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -32,6 +41,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -72,6 +83,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Daniel Diagram**
@@ -90,6 +103,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`xtrK2GnZyVg`) }M
 
@@ -98,6 +113,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2012 Daniel Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -123,6 +140,8 @@ M{ sermonSeries({
 
 
 ## 2019 Daniel Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

@@ -1,5 +1,5 @@
 <script>
-// in-line ISOLATION run-time code
+// ISOLATED-PAGE: in-line ISOLATION run-time code
 document.addEventListener("DOMContentLoaded", function() {
     // hide the gitbook naviation controls
     console.log(`adding "isolated-page" css class to <body> making this page truly isolated (CSS will remove links to other pages)`);
@@ -27,8 +27,8 @@ document.addEventListener("DOMContentLoaded", function() {
 > **<mark>Why this summary exits ...</mark>**
 > <br/>
 > <br/> **Pages:  19**           _... in this summary!_
-> <br/> **Albums: 624            _... categorized below!!_
-> <br/> **Photos: 50,843**       _... Yikes!!!_
+> <br/> **Albums: 630            _... categorized below!!_
+> <br/> **Photos: 51,344**       _... Yikes!!!_
 > <br/> **Photos Start in 2017** _... some digitized from 1979 and before_
 
 
@@ -263,6 +263,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
 ### Julian Birthday
 
+- 10/2026: 11 [Julian Turns 11! (10/2026)](https://photos.google.com/share/AF1QipPDO3nWD6ws6jLhnYLGbyucZjryx8gJYoheKIQ5r2SPF-9EnC1DrTwXy65O5WldeA?key=TnZEdUIxWDdDYkFfWF90OE5SX0I3RE83c01mSkVB) _(330 pics)_
 - 09/2025: 10 [Orlando - Julian is 10](https://photos.google.com/share/AF1QipNPwmSW8WDGaKcR4NE9oCLcVyfzdN7QtkUriRMdZjBuaPbcS7fpbuCAx-A5eQAw_w?key=RnVReThPNENTSUJJTEFGS05remVUSkdCLWtGSVdR) _(773 pics)_
 - 10/2024:  9 [Julian is 9](https://photos.google.com/share/AF1QipPyQzqRaGp0_4ogJYkuoncivIIkSyggG8xl3P4wwBPjkuSOQ9FyXi16TA9WkqTAsg?key=SHJ2V09DYmJDWVJNcWtlU1JKSDhUN2JrejFmd0d3) _(207 pics)_
 - 10/2023:  8 [Julian Turns 8](https://photos.google.com/share/AF1QipMeTT8W7G7z6S7Wj9obe-45Jc_DELbhEfkUu9oENZeC_1m2HEw10GQIWog1YavmRw?key=UGVDTmRwdG8xeE5USTI5OUdPRzZlckdjMjdhbWlB) _(518 pics)_
@@ -457,6 +458,9 @@ document.addEventListener("DOMContentLoaded", function() {
 - [Snow Light](https://photos.google.com/share/AF1QipOavFhOBYP6pmR3eNX6HokzWVJHhJv2wSMEKjH0AW2q92oHeMarNvwMyejvbu8Yiw?key=T0VvV3JTTktpSzREQmc1T2FKaTlqZTU5Mkd4VHdB) _(6 pics)_
 
 
+- 2026: [Christmas 2026](https://photos.google.com/share/AF1QipNmaYDuU5czu14Nt3saDfe1zM7Xg4bAaWuedk69OPAnyxnVRaV0650ZNlUlKoTikw?key=am4tMnNoZGZGTnpkcW5UOUM4ZkxXX1Nla1p5eV9n) _(?? pics)_
+
+
 - 2025: [Christmas 2025](https://photos.google.com/share/AF1QipPduoDXVIFxpSlboCsgOZ8nQ7b6IDGLZMzYyHD4-KumbacJQmmJezVPYFxgWIZUjw?key=X1NjbU9fWjZ2bF8xZU11M0hzbGhBekVCV2hIdUdn) _(555 pics)_
 - 2025: [Chandler Christmas Caroling/Fellowship 12/21/2025](https://photos.google.com/share/AF1QipOL3nmUNj_E0ZqH4udoiM7A6eBv3LHIucJlRTLwSME8IZfBV-23rBj-58JOKGevGA?key=RDlyQnpCRjROdUI0SzlBUHVXeFZWa1UzVWpYcFdn) _(32 pics)_
 - 2025: [2025 12 Missouri Botanical Garden - Garden Glow](https://photos.google.com/share/AF1QipOGKOt3Ae357L7aQZOGfXm4bl4BxmTvWxkAHRxatHvOiOrarSYcAJ8lxymnfMXEUQ?key=VG9YMWRoMWJXMmZUM3BNQ0lTV1JUd1RhRVkxRENB) _(75 pics)_
@@ -594,6 +598,8 @@ document.addEventListener("DOMContentLoaded", function() {
 
 ### Outings
 
+- 2026 11: [Eddie & Frankie Run the New York City Marathon (11/01/2026)](https://photos.google.com/share/AF1QipPqFy1Pwcs_NXMV-2pEqHGXT8Gs9UjLkMhnvVqbZ5mUZuTpRgURr1HQ7XUUZciZCA?key=TlRwV0dMaWpHTzRBTTl3RVdFZWc5bTFlTGF2ZVB3) _(148 pics)_
+- 2026 10: [Pickleball with Emily, Gaige, Emerson, & Papaw (10/30/2026)](https://photos.google.com/share/AF1QipOwU5cAhS9bVg6ZiwNBQG4pM6G8Oeu2VVVCh7Nk9oJoc9ZjTaFRGY2FVdXLinz-0w?key=TUNlTDNDcGhWb2cyRlZQejRSOGRYTG5rbzg3R19R) _(15 pics)_
 - 2026 10: [Emily Home Early (Surprising AJ & the Girls)](https://photos.google.com/share/AF1QipNvs6e549RcapPkePTEEutbrHvEw5YApQYLf5gIff-EiA6GLxWuQH427whDDuXK_w?key=UnNiUTNtTEFyZGFMV0pjMml5Q2MtMHFoNkJkR0ln) _(27 pics)_
 - 2026 10: [Keys and Castanets (10/11/2026)](https://photos.google.com/share/AF1QipOQzkFclytTkp150-QDQ_5KUrGHIQKLN_oLww0FC2dyRIMNwipqnkGX0yBJSe7vag?key=ZUlCQ25ERFMxd0N2OERiU2Qtb1V0U1JWY1V5U1B3) _(80 pics)_
 - 2026 10: [Steve Martin & Martin Short at the Fox (10/10/2026)](https://photos.google.com/share/AF1QipPakXQu695h1AnvahukcmybXEtcYB_H6a2mQ1whAfwLegz9sZoHalAKAqQPx-uWjw?key=dHRrWlJsX05iOERKbUI0UWFncjd5bENHUFlyMDRR) _(23 pics)_
@@ -796,6 +802,9 @@ document.addEventListener("DOMContentLoaded", function() {
 
 
 ### Running
+
+- 2026 11: [Eddie & Frankie Run the New York City Marathon (11/01/2026)](https://photos.google.com/share/AF1QipPqFy1Pwcs_NXMV-2pEqHGXT8Gs9UjLkMhnvVqbZ5mUZuTpRgURr1HQ7XUUZciZCA?key=TlRwV0dMaWpHTzRBTTl3RVdFZWc5bTFlTGF2ZVB3) _(148 pics)_
+
 
 - 2024 04: [AJ Runs Across America (at least 36 miles of it)](https://photos.google.com/share/AF1QipPQtztmp2RoLwqKW_XRARClqusZZIcdN2F-8kooYuRAq51ESJUNZjxDahujz0ySLA?key=cGhTSjhfRTBhOW94TTBZeXdTZVZkcHdJbDFubU53) _(37 pics)_
 
@@ -1261,6 +1270,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
 ### First Baptist
 
+- 2026 11: [Singing Bible in Pre-Service? (11/09/2026)](https://photos.google.com/share/AF1QipMsaDXJcOldNAclVApG6ZNLz8CXfmjWLk48AJfC1fx8YxiXGK0K04Txvn4SktbFOQ?key=Yl81RmJ6RWNyRFo1c3FJUTV2YUZQNkl2Wl9WYlV3) _(2 pics)_
 - 2026 05: [Benjamin's last Sunday before NYC Internship](https://photos.google.com/share/AF1QipM_VX7UwiiL4Ih6RJSd_9vfkYnKZbz-44FPUHitHbPThmp7-60ZUIvkO-WAcw8dzg?key=UzR5Y0QwY1VmT19Zald4WVpEaVBxa0M3Ym0yNzln) _(16 pics)_
 - 2026 05: [Benjamin Kofi Essilfie - Masters Degree Graduation](https://photos.google.com/share/AF1QipMeHKCRJ1K1jrnvAvlHJ6OAP2-GLE8OGWKjTg3-wdLcCklDerqV9Rwingbqzaq9Pg?key=T0RmWEllT0piQTY4Qi1EaTNhSXZoaDdwRVdmMXln) _(53 pics)_
 
@@ -1282,6 +1292,9 @@ document.addEventListener("DOMContentLoaded", function() {
 - 2022 04: [Gaylord Baptism](https://photos.google.com/share/AF1QipMmNwTGCkOnzwvhFpwxvN8eq7q2t99dw-XotZQQXq8gCipQoWkstkqJHBK5rmmYgw?key=U3FDTmVJUnhNTjNOUnRNc2x6c0FYSi1CaWpYajh3) _(10 pics)_
 
 ### Odds & Ends
+
+- 2026 05: [Vintage Trash Can Repair (11/05/2026)](https://photos.google.com/share/AF1QipM6Ss0KIdBTWFCJqf4cQMBq-glgTWEMvD-5UG1yhZ1Q7693XSJ94P4EifnPRkr5Mg?key=NFI2NGhzRm4wZlprOGhOVUU4dzYxanhxNjhPOWh3) _(6 pics)_
+
 
 - 2024 06: [2024 0618 Stuff](https://photos.google.com/share/AF1QipNq9MU6uAgi9oSzks18FZP5i4x44qH5xzRsc-FHSSTvj5G5AfHV_ew1XFB7bksWBg) _(4 pics)_ **Resa Album**
 

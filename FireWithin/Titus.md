@@ -1,5 +1,7 @@
 # M{ bibleLink(`tit.1@@Titus`) }M
 
+{{book.divider_page}}
+
 The island of Crete was known for immorality and its love for
 arguments and debate. Sadly, the culture of the island began to invade
 the church. So Paul writes a letter to Titus. In it, he reminds Titus
@@ -10,12 +12,19 @@ presence of the Church can transform hostile cultures.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Titus Overview](#titus-overview)
+  * [NIV](#Titus_Overview_NIV)
+  * [Bible Project](#Titus_Overview_BP)
+  * [Spoken Gospel](#Titus_Overview_SG)
 - [2010 Titus Series (Sundays)](#2010-titus-series-sundays)
 - [2018 Titus Series (Mid Week)](#2018-titus-series-mid-week)
 
 
 ## Titus Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -23,6 +32,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -59,6 +70,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Titus Diagram**
@@ -77,6 +90,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`AmNUgBbmeKE`) }M
 
@@ -85,6 +100,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2010 Titus Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -99,6 +116,8 @@ M{ sermonSeries({
 
 
 ## 2018 Titus Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

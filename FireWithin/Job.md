@@ -1,5 +1,7 @@
 # M{ bibleLink(`job.1@@Job`) }M
 
+{{book.divider_page}}
+
 Why does God allow us to suffer? Why do bad things happen to good
 people? What is the relationship between God, suffering, and sin?
 These are some of the most difficult questions raised about and
@@ -26,11 +28,18 @@ world by suffering on the cross.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Job Overview](#job-overview)
+  * [NIV](#Job_Overview_NIV)
+  * [Bible Project](#Job_Overview_BP)
+  * [Spoken Gospel](#Job_Overview_SG)
 - [2016 Job Series (Sundays)](#2016-job-series-sundays)
 
 
 ## Job Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -38,6 +47,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -79,6 +90,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Job Diagram**
@@ -97,6 +110,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`9Od6ABpCJrA`) }M
 
@@ -104,6 +119,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2016 Job Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

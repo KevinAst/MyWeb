@@ -1,5 +1,7 @@
 # M{ bibleLink(`rom.1@@Romans`) }M
 
+{{book.divider_page}}
+
 The book of Romans is a detailed explanation of the Gospel message
 written by Paul to the church in Rome. 
 
@@ -23,12 +25,19 @@ Rome, and how Jesus brings them together.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Romans Overview](#romans-overview)
+  * [NIV](#Romans_Overview_NIV)
+  * [Bible Project](#Romans_Overview_BP)
+  * [Spoken Gospel](#Romans_Overview_SG)
 - [2016 Romans Series (Mid Week)](#2016-romans-series-mid-week)
 - [2024 Romans Series (Sundays)](#2024-romans-series-sundays)
 
 
 ## Romans Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -36,6 +45,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -74,6 +85,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Romans Diagram**
@@ -95,6 +108,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`kPsSW4Q3o9o`) }M
 
@@ -104,6 +119,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2016 Romans Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -133,6 +150,8 @@ M{ sermonSeries({
 
 
 ## 2024 Romans Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

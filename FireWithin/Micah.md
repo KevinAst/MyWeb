@@ -1,5 +1,7 @@
 # M{ bibleLink(`mic.1@@Micah`) }M
 
+{{book.divider_page}}
+
 In the book of Micah, the prophet indicts Israel’s kings and prophets
 for using their power to prey on their citizens and failing to lead
 their nation towards justice. Micah then laments for his people
@@ -12,11 +14,18 @@ the hope of a new Kingdom.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Micah Overview](#micah-overview)
+  * [NIV](#Micah_Overview_NIV)
+  * [Bible Project](#Micah_Overview_BP)
+  * [Spoken Gospel](#Micah_Overview_SG)
 - [Micah Series](#micah-series)
 
 
 ## Micah Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -24,6 +33,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -58,6 +69,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Micah Diagram**
@@ -76,6 +89,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`ok2VvP34Lw4`) }M
 
@@ -83,6 +98,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## Micah Series
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

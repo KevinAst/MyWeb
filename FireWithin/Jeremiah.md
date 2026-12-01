@@ -1,5 +1,7 @@
 # M{ bibleLink(`jer.1@@Jeremiah`) }M
 
+{{book.divider_page}}
+
 God and Israel's relationship began like a marriage. God vowed to be
 faithful, and Israel promised to be lovingly his. But Israel
 repeatedly broke her marriage vows. She sacrificed to false gods; she
@@ -18,11 +20,18 @@ make them virgin brides once again.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [Jeremiah Overview](#jeremiah-overview)
+  * [NIV](#Jeremiah_Overview_NIV)
+  * [Bible Project](#Jeremiah_Overview_BP)
+  * [Spoken Gospel](#Jeremiah_Overview_SG)
 - [2019 Jeremiah Series (Sundays)](#2019-jeremiah-series-sundays)
 
 
 ## Jeremiah Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -30,6 +39,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -69,6 +80,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **Jeremiah Diagram**
@@ -87,6 +100,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`TVdLahnSY3o`) }M
 
@@ -95,6 +110,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2019 Jeremiah Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 

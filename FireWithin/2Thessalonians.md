@@ -1,5 +1,7 @@
 # M{ bibleLink(`2th.1@@2 Thessalonians`) }M
 
+{{book.divider_page}}
+
 Paul addresses three troubles the church in Thessalonica faced:
 Persecution from outside
 &bull; Despair from false doctrine
@@ -16,12 +18,20 @@ oppressing them.
 
 ### At a Glance
 
+{{book.divider_TOC}}
+
 - [2 Thessalonians Overview](#2-thessalonians-overview)
+  * [NIV](#2Thessalonians_Overview_NIV)
+  * [Bible Project](#2Thessalonians_Overview_BP)
+  * [Spoken Gospel](#2Thessalonians_Overview_SG)
 - [2010 2 Thessalonians Series (Sundays)](#2010-2-thessalonians-series-sundays)
 - [2018 2 Thessalonians Series (Mid Week)](#2018-2-thessalonians-series-mid-week)
+- [2026 2 Thessalonians Series (Sundays)](#2026-2-thessalonians-series-sundays)
 
 
 ## 2 Thessalonians Overview
+
+{{book.divider_major}}
 
 <!-- *** NIV Intro ****************************** -->
 P{ collapsibleSection({
@@ -29,6 +39,8 @@ P{ collapsibleSection({
   label:  'NIV Intro',
   initialExpansion: 'close',
 }) }P
+
+{{book.divider_minor}}
 
 **{{book.NivBible}}**
 
@@ -64,6 +76,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.BibleProject}}**
 
 **2 Thessalonians Diagram**
@@ -82,6 +96,8 @@ P{ collapsibleSection({
   initialExpansion: 'close',
 }) }P
 
+{{book.divider_minor}}
+
 **{{book.SpokenGospel}}**
 M{ youTube(`Wb6Hhzl8Gyk`) }M
 
@@ -90,6 +106,8 @@ P{ collapsibleSectionEnd() }P
 
 
 ## 2010 2 Thessalonians Series (Sundays)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -105,12 +123,14 @@ M{ sermonSeries({
   entries: [
     { id: `20100425`, sermon: `TXT@@Archived: What Does the Lord's Return Mean (Part 1)?`, scripture: `1th.1@@1 Thess 1-3`, },
     { id: `20100502`, sermon: `TXT@@Archived: What Does the Lord's Return Mean (Part 2)?`, scripture: `1th.4@@1 Thess 4-5`, },
-    { id: `20100509`, sermon:                `What Does the Lord's Return Mean (Part 3)?`, scripture: `2th.1@@2 Thess`,     },
+    { id: `20100509`, sermon: `TXT@@Archived: What Does the Lord's Return Mean (Part 3)?`, scripture: `2th.1@@2 Thess`,     },
   ]
 }) }M
 
 
 ## 2018 2 Thessalonians Series (Mid Week)
+
+{{book.divider_major}}
 
 {{book.CornerstoneChapel}}
 
@@ -121,5 +141,23 @@ M{ sermonSeries({
     { id: `20180502`, scripture: `2th.1@@2 Thess 1`,         },
     { id: `20180509`, scripture: `2th.2@@2 Thess 2:1-12`,    },
     { id: `20180516`, scripture: `2th.2@@2 Thess 2:13-3:18`, },
+  ]
+}) }M
+
+
+## 2026 2 Thessalonians Series (Sundays)
+
+{{book.divider_major}}
+
+{{book.CornerstoneChapel}}
+
+**Note:** _This is the <mark>current Sunday series</mark>, and will be updated as new sermons are published :-)_
+
+M{ sermonSeries({
+  seriesType: 'Sundays',
+  entries: [
+    { id: `20261108`, sermon: `Seasons of Suffering`,                      scripture: `2th.1@@2 Thessalonians 1`,       },
+    { id: `20261115`, sermon: `The Apostasy & the Antichrist - Part 1/2`,  scripture: `2th.2@@2 Thessalonians 2:1–12`,  },
+    { id: `20261122`, sermon: `The Apostasy & the Antichrist - Part 2/2`,  scripture: `2th.2@@2 Thessalonians 2:1-12`,  },
   ]
 }) }M
