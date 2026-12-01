@@ -145,6 +145,7 @@
 ----
 - [Bible Resources](BibleResources.md)
   * [Languages of the Bible](BibleResources.md#languages-of-the-bible)
+  * [Through the Word](BibleResources.md#through-the-word)
   * [Enduring Word Bible Commentary](BibleResources.md#enduring-word-bible-commentary)
   * [Eye Witness Bible Series](BibleResources.md#eye-witness-bible-series)
   * [The Singing Bible](BibleResources.md#the-singing-bible)

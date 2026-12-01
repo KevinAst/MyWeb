@@ -134,6 +134,9 @@ Release                 | What                 | *When*
       languages in use during the writing of the Bible. This section
       is also referenced from both the {{book.OldTestament}} and
       {{book.NewTestament}} pages.
+    - {{book.ThroughTheWord}} - A new resource that provides a short
+      audio guide of every chapter of the Bible from a trusted Bible
+      teacher.
     - {{book.EnduringWordBibleCommentary}} - The existing content has been retained, with
       an updated name (previously called Bible Commentary).
     - {{book.EyeWitnessBibleSeries}} - A new resource highlighting the

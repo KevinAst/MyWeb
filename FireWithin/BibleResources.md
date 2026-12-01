@@ -8,6 +8,7 @@
 {{book.divider_TOC}}
 
 - [Languages of the Bible](#languages-of-the-bible)
+- [Through the Word](#through-the-word)
 - [Enduring Word Bible Commentary](#enduring-word-bible-commentary)
 - [Eye Witness Bible Series](#eye-witness-bible-series)
 - [The Singing Bible](#the-singing-bible)
@@ -100,6 +101,22 @@ and spreading the Christian Scriptures throughout the early church.
    - **People:** Christians in Syria and surrounding regions.
    - **Biblical Significance:** The Peshitta became an important Syriac translation of the Bible.
    - **Additional Note:** Helped Christianity spread throughout the eastern regions beyond the Greek- and Latin-speaking churches.
+
+
+### Through the Word
+
+{{book.divider_major}}
+
+Every Bible chapter, paired with a short audio guide from a trusted Bible teacher.
+
+Site: <a title="Launch this site in a new window" target="_blank" href="https://app.throughtheword.org/">Through the Word</a>
+
+> Using this site:
+> - Select a Book of the Bible (or a Topic/Journey)
+> - and listen
+
+NOTE: Works best through the [installed app](https://throughtheword.org/platforms/) :-)
+
 
 
 ### Enduring Word Bible Commentary
