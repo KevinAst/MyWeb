@@ -218,12 +218,8 @@ KEY     > RETHINK THIS:
                   46:31 - 13. Do you have any suggestions, regarding forgiveness to someone who has hurt you deeply, especially when bitterness persists?
                   51:47 - 14. How do we stay hopeful when the world around us seems like it's just falling apart?
                 * update FireWithin with all questions
-                  - ?? check in / sync
+                  - check in / sync
                     ... added missing question break-out for 08/10/2022 Q&A (devised myself, because it was missing from YouTube)
-                * ?? ALSO ... add `Back to ?? Summary` link in each section
-                  - ?? check in / sync
-                    ... added xxx
-                * ?? email cornerstone with YouTube update -also- highlighting FireWithin Q&A Resource
 
       >> Q&A 2022 (Year-End) ... KJB: added 11/26/2026
   X  8. 01/01/2023

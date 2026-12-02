@@ -77,7 +77,7 @@ The questions cataloged on this page begin in 2021 and continue forward.
      YouTube LINK:     https://www.youtube.com/watch?v=hTlkaX2He4I        <<< book.QAURL_2021_YE
   -->
 
-> **From: 01/02/2022**
+> **From: 01/02/2022** ... [Back to Summary](#at-a-glance)
 
 1. [Welcome]({{book.QAURL_2021_YE}}&t=00h00m00s)
 1. [Introduction]({{book.QAURL_2021_YE}}&t=00h00m42s)
@@ -169,7 +169,7 @@ The questions cataloged on this page begin in 2021 and continue forward.
 
   -->
 
-> **From: 05/18/2022 To: 08/10/2022 **
+> **From: 05/18/2022 To: 08/10/2022 ** ... [Back to Summary](#at-a-glance)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Part 1/6: 05/18/2022]({{book.QAURL_2022_MID}}&t=00h00m00s)
 1. [Introduction]({{book.QAURL_2022_MID}}&t=00h00m42s)
@@ -266,7 +266,7 @@ The questions cataloged on this page begin in 2021 and continue forward.
      YouTube LINK:     https://www.youtube.com/watch?v=kjoZ6gP7_aU        <<< book.QAURL_2022_YE
   -->
 
-> **From: 01/01/2023 **
+> **From: 01/01/2023 ** ... [Back to Summary](#at-a-glance)
 
 1. [Introduction]({{book.QAURL_2022_YE}}&t=00h00m00s)
 1. [The word “Rapture” isn't in the Bible. Can you explain who the dead in Christ are in regards to the rapture?]({{book.QAURL_2022_YE}}&t=00h05m33s)
@@ -322,7 +322,7 @@ The questions cataloged on this page begin in 2021 and continue forward.
      YouTube LINK:     https://www.youtube.com/watch?v=x114o0T9lek        <<< book.QAURL_2023_YE
   -->
 
-> **From: 12/31/2023**
+> **From: 12/31/2023** ... [Back to Summary](#at-a-glance)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**1st Service**]({{book.QAURL_2023_YE}}&t=00h00m00s)
 
@@ -376,7 +376,7 @@ The questions cataloged on this page begin in 2021 and continue forward.
      YouTube LINK:     https://www.youtube.com/watch?v=as2EfOBqDqM        <<< book.QAURL_2024_2YE
   -->
 
-> **From: 12/29/2024**
+> **From: 12/29/2024** ... [Back to Summary](#at-a-glance)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**1st Service**]({{book.QAURL_2024_YE}}&t=00h00m00s)
 
@@ -468,7 +468,7 @@ The questions cataloged on this page begin in 2021 and continue forward.
      YouTube LINK:     https://www.youtube.com/watch?v=pLaGHYUtpHw        <<< book.QAURL_2025_MID
   -->
 
-> **From: 03/19/2025**
+> **From: 03/19/2025** ... [Back to Summary](#at-a-glance)
 
 1. [Introduction]({{book.QAURL_2025_MID}}&t=00h00m00s)
 1. [Midweek Q&A]({{book.QAURL_2025_MID}}&t=00h00m20s)
@@ -507,7 +507,7 @@ The questions cataloged on this page begin in 2021 and continue forward.
      YouTube LINK:     https://www.youtube.com/watch?v=MniGAg2Tuoc        <<< book.QAURL_2025_YE
   -->
 
-> **From: 01/04/2026**
+> **From: 01/04/2026** ... [Back to Summary](#at-a-glance)
 
 1. [Introduction]({{book.QAURL_2025_YE}}&t=00h00m00s)
 1. [Do Satan or Demons Have Access to Our Minds?]({{book.QAURL_2025_YE}}&t=00h03m29s)
@@ -566,7 +566,7 @@ The questions cataloged on this page begin in 2021 and continue forward.
      YouTube LINK:     https://www.youtube.com/watch?v=arOlehF2HNY        <<< book.QAURL_2026_MID
   -->
 
-> **From: 03/11/2026**
+> **From: 03/11/2026** ... [Back to Summary](#at-a-glance)
 
 1. [What makes a lukewarm Christian?]({{book.QAURL_2026_MID}}&t=00h00m00s)
 1. [Can we be tricked into getting the Mark of the Beast?]({{book.QAURL_2026_MID}}&t=00h04m01s)

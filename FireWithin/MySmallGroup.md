@@ -30,7 +30,7 @@ This is the Study Guide of My Small Group at {{book.FBM}}.
 
 {{book.divider_major}}
 
-{{book.FBM}} ... FireWithin Study Link: {{book.John}}
+{{book.FBM}} ... FireWithin Study Link: {{book.John}} ... [Back to Summary](#at-a-glance)
 
 M{ sermonSeries({
   collapsibleSectionID: 'SG20221204',
@@ -72,7 +72,7 @@ M{ sermonSeries({
 
 {{book.divider_major}}
 
-{{book.FBM}} ... FireWithin Study Link: {{book.Jeremiah}}, {{book.Lamentations}}
+{{book.FBM}} ... FireWithin Study Link: {{book.Jeremiah}}, {{book.Lamentations}} ... [Back to Summary](#at-a-glance)
 
 M{ sermonSeries({
   collapsibleSectionID: 'SG20230604',
@@ -99,7 +99,7 @@ M{ sermonSeries({
 
 {{book.divider_major}}
 
-{{book.FBM}} ... FireWithin Study Link: {{book.Mark}}
+{{book.FBM}} ... FireWithin Study Link: {{book.Mark}} ... [Back to Summary](#at-a-glance)
 
 M{ sermonSeries({
   collapsibleSectionID: 'SG20230903',
@@ -126,7 +126,7 @@ M{ sermonSeries({
 
 {{book.divider_major}}
 
-{{book.FBM}} ... FireWithin Study Link: {{book.Genesis}}
+{{book.FBM}} ... FireWithin Study Link: {{book.Genesis}} ... [Back to Summary](#at-a-glance)
 
 M{ sermonSeries({
   collapsibleSectionID: 'SG20231203',
@@ -168,7 +168,7 @@ M{ sermonSeries({
 
 {{book.divider_major}}
 
-{{book.FBM}} ... FireWithin Study Link: {{book.Acts}}
+{{book.FBM}} ... FireWithin Study Link: {{book.Acts}} ... [Back to Summary](#at-a-glance)
 
 M{ sermonSeries({
   collapsibleSectionID: 'SG20240602',
@@ -208,7 +208,7 @@ M{ sermonSeries({
 
 {{book.divider_major}}
 
-{{book.FBM}} ... FireWithin Study Link: {{book.Exodus}}, {{book.Leviticus}}
+{{book.FBM}} ... FireWithin Study Link: {{book.Exodus}}, {{book.Leviticus}} ... [Back to Summary](#at-a-glance)
 
 M{ sermonSeries({
   collapsibleSectionID: 'SG20241201',
@@ -235,7 +235,7 @@ M{ sermonSeries({
 
 {{book.divider_major}}
 
-{{book.FBM}} ... FireWithin Study Link: {{book.1Peter}}, {{book.2Peter}}
+{{book.FBM}} ... FireWithin Study Link: {{book.1Peter}}, {{book.2Peter}} ... [Back to Summary](#at-a-glance)
 
 M{ sermonSeries({
   collapsibleSectionID: 'SG20250302',
@@ -261,7 +261,7 @@ M{ sermonSeries({
 
 {{book.divider_major}}
 
-{{book.FBM}} ... FireWithin Study Link: {{book.Psalms}}
+{{book.FBM}} ... FireWithin Study Link: {{book.Psalms}} ... [Back to Summary](#at-a-glance)
 
 M{ sermonSeries({
   collapsibleSectionID: 'SG20250601',
@@ -289,7 +289,7 @@ M{ sermonSeries({
 
 {{book.divider_major}}
 
-{{book.FBM}} ... FireWithin Study Link: {{book.Numbers}}, {{book.Deuteronomy}}
+{{book.FBM}} ... FireWithin Study Link: {{book.Numbers}}, {{book.Deuteronomy}} ... [Back to Summary](#at-a-glance)
 
 M{ sermonSeries({
   collapsibleSectionID: 'SG20250907',
@@ -316,7 +316,7 @@ M{ sermonSeries({
 
 {{book.divider_major}}
 
-{{book.FBM}} ... FireWithin Study Link: {{book.Matthew}}
+{{book.FBM}} ... FireWithin Study Link: {{book.Matthew}} ... [Back to Summary](#at-a-glance)
 
 M{ sermonSeries({
   collapsibleSectionID: 'SG20251207',
@@ -356,7 +356,7 @@ M{ sermonSeries({
 
 {{book.divider_major}}
 
-{{book.FBM}} ... FireWithin Study Link: {{book.Joshua}}, {{book.Judges}}, {{book.Ruth}}
+{{book.FBM}} ... FireWithin Study Link: {{book.Joshua}}, {{book.Judges}}, {{book.Ruth}} ... [Back to Summary](#at-a-glance)
 
 M{ sermonSeries({
   collapsibleSectionID: 'SG20260607',
@@ -383,7 +383,7 @@ M{ sermonSeries({
 
 {{book.divider_major}}
 
-{{book.FBM}} ... FireWithin Study Link: {{book.Romans}}
+{{book.FBM}} ... FireWithin Study Link: {{book.Romans}} ... [Back to Summary](#at-a-glance)
 
 M{ sermonSeries({
   collapsibleSectionID: 'SG20260906',
@@ -410,7 +410,7 @@ M{ sermonSeries({
 
 {{book.divider_major}}
 
-{{book.FBM}} ... FireWithin Study Link: {{book.1Samuel}}
+{{book.FBM}} ... FireWithin Study Link: {{book.1Samuel}} ... [Back to Summary](#at-a-glance)
 
 M{ sermonSeries({
   collapsibleSectionID: 'SG20261206',
