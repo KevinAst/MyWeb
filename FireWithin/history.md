@@ -13,7 +13,7 @@ on this page.
 > - while subsequent minor releases increment the second number 
 >   _(e.g., [v24.1](#v24_1), [v24.2](#v24_2), etc.)_.
 >
-> Starting with <r>[v20.0](#v20_0)</r>, all major releases are highlighted in <r>red</r>
+> Starting with [<r>v20.0</r>](#v20_0), all major releases are highlighted in <r>red</r>
 
 
 
@@ -43,22 +43,22 @@ on this page.
 
 Release                 | What                 | *When*
 ------------------------|----------------------|------------------
-<r>[v29.0](#v29_0)</r>  | The Chosen Season 6, Bible Resources, Site Enhancements & more | *Dec 1, 2026*
+[<r>v29.0</r>](#v29_0)  | The Chosen Season 6, Bible Resources, Site Enhancements & more | *Dec 1, 2026*
 [v28.1](#v28_1)         | Add "The Singing Bible" Resource          | *Oct 15, 2026*
-<r>[v28.0](#v28_0)</r>  | Removal of Daily Devotions                | *Oct 1, 2026*
-<r>[v27.0](#v27_0)</r>  | Incremental Sermon Series Synchronization | *Sep 22, 2026*
+[<r>v28.0</r>](#v28_0)  | Removal of Daily Devotions                | *Oct 1, 2026*
+[<r>v27.0</r>](#v27_0)  | Incremental Sermon Series Synchronization | *Sep 22, 2026*
 [v26.4](#v26_4)         | Sync Sermons and Various Fixes     | *Sep 4, 2026*
 [v26.3](#v26_3)         | Sync Sermons and Small Group       | *Aug 25, 2026*
 [v26.2](#v26_2)         | Sync Sermons                       | *June 16, 2026*
 [v26.1](#v26_1)         | Sync Sermons, Easter & more        | *April 14, 2026*
-<r>[v26.0](#v26_0)</r>  | Daily Devotions                    | *Mar 17, 2026*
+[<r>v26.0</r>](#v26_0)  | Daily Devotions                    | *Mar 17, 2026*
 [v25.6](#v25_6)         | Sync Sermons, Small Group & more   | *Mar 10, 2026*
 [v25.5](#v25_5)         | Sync Sermons, Thanksgiving, Christmas, End Times, Q&A     | *Jan 7, 2026*
 [v25.4](#v25_4)         | Sync Sermons, Small Group, The Chosen  | *Dec 1, 2025*
 [v25.3](#v25_3)         | Billion Bible App Installs, Sync Sermons, Chosen Updates  | *Nov 19, 2025*
 [v25.2](#v25_2)         | Sync Sermons, Chosen Updates, Memory Verses             | *Oct 20, 2025*
 [v25.1](#v25_1)         | Sync Sermons, Sept Memory Verses, Deep Dives & more     | *Aug 24, 2025*
-<r>[v25.0](#v25_0)</r>  | Chosen Season 5, House of David, Aug Mem Verses & more  | *July 25, 2025*
+[<r>v25.0</r>](#v25_0)  | Chosen Season 5, House of David, Aug Mem Verses & more  | *July 25, 2025*
 [v24.9](#v24_9)         | July Memory Verses & Sync Current Sermon Series | *July 3, 2025*
 [v24.8](#v24_8)         | June Memory Verses & Sync Current Sermon Series | *May 22, 2025*
 [v24.7](#v24_7)         | Chosen Updates, Memory Verse, & Sermon Sync      | *May 1, 2025*
@@ -68,8 +68,8 @@ Release                 | What                 | *When*
 [v24.3](#v24_3)         | Web-Site Analytics & more               | *Feb 18, 2025*
 [v24.2](#v24_2)         | Memorization Page Enhancements & more   | *Feb 13, 2025*
 [v24.1](#v24_1)         | Memorization Page Enhancements & more   | *Feb 6, 2025*
-<r>[v24.0](#v24_0)</r>  | Memorize God's Word & more              | *Jan 29, 2025*
-<r>[v23.0](#v23_0)</r>  | Questions and Answers & more            | *Jan 7, 2025*
+[<r>v24.0</r>](#v24_0)  | Memorize God's Word & more              | *Jan 29, 2025*
+[<r>v23.0</r>](#v23_0)  | Questions and Answers & more            | *Jan 7, 2025*
 [v22.7](#v22_7)         | Update Current Sermon Series            | *Jan 1, 2025*
 [v22.6](#v22_6)         | Update Current Sermon Series            | *Dec 3, 2024*
 [v22.5](#v22_5)         | Update Current Sermon Series            | *Nov 13, 2024*
@@ -77,14 +77,14 @@ Release                 | What                 | *When*
 [v22.3](#v22_3)         | Added Election Day Sermons for 2024     | *Sep 14, 2024*
 [v22.2](#v22_2)         | Update Current Sermon Series            | *Sep 4, 2024*
 [v22.1](#v22_1)         | Chosen Season 4 & Sermon Series Updates | *July 30, 2024*
-<r>[v22.0](#v22_0)</r>  | Email/Password Authentication     | *July 23, 2024*
+[<r>v22.0</r>](#v22_0)  | Email/Password Authentication     | *July 23, 2024*
 [v21.4](#v21_4)         | Update Current Sermon Series      | *May 22, 2024*
 [v21.3](#v21_3)         | Update Current Sermon Series      | *May 13, 2024*
 [v21.2](#v21_2)         | Misc                 | *Mar 5, 2024*
 [v21.1](#v21_1)         | The Chosen, & more   | *Feb 27, 2024*
-<r>[v21.0](#v21_0)</r>  | Device Sync          | *Feb 21, 2024*
+[<r>v21.0</r>](#v21_0)  | Device Sync          | *Feb 21, 2024*
 [v20.1](#v20_1)         | Misc                 | *Dec 22, 2023*
-<r>[v20.0](#v20_0)</r>  | Book Completion!     | *Dec 16, 2023*
+[<r>v20.0</r>](#v20_0)  | Book Completion!     | *Dec 16, 2023*
 [v19.0](#v19_0)         | Selectable Translations,<br/> Book Completions, & more | *Dec 5, 2023*
 [v18.0](#v18_0)         | Lamentations, Current Events & more                    | *Aug 23, 2023*
 [v17.0](#v17_0)         | Jeremiah             | *Jun 3, 2023*
