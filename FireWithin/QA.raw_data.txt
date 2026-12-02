@@ -71,9 +71,27 @@ NO RAW DATA HERE ... QA.md is our master
         - check in / sync
           ... added missing Q&A series from 2022
 
-      * L8TR: ?? TRY placing entire section in html to see if you can target a single window for ALL questions
-        ... ? there is a monster comment in the page highlighting various attempts
-        ... ? at minimum, move that comment into THIS file
+      > Initially I liked the idea, but I think it is way over-engineered <<< SEE: `RETHINK THIS` (below)
+      * DO NOT DO: improve Q&A page by using a "stationary" embedded video window, with all questions below (in it's own scrollable section)
+        - Q&A Window Enhancement: Regarding the enhancement to use the same browser window for Q&A time slices, 
+          * a better approach might be to use a single embedded video window on the page. 
+          * However, this would likely be a significant effort due to scrolling considerations, 
+            as we would want the video window to remain stationary while the questions scroll.
+        - at minimum, we could utilize a NAMED <a> tag `target` attribute so the same browser window is use
+          * HOWEVER that would require the implementation to use HTML ... NOT MarkDown
+KEY     > RETHINK THIS:
+        - the more I think about it this is probably an overkill
+          * all other sermon links launch a new window
+          * and even the minimal fix of using a named window ... may NOT be desirable
+        > OLD NOTES:
+        - KJB: UNSURE if I want to do this ... see PRO/CON (below)
+        - should the inex be scrollable?
+          * PRO: minimizes loss of video on question scroll
+          * CON: all questions NOT immediatly visible
+          * CON: how does a scrollable region impact browser search
+                 - will if find/highlight content scrolled out of view?
+
+
 
 
 - SUMMARY
@@ -181,13 +199,31 @@ NO RAW DATA HERE ... QA.md is our master
         ... YT: https://www.youtube.com/watch?v=lvI_lW3PiwE
         NOTE: There is NO YouTube TIME SLICE
               - INITIALLY I embedded the video without the questions
-              - TODO: ?? Listen to this session AND manually recordthe TIME SLICE
-                * ? retain same format as YouTube HERE:
+              - Listen to this session AND manually recordthe TIME SLICE
+                ... SAMPLE: https://www.youtube.com/watch?v=lvI_lW3PiwE&t=00h51m47s
+                * retain same format as YouTube HERE:
                   00:00 - Introduction
-                  00:49 - 1. Question 1
-                * ? update FireWithin with all questions
-                * ? email cornerstone with YouTube update -also- highlighting FireWithin Q&A Resource
-
+                  01:52 - 1. How do we know when to interpret Bible passages figuratively versus literally?
+                  06:23 - 2. What laws of the Old Testament are relevant today?
+                  08:55 - 3. What is the Bible referring to when it references mythical creatures like unicorns (in some English translations)?
+                  14:20 - 4. How many times can someone be baptized (or filled) with the Holy Spirit?
+                  19:02 - 5. How can we reconcile God's judgment of various people groups in the Old Testament?
+                  22:44 - 6. Can you discuss predestination and choice as it relates to our relationship with God? How do I know that I am chosen?
+                  30:45 - 7. What happens to those who die without hearing the name of Jesus?
+                  33:12 - 8. How should we react to someone who claims to be a modern day prophet?
+                  38:15 - 9. What is meant by the term regeneration?
+                  39:45 - 10. How do you address what appears to be Paul condoning slavery in some of his letters?
+                  43:40 - 11. If Cornerstone is pentecostal in their theology, why don't we hear prophecy or tongues at Cornerstone?
+                  45:22 - 12. How do I discern if God is speaking to me, or if it's just my own thoughts?
+                  46:31 - 13. Do you have any suggestions, regarding forgiveness to someone who has hurt you deeply, especially when bitterness persists?
+                  51:47 - 14. How do we stay hopeful when the world around us seems like it's just falling apart?
+                * update FireWithin with all questions
+                  - ?? check in / sync
+                    ... added missing question break-out for 08/10/2022 Q&A (devised myself, because it was missing from YouTube)
+                * ?? ALSO ... add `Back to ?? Summary` link in each section
+                  - ?? check in / sync
+                    ... added xxx
+                * ?? email cornerstone with YouTube update -also- highlighting FireWithin Q&A Resource
 
       >> Q&A 2022 (Year-End) ... KJB: added 11/26/2026
   X  8. 01/01/2023

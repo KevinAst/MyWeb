@@ -239,8 +239,21 @@ The questions cataloged on this page begin in 2021 and continue forward.
 1. [Armor of God and conclusion]({{book.QAURL_2022_5MID}}&t=00h45m58s)
 
    **Part 6/6: 08/10/2022** Cornerstone Pastors Jimmy Mullen, Brian Shannon, and Jimmy O'Keefe focus on difficult Bible questions -and- practical questions living out your Christian walk.
-1. [Full Session (no breakout of questions)]({{book.QAURL_2022_6MID}}&t=00h00m00s)
-
+1. [Introduction]({{book.QAURL_2022_6MID}}&t=00h00m00s)
+1. [How do we know when to interpret Bible passages figuratively versus literally?]({{book.QAURL_2022_6MID}}&t=00h01m52s)
+1. [What laws of the Old Testament are relevant today?]({{book.QAURL_2022_6MID}}&t=00h06m23s)
+1. [What is the Bible referring to when it references mythical creatures like unicorns (in some English translations)?]({{book.QAURL_2022_6MID}}&t=00h08m55s)
+1. [How many times can someone be baptized (or filled) with the Holy Spirit?]({{book.QAURL_2022_6MID}}&t=00h14m20s)
+1. [How can we reconcile God's judgment of various people groups in the Old Testament?]({{book.QAURL_2022_6MID}}&t=00h19m02s)
+1. [Can you discuss predestination and choice as it relates to our relationship with God? How do I know that I am chosen?]({{book.QAURL_2022_6MID}}&t=00h22m44s)
+1. [What happens to those who die without hearing the name of Jesus?]({{book.QAURL_2022_6MID}}&t=00h30m45s)
+1. [How should we react to someone who claims to be a modern day prophet?]({{book.QAURL_2022_6MID}}&t=00h33m12s)
+1. [What is meant by the term regeneration?]({{book.QAURL_2022_6MID}}&t=00h38m15s)
+1. [How do you address what appears to be Paul condoning slavery in some of his letters?]({{book.QAURL_2022_6MID}}&t=00h39m45s)
+1. [If Cornerstone is pentecostal in their theology, why don't we hear prophecy or tongues at Cornerstone?]({{book.QAURL_2022_6MID}}&t=00h43m40s)
+1. [How do I discern if God is speaking to me, or if it's just my own thoughts?]({{book.QAURL_2022_6MID}}&t=00h45m22s)
+1. [Do you have any suggestions, regarding forgiveness to someone who has hurt you deeply, especially when bitterness persists?]({{book.QAURL_2022_6MID}}&t=00h46m31s)
+1. [How do we stay hopeful when the world around us seems like it's just falling apart?]({{book.QAURL_2022_6MID}}&t=00h51m47s)
 
 
 ### Q&A 2022 (Year-End)
