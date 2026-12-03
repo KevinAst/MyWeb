@@ -1381,17 +1381,17 @@ function summarizeSermonSeries() {
     const archived      = sermonSeries.archived;
 
     const book          = sermonSeries.book; // e.g. 'Matthew' or '1Corinthians'
-    const bookLabel     = book.replace(/^([123])/, '$1 '); // ... space between the number and book - e.g. '3 John'
+    var   bookLabel     = book.replace(/^([123])/, '$1 '); // ... space between the number and book - e.g. '3 John'
     var   bookHoverText = `Go to the FireWithin ${bookLabel} page`;
     if (archived) {
       bookHoverText += ` (although this series has been archived)`; // add additional detail for archived entries
     }
-    var   bookLink      = `<a title="${bookHoverText}" href="${book}.html">${bookLabel}</a>`
+    if (sermonSeries === curSundayEntry || sermonSeries === curMidWeekEntry) {
+      bookLabel = `<r>${bookLabel}</r>`; // visually color current series in red
+    }
+    var bookLink = `<a title="${bookHoverText}" href="${book}.html">${bookLabel}</a>`
     if (archived) {
       bookLink = `<s>${bookLink}</s>`; // visually strike-out entries that have been archived
-    }
-    if (sermonSeries === curSundayEntry || sermonSeries === curMidWeekEntry) {
-      bookLink = `<r>${bookLink}</r>`; // visually color current series in red
     }
 
     // generate header when year changes
