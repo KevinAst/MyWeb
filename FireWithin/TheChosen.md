@@ -843,7 +843,7 @@ M{ sermonSeries({
 //?   scripture:          `jhn.12.12-36@@John 12:12-36##zec.9.9-10@@CR:Zechariah 9:9-10`,
       studyGuide:         `NONE`,
 //?   studyGuide:         `https://www.bible.com/reading-plans/58733-the-chosen-bibleproject-season-5-reading-plan/day/1@@Devo-1`,
-      date:               `11/15/2026`,
+      date:               `DeepDive:FZ_EQ-CbZ6w@@WomenSearched##AZLcEAsrUWQ@@ShmuelLied##swEmySev7VE@@JesusWarnedPeter`,
     },
     {
       id:                 `TC-S6-E4`, 
@@ -865,9 +865,19 @@ M{ sermonSeries({
 //?   scripture:          `jhn.12.12-36@@John 12:12-36##zec.9.9-10@@CR:Zechariah 9:9-10`,
       studyGuide:         `NONE`,
 //?   studyGuide:         `https://www.bible.com/reading-plans/58733-the-chosen-bibleproject-season-5-reading-plan/day/1@@Devo-1`,
-      date:               `DeepDive:abzdWLoYgOw@@HerodMocksJesus`,
+      date:               `11/22/2026`,
     },
-    { divider: `Episode 6 will be available on 12/06/2026`,},
+    {
+      id:                 `TC-S6-E6`, 
+      sermon:             `https://www.amazon.com/gp/video/detail/0GXNEBS5RSGEEUME4JRGNOV8XR?&ref_=atv_plr_detail_play@@7:00am-8:30am`,
+//?   sermon:             `https://watch.thechosen.tv/video/184683621777@@Entry`,
+//?   extraSermonLink:    `https://watch.thechosen.tv/video/184683636503@@&#10022;RoundTable&#10022;`,
+      desc:               `The hour has come. Season 6 captures Jesus' final day through the eyes of those who love Him-and those who condemn Him. In the face of loneliness and death, He stands resolute in His plan that has always led to one place: the cross.`,
+//?   scripture:          `jhn.12.12-36@@John 12:12-36##zec.9.9-10@@CR:Zechariah 9:9-10`,
+      studyGuide:         `NONE`,
+//?   studyGuide:         `https://www.bible.com/reading-plans/58733-the-chosen-bibleproject-season-5-reading-plan/day/1@@Devo-1`,
+      date:               `12/06/2026`,
+    },
     { divider: `The Chosen Season 6 Finale (The Crucifixion)<br/>will be initially released in Theaters on 03/12/2027`,},
   ]
 }) }M
