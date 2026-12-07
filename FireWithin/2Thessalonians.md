@@ -159,5 +159,6 @@ M{ sermonSeries({
     { id: `20261108`, sermon: `Seasons of Suffering`,                      scripture: `2th.1@@2 Thessalonians 1`,       },
     { id: `20261115`, sermon: `The Apostasy & the Antichrist - Part 1/2`,  scripture: `2th.2@@2 Thessalonians 2:1–12`,  },
     { id: `20261122`, sermon: `The Apostasy & the Antichrist - Part 2/2`,  scripture: `2th.2@@2 Thessalonians 2:1-12`,  },
+    { id: `20261206`, sermon: `Can You Be a Christian Socialist?`,         scripture: `2th.3@@2 Thessalonians 3##act.4.32-35@@CR:Acts 4:32-35`,  },
   ]
 }) }M

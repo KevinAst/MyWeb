@@ -93,6 +93,7 @@ M{ sermonSeries({
     { id: `20260517`, sermon: `America’s Christian Heritage`,                                         scripture: `psa.33@@Psalm 33`,            studyGuide: `NONE`  },
     { id: `20260705`, sermon: `Celebrating America 250 (Eric Metaxas)`,                                                                         studyGuide: `NONE`, },
 { id: `XTRA20261110`, sermon: `YT:JcRd3tFVKFU@@Pastor Gary's Perspective on The Midterm Elections`,                                             studyGuide: `NONE`, date:`11/10/2026`, },
+    { id: `20261206`, sermon: `Can You Be a Christian Socialist?`,                                    scripture: `2th.3@@2 Thessalonians 3##act.4.32-35@@CR:Acts 4:32-35`,      },
   ]
 }) }M
 

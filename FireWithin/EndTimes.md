@@ -35,5 +35,6 @@ M{ sermonSeries({
     { id: `20260920`, sermon: `Confronting our pagan gods by Prayer (Dr. Erwin Lutzer)`,             scripture: `1ki.18.20-40@@1 Kings 18:20-40`, studyGuide: `NONE`, },
     { id: `20261025`, sermon: `What’s the Truth about Israel? (Pastor Gary talks with Mike Huckabee, U.S. Ambassador to Israel - on site in Jerusalem)`, studyGuide: `NONE`, },
 { id: `XTRA20261110`, sermon: `YT:JcRd3tFVKFU@@Pastor Gary's Perspective on The Midterm Elections`,                                               studyGuide: `NONE`, date:`11/10/2026`, },
+    { id: `20261206`, sermon: `Can You Be a Christian Socialist?`,                                   scripture: `2th.3@@2 Thessalonians 3##act.4.32-35@@CR:Acts 4:32-35`,      },
   ]
 }) }M
