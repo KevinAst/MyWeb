@@ -322,8 +322,11 @@ which I named this Study Guide - "Fire Within".
 
 > For a full explanation of this concept, please listen to
 > Pastor Gary Hamrick's M{ sermonLink(`20151104@@Sermon in Acts 2:1-13`) }M
-> 
 > Be sure to listen all the way through to the very end _(the BEST PART)_!
+>
+> Also, the [God's Perspective](https://www.youtube.com/@GodsPerspective10)
+> ministry has an excellent explanation of this concept here:
+> <br/>[How to Be Filled With the Holy Spirit Every Single Day](https://www.youtube.com/watch?v=c7K74bLNSSM )
 
 I am certainly not perfect.  I have and will have a long way to go in
 solidifying my relationship with God.  But this was a step in
