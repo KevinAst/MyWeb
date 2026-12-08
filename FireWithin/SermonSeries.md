@@ -10,6 +10,10 @@ At any given time, there are two active sermon series:
 - one for **Sundays** 
 - and the other for **Mid Week**.
 
+> Of course, you can explore any sermon series that interests you, based
+> on the book of the Bible you're studying!
+
+
 ### At a Glance
 
 {{book.divider_TOC}}
