@@ -854,7 +854,7 @@ M{ sermonSeries({
 //?   scripture:          `jhn.12.12-36@@John 12:12-36##zec.9.9-10@@CR:Zechariah 9:9-10`,
       studyGuide:         `NONE`,
 //?   studyGuide:         `https://www.bible.com/reading-plans/58733-the-chosen-bibleproject-season-5-reading-plan/day/1@@Devo-1`,
-      date:               `DeepDive:rAoYXdm4zPw@@JesusTrial##ivulJoIPRuAo@@JudasFriend?`,
+      date:               `DeepDive:rAoYXdm4zPw@@JesusTrial##ivulJoIPRuAo@@Judas`,
     },
     {
       id:                 `TC-S6-E5`, 
