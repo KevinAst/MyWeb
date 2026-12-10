@@ -1283,10 +1283,218 @@ M 21 THE CHOSEN SEASON 5 EPISODE 1 BREAKDOWN! Easter Eggs & Details You MISSED!
        always led to one place: the cross.
 
   > ChatGPT:
-    ??? MUCHO REFERENCES
-        ?? pull in content
-        ?? CONSIDER: would be NICE to enhance MACRO to support an OPTIONAL DESCRIPTION to scripture references
-           Matthew 26:47–56 - Judas betrays Jesus; Jesus is arrested.
+    . KJB: MY SUMMARY HERE:
+
+      ** KJB NOTE: Automate the scripture links using:
+                   c:/data/church/_devotionGH.txt ... see: "AUTOMATE SCRIPTURE LINKS"
+
+      ## Episode 1 - Dawning
+         ===================
+
+         KJB: Add Scriptures
+         *******************
+         Matthew 26:47-56
+         Mark 14:43-52
+         Luke 22:47-53
+         John 18:1-12
+
+         DO THIS: scripture: `mat.26.47-56@@Matthew 26:47-56##mrk.14.43-52@@CR:Mark 14:43-52##luk.22.47-53@@CR:Luke 22:47-53##jhn.18.1-12@@CR:John 18:1-12`,
+
+         Jesus' arrest and Judas' betrayal
+         
+         Primary Scripture References
+         
+      Y  - Matthew 26:47-56 — Judas betrays Jesus; Jesus is arrested.
+      Y  - Mark 14:43-52 — Jesus' arrest and the disciples flee.
+      Y  - Luke 22:47-53 — Judas' betrayal and Jesus' arrest.
+      Y  - John 18:1-12 — Jesus is betrayed and arrested in the garden.
+         
+         Additional Context
+         
+         - John 7:50-52 — Nicodemus previously challenges the religious leaders concerning their judgment of Jesus.
+         - John 19:38-42 — Nicodemus later assists Joseph of Arimathea in preparing Jesus' body for burial.
+         
+         Note: The confrontation between Nicodemus and the High Priest is a
+               dramatic development in the series, not an event specifically
+               recorded in Scripture.
+         
+      ## Episode 2 - 2:30am-4:00am
+         =========================
+         
+         KJB: Add Scriptures
+         *******************
+         John 18:12-14
+         John 18:19-24
+         Luke 22:54-55
+         Isaiah 53:7
+
+         DO THIS: scripture: `jhn.18.12-14@@John 18:12-14##jhn.18.19-24@@CR:John 18:19-24##luk.22.54-55@@CR:Luke 22:54-55##isa.53.7@@CR:Isaiah 53:7`,
+
+         Jesus before Annas
+         
+         Primary Scripture References
+         
+      Y  - John 18:12-14 — Jesus is taken to Annas, the father-in-law of Caiaphas.
+      Y  - John 18:19-24 — Annas questions Jesus; Jesus is subsequently sent to Caiaphas.
+      Y  - Luke 22:54-55 — Jesus is taken to the high priest's residence; Peter follows at a distance.
+         
+         Additional Context
+         
+         - John 11:49-53 — Caiaphas previously declares that it is better for one man to die for the people.
+      Y  - Isaiah 53:7 — The suffering servant remains silent before his accusers.
+         
+         Note: The conversations between Judas and John, and the women's
+               journey to Jerusalem, are not specifically recorded in the
+               biblical accounts.
+         
+      ## Episode 3 - 4:00am-5:00am
+         =========================
+
+         KJB: Add Scriptures
+         *******************
+         Matthew 26:57-68
+         Mark 14:53-65
+         Luke 22:54-62
+         John 18:15-18, 25-27  <<< SPECIAL ***********************
+         Isaiah 53:7
+         Psalm 22:6-8
+
+         DO THIS: scripture: `mat.26.57-68@@Matthew 26:57-68##mrk.14.53-65@@CR:Mark 14:53-65##luk.22.54-62@@CR:Luke 22:54-62##jhn.18.15-18@@CR:John 18:15-18##jhn.18.25-27@@25-27##isa.53.7@@CR:Isaiah 53:7##psa.22.6-8@@CR:Psalms 22:6-8`,
+         
+         Jesus before Caiaphas; Peter denies Jesus
+         
+         Primary Scripture References
+         
+      Y  - Matthew 26:57-68 — Jesus is brought before Caiaphas and the Sanhedrin.
+      Y  - Mark 14:53-65 — Jesus is questioned and condemned by the religious leaders.
+      Y  - Luke 22:54-62 — Peter denies Jesus three times.
+      Y  - John 18:15-18, 25-27 — Peter's three denials.
+         
+         Additional Context
+         
+      Y  - Isaiah 53:7 — The Messiah remains silent before his accusers.
+      Y  - Psalm 22:6-8 — A prophetic description of the suffering and humiliation of the Messiah.
+
+         
+      ## Episode 4 - 5:00am-6:00am
+         =========================
+
+         KJB: Add Scriptures
+         *******************
+         Matthew 27:1-10
+         Mark 15:1
+         Luke 22:66-71
+         Zechariah 11:12-13
+         Acts 1:16-20
+
+         DO THIS: scripture: `mat.27.1-10@@Matthew 27:1-10##mrk.15.1@@CR:Mark 15:1##luk.22.66-71@@CR:Luke 22:66-71##zec.11.12-13@@CR:Zechariah 11:12-13##act.1.16-20@@CR:Acts 1:16-20`,
+         
+         Jesus' final questioning before the religious leaders; Judas' remorse
+         
+         Primary Scripture References
+         
+      Y  - Matthew 27:1-10 — Judas regrets his betrayal, returns the silver, and takes his own life.
+      Y  - Mark 15:1 — The religious leaders deliver Jesus to Pilate.
+      Y  - Luke 22:66-71 — Jesus is brought before the council, where He identifies Himself as the Son of God.
+         
+         Additional Context
+         
+      Y  - Zechariah 11:12-13 — The thirty pieces of silver associated with the betrayal.
+      Y  - Acts 1:16-20 — Peter later recounts Judas' betrayal and death.
+
+         Note: The dramatic involvement of Nicodemus in the proceedings is
+               not recorded in the Gospel accounts.
+         
+      ## Episode 5 - 6:00am-7:00am
+         =========================
+
+         KJB: Add Scriptures
+         *******************
+         Matthew 27:11-26
+         Mark 15:1-15
+         Luke 23:1-25
+         John 18:28-40
+         John 19:1-16
+         Isaiah 53:3-6
+
+         DO THIS: scripture: `mat.27.11-26@@Matthew 27:11-26##mrk.15.1-15@@CR:Mark 15:1-15##luk.23.1-25@@CR:Luke 23:1-25##jhn.18.28-40@@CR:John 18:28-40##jhn.19.1-16@@CR:John 19:1-16##isa.53.3-6@@CR:Isaiah 53:3-6`,
+         
+         Jesus before Pilate; condemnation and crucifixion sentence
+         
+         Primary Scripture References
+         
+      Y  - Matthew 27:11-26 — Jesus before Pilate; Barabbas is released.
+      Y  - Mark 15:1-15 — Pilate questions Jesus and ultimately yields to the crowd.
+      Y  - Luke 23:1-25 — Jesus before Pilate and Herod; Barabbas is released.       <<< YouVersion BUG: `luk.23.1-25@@CR:Luke 23:1-25` IS CORRECT, but YouVersion SAYS: No Available Verses ... https://www.bible.com/bible/116/LUK.23.1-25.NLT
+      Y  - John 18:28-40 — Jesus' questioning by Pilate and the discussion of His kingdom.
+         
+         Additional Context
+         
+      Y  - John 19:1-16 — Jesus is scourged, mocked, and ultimately sentenced to crucifixion.
+      Y  - Isaiah 53:3-6 — The suffering servant bears the sins of others.
+
+      ## Episode 6 - 7:00am-8:30am
+         =========================
+
+         KJB: Add Scriptures
+         *******************
+         Matthew 27:27-32
+         Mark 15:16-21
+         Luke 23:26-31
+         John 19:1-17
+         Isaiah 50:6
+         Isaiah 52:13-53:12  <<< SPECIAL *********************** USED: 52:13-15, 53
+         Psalm 22:16-18
+
+         DO THIS: scripture: `mat.27.27-32@@Matthew 27:27-32##mrk.15.16-21@@CR:Mark 15:16-21##luk.23.26-31@@CR:Luke 23:26-31##jhn.19.1-17@@CR:John 19:1-17##isa.50.6@@CR:Isaiah 50:6##isa.52.13-15@@CR:Isaiah 52:13-15##isa.53@@53##psa.22.16-18@@CR:Psalms 22:16-18`,
+         
+         Scourging, humiliation, and the journey toward Golgotha
+         
+         Primary Scripture References
+         
+      Y  - Matthew 27:27-32 — Jesus is mocked by the Roman soldiers; Simon of Cyrene is compelled to carry His cross.
+      Y  - Mark 15:16-21 — Jesus is mocked and Simon carries His cross.
+      Y  - Luke 23:26-31 — Simon carries the cross; Jesus speaks to the women of Jerusalem.
+      Y  - John 19:1-17 — Jesus is scourged, mocked, presented to the crowd, and sentenced to crucifixion.
+         
+         Additional Context
+         
+      Y  - Isaiah 50:6 — The suffering servant gives His back to those who strike Him.
+      Y  - Isaiah 52:13-53:12 — The prophecy of the suffering servant.
+      Y  - Psalm 22:16-18 — Prophetic imagery associated with the crucifixion.
+
+         Note: Episode 6 concludes with Jesus beginning His journey toward
+               Golgotha. The actual crucifixion is covered in the subsequent
+               portion of the season.
+         
+         
+      ## A chronological overview
+         ========================
+         
+         Here is a quick reference showing how the six episodes fit into the overall Passion narrative.
+         
+         | Episode | Major Biblical Event                     |
+         | ------- | ---------------------------------------- |
+         | 1       | Arrest of Jesus in Gethsemane            |
+         | 2       | Jesus questioned by Annas                |
+         | 3       | Jesus before Caiaphas; Peter's denials   |
+         | 4       | Council hearing; Judas' death            |
+         | 5       | Jesus before Pilate and Herod; condemned |
+         | 6       | Scourging; journey toward Golgotha       |
+         
+         A suggestion for FireWithin: I would use the four Gospels as the
+         primary references for each episode and keep the Old Testament
+         prophecies in a separate *Additional Context* or *Digging Deeper*
+         subsection.
+         
+         That would give readers a direct path to the biblical narrative
+         while also helping them understand how the events fulfill the
+         prophecies concerning the Messiah.
+         
+         It is particularly meaningful that the four Gospel writers provide
+         complementary perspectives on these final hours of Jesus' earthly
+         ministry.
+
 
 
 
