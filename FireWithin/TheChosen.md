@@ -854,7 +854,7 @@ M{ sermonSeries({
       scripture:          `mat.27.1-10@@Matthew 27:1-10##mrk.15.1@@CR:Mark 15:1##luk.22.66-71@@CR:Luke 22:66-71##zec.11.12-13@@CR:Zechariah 11:12-13##act.1.16-20@@CR:Acts 1:16-20`,
       studyGuide:         `NONE`,
 //?   studyGuide:         `https://www.bible.com/reading-plans/58733-the-chosen-bibleproject-season-5-reading-plan/day/1@@Devo-1`,
-      date:               `DeepDive:rAoYXdm4zPw@@JesusTrial##ivulJoIPRuAo@@Judas`,
+      date:               `DeepDive:rAoYXdm4zPw@@JesusTrial##ivulJoIPRuAo@@Judas##2uiun3Oofx8@@PeterVsJudas`,
     },
     {
       id:                 `TC-S6-E5`, 
