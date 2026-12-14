@@ -27,8 +27,8 @@ document.addEventListener("DOMContentLoaded", function() {
 > **<mark>Why this summary exits ...</mark>**
 > <br/>
 > <br/> **Pages:  19**           _... in this summary!_
-> <br/> **Albums: 630            _... categorized below!!_
-> <br/> **Photos: 51,344**       _... Yikes!!!_
+> <br/> **Albums: 631            _... categorized below!!_
+> <br/> **Photos: 51,378**       _... Yikes!!!_
 > <br/> **Photos Start in 2017** _... some digitized from 1979 and before_
 
 
@@ -460,6 +460,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
 
 - 2026: [Christmas 2026](https://photos.google.com/share/AF1QipNmaYDuU5czu14Nt3saDfe1zM7Xg4bAaWuedk69OPAnyxnVRaV0650ZNlUlKoTikw?key=am4tMnNoZGZGTnpkcW5UOUM4ZkxXX1Nla1p5eV9n) _(?? pics)_
+- 2026: [Chandler Christmas Caroling/Fellowship 12/12/2026](https://photos.google.com/share/AF1QipPoxMDjE9WkNcpeW-yCrDSBrh9CWjMcMtktb8Ya9Tm1YYbeFQvV-jZSdbgKPkA0Rg?key=c3NmekR6VzhkaHczTEFVb1pHUE1yRF9pNkF1MDZB) _(34 pics)_
 
 
 - 2025: [Christmas 2025](https://photos.google.com/share/AF1QipPduoDXVIFxpSlboCsgOZ8nQ7b6IDGLZMzYyHD4-KumbacJQmmJezVPYFxgWIZUjw?key=X1NjbU9fWjZ2bF8xZU11M0hzbGhBekVCV2hIdUdn) _(555 pics)_
@@ -1278,6 +1279,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
 ### First Baptist
 
+- 2026 12: [Chandler Christmas Caroling/Fellowship 12/12/2026](https://photos.google.com/share/AF1QipPoxMDjE9WkNcpeW-yCrDSBrh9CWjMcMtktb8Ya9Tm1YYbeFQvV-jZSdbgKPkA0Rg?key=c3NmekR6VzhkaHczTEFVb1pHUE1yRF9pNkF1MDZB) _(34 pics)_
 - 2026 11: [Singing Bible in Pre-Service? (11/09/2026)](https://photos.google.com/share/AF1QipMsaDXJcOldNAclVApG6ZNLz8CXfmjWLk48AJfC1fx8YxiXGK0K04Txvn4SktbFOQ?key=Yl81RmJ6RWNyRFo1c3FJUTV2YUZQNkl2Wl9WYlV3) _(2 pics)_
 - 2026 05: [Benjamin's last Sunday before NYC Internship](https://photos.google.com/share/AF1QipM_VX7UwiiL4Ih6RJSd_9vfkYnKZbz-44FPUHitHbPThmp7-60ZUIvkO-WAcw8dzg?key=UzR5Y0QwY1VmT19Zald4WVpEaVBxa0M3Ym0yNzln) _(16 pics)_
 - 2026 05: [Benjamin Kofi Essilfie - Masters Degree Graduation](https://photos.google.com/share/AF1QipMeHKCRJ1K1jrnvAvlHJ6OAP2-GLE8OGWKjTg3-wdLcCklDerqV9Rwingbqzaq9Pg?key=T0RmWEllT0piQTY4Qi1EaTNhSXZoaDdwRVdmMXln) _(53 pics)_
