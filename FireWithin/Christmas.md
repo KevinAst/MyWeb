@@ -62,10 +62,10 @@ M{ sermonSeries({
       studyGuide: `NONE`,
     },
     {                 divider: `2025` },
-    { id: `20251207`, sermon: `The Fall and Rising of Many (Pastor Austin Hamrick)`, scripture: `luk.2.25-35@@Luke 2:25-35`, },
-    { id: `20251224`, sermon: `<r>I’ll Be Home for Christmas</r>`,                   scripture: `luk.2.1-14@@Luke 2:1-14`,   },
-    { id: `20251228`, sermon: `Mystery of the Magi (Pastor Tyler Hamrick)`,          scripture: `mat.2@@Matthew 2`,          },
+    { id: `20251207`, sermon: `The Fall and Rising of Many (Pastor Austin Hamrick)`, scripture: `luk.2.25-35@@Luke 2:25-35`,   },
+    { id: `20251224`, sermon: `<r>I’ll Be Home for Christmas</r>`,                   scripture: `luk.2.1-14@@Luke 2:1-14`,     },
+    { id: `20251228`, sermon: `Mystery of the Magi (Pastor Tyler Hamrick)`,          scripture: `mat.2@@Matthew 2`,            },
     {                 divider: `2026` },
-    { id: `20261213`, sermon: `A Hanukkah Christmas`,                                scripture: `jhn.10@@John 10`,           },
+    { id: `20261213`, sermon: `A Hanukkah Christmas`,                                scripture: `jhn.10.22-28@@John 10:22-28`, },
   ]
 }) }M
