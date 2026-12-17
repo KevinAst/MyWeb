@@ -821,7 +821,7 @@ M{ sermonSeries({
       scripture:          `mat.26.47-56@@Matthew 26:47-56##mrk.14.43-52@@CR:Mark 14:43-52##luk.22.47-53@@CR:Luke 22:47-53##jhn.18.1-12@@CR:John 18:1-12`,
       studyGuide:         `NONE`,
 //?   studyGuide:         `https://www.bible.com/reading-plans/58733-the-chosen-bibleproject-season-5-reading-plan/day/1@@Devo-1`,
-      date:               `DeepDive:HT7_GdaUcek@@Overview##ZexYuJVHBSI@@Nicodemus##ASFwG5WTlyM@@JesusClaim##46s-5LCNY20@@MalchusHealed`,
+      date:               `DeepDive:HT7_GdaUcek@@Overview##pFVqIgnHqmM@@AngelsExplained##ZexYuJVHBSI@@Nicodemus##ASFwG5WTlyM@@JesusClaim##46s-5LCNY20@@MalchusHealed`,
     },
     {
       id:                 `TC-S6-E2`, 
@@ -854,7 +854,7 @@ M{ sermonSeries({
       scripture:          `mat.27.1-10@@Matthew 27:1-10##mrk.15.1@@CR:Mark 15:1##luk.22.66-71@@CR:Luke 22:66-71##zec.11.12-13@@CR:Zechariah 11:12-13##act.1.16-20@@CR:Acts 1:16-20`,
       studyGuide:         `NONE`,
 //?   studyGuide:         `https://www.bible.com/reading-plans/58733-the-chosen-bibleproject-season-5-reading-plan/day/1@@Devo-1`,
-      date:               `DeepDive:rAoYXdm4zPw@@JesusTrial##ivulJoIPRuAo@@Judas##2uiun3Oofx8@@PeterVsJudas`,
+      date:               `DeepDive:rAoYXdm4zPw@@JesusTrial##ivulJoIPRuAo@@Judas##2uiun3Oofx8@@PeterVsJudas##HWnkhEiGvS0@@Matthias##56x9tKfrhGU@@BigJamesPainting`,
     },
     {
       id:                 `TC-S6-E5`, 
@@ -865,7 +865,7 @@ M{ sermonSeries({
       scripture:          `mat.27.11-26@@Matthew 27:11-26##mrk.15.1-15@@CR:Mark 15:1-15##luk.23.1-25@@CR:Luke 23:1-25##jhn.18.28-40@@CR:John 18:28-40##jhn.19.1-16@@CR:John 19:1-16##isa.53.3-6@@CR:Isaiah 53:3-6`,
       studyGuide:         `NONE`,
 //?   studyGuide:         `https://www.bible.com/reading-plans/58733-the-chosen-bibleproject-season-5-reading-plan/day/1@@Devo-1`,
-      date:               `11/22/2026`,
+      date:               `DeepDive:FI7feRDWu0Q@@PilatesWife##hyLHm6S5PCs@@Herod##4JvbgVf8NJM@@Atticus`,
     },
     {
       id:                 `TC-S6-E6`, 
