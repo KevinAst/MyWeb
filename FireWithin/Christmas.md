@@ -54,10 +54,13 @@ M{ sermonSeries({
     { id: `20231224`, sermon: `No Greater Gift`,                        scripture: `isa.9.6-7@@Isaiah 9:6-7`,  studyGuide: `NONE`, },
     {                 divider: `2024` },
     { id: `20241224`, 
-      sermon: `in-the-fullness-of-time@@<r>In the Fullness of Time</r>
-<br/>&nbsp;&nbsp;Wow: 38,000 people watched (19K in-house, 19K on-line)
-<br/>&nbsp;&nbsp;And: 673 people saved (512 in-house, 162 on-line)
-<br/>&nbsp;&nbsp;Over: 10 services`,
+      sermon: `in-the-fullness-of-time@@<r>In the Fullness of Time</r>`,
+      extraSermonLink: `TXT@@
+Wow: Over 10 services ...
+<ul>
+<li>70,000 people watched<br/>(<i>19K in-house, 51K on-line</i>)</li>
+<li>and 673 people saved<br/>(<i>512 in-house, 162 on-line</i>)</li>
+</ul>`,
       scripture: `luk.2.1-14@@Luke 2:1-14`,
       studyGuide: `NONE`,
     },
@@ -66,6 +69,6 @@ M{ sermonSeries({
     { id: `20251224`, sermon: `<r>I’ll Be Home for Christmas</r>`,                   scripture: `luk.2.1-14@@Luke 2:1-14`,     },
     { id: `20251228`, sermon: `Mystery of the Magi (Pastor Tyler Hamrick)`,          scripture: `mat.2@@Matthew 2`,            },
     {                 divider: `2026` },
-    { id: `20261213`, sermon: `A Hanukkah Christmas`,                                scripture: `jhn.10.22-28@@John 10:22-28`, },
+    { id: `20261213`, sermon: `A Hanukkah Christmas`,                                scripture: `jhn.10.22-28@@John 10:22-28`, studyGuide: `NONE`, },
   ]
 }) }M
