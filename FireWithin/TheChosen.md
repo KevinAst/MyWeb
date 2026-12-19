@@ -843,7 +843,7 @@ M{ sermonSeries({
       scripture:          `mat.26.57-68@@Matthew 26:57-68##mrk.14.53-65@@CR:Mark 14:53-65##luk.22.54-62@@CR:Luke 22:54-62##jhn.18.15-18@@CR:John 18:15-18##jhn.18.25-27@@25-27##isa.53.7@@CR:Isaiah 53:7##psa.22.6-8@@CR:Psalms 22:6-8`,
       studyGuide:         `NONE`,
 //?   studyGuide:         `https://www.bible.com/reading-plans/58733-the-chosen-bibleproject-season-5-reading-plan/day/1@@Devo-1`,
-      date:               `DeepDive:FZ_EQ-CbZ6w@@WomenSearched##AZLcEAsrUWQ@@ShmuelLied##swEmySev7VE@@ShmuelSavePeter`,
+      date:               `DeepDive:FZ_EQ-CbZ6w@@WomenSearched##AZLcEAsrUWQ@@ShmuelLied##swEmySev7VE@@ShmuelSavePeter##ABR4Kz5XS1s@@JudasMindset`,
     },
     {
       id:                 `TC-S6-E4`, 
@@ -865,7 +865,7 @@ M{ sermonSeries({
       scripture:          `mat.27.11-26@@Matthew 27:11-26##mrk.15.1-15@@CR:Mark 15:1-15##luk.23.1-25@@CR:Luke 23:1-25##jhn.18.28-40@@CR:John 18:28-40##jhn.19.1-16@@CR:John 19:1-16##isa.53.3-6@@CR:Isaiah 53:3-6`,
       studyGuide:         `NONE`,
 //?   studyGuide:         `https://www.bible.com/reading-plans/58733-the-chosen-bibleproject-season-5-reading-plan/day/1@@Devo-1`,
-      date:               `DeepDive:FI7feRDWu0Q@@PilatesWife##hyLHm6S5PCs@@Herod##4JvbgVf8NJM@@Atticus`,
+      date:               `DeepDive:FI7feRDWu0Q@@PilatesWife##hyLHm6S5PCs@@Herod##4JvbgVf8NJM@@Atticus##kJTlZgwkX4I@@Caiaphas##dEptdAkRoBA@@WhyPilateWashedHands`,
     },
     {
       id:                 `TC-S6-E6`, 
