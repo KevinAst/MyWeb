@@ -115,7 +115,10 @@ Site: <a title="Launch this site in a new window" target="_blank" href="https://
 > - Select a Book of the Bible (or a Topic/Journey)
 > - and listen
 
-NOTE: Works best through the [installed app](https://throughtheword.org/platforms/) :-)
+NOTE: This resource works best through the [installed app](https://throughtheword.org/platforms/) :-)
+
+Discover the inspiring journey of Through the Word: 
+- [The Story Behind Through the Word](https://www.youtube.com/watch?v=OElc7k0MKxE)
 
 
 
