@@ -70,5 +70,6 @@ Wow: Over 10 services ...
     { id: `20251228`, sermon: `Mystery of the Magi (Pastor Tyler Hamrick)`,          scripture: `mat.2@@Matthew 2`,            },
     {                 divider: `2026` },
     { id: `20261213`, sermon: `A Hanukkah Christmas`,                                scripture: `jhn.10.22-28@@John 10:22-28`, studyGuide: `NONE`, },
+    { id: `20261220`, sermon: `The Messiah Prophecy (Pastor Austin Hamrick)`,        scripture: `isa.9@@Isaiah 9`,             studyGuide: `NONE`  },
   ]
 }) }M
