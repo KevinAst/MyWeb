@@ -865,7 +865,7 @@ M{ sermonSeries({
       scripture:          `mat.27.11-26@@Matthew 27:11-26##mrk.15.1-15@@CR:Mark 15:1-15##luk.23.1-25@@CR:Luke 23:1-25##jhn.18.28-40@@CR:John 18:28-40##jhn.19.1-16@@CR:John 19:1-16##isa.53.3-6@@CR:Isaiah 53:3-6`,
       studyGuide:         `NONE`,
 //?   studyGuide:         `https://www.bible.com/reading-plans/58733-the-chosen-bibleproject-season-5-reading-plan/day/1@@Devo-1`,
-      date:               `DeepDive:FI7feRDWu0Q@@PilatesWife##hyLHm6S5PCs@@Herod##4JvbgVf8NJM@@Atticus##kJTlZgwkX4I@@Caiaphas##dEptdAkRoBA@@WhyPilateWashedHands`,
+      date:               `DeepDive:FI7feRDWu0Q@@PilatesWife##hyLHm6S5PCs@@Herod##4JvbgVf8NJM@@Atticus##kJTlZgwkX4I@@JesusFriendsTurn##dEptdAkRoBA@@WhyPilateWashedHands`,
     },
     {
       id:                 `TC-S6-E6`, 
@@ -876,7 +876,7 @@ M{ sermonSeries({
       scripture:          `mat.27.27-32@@Matthew 27:27-32##mrk.15.16-21@@CR:Mark 15:16-21##luk.23.26-31@@CR:Luke 23:26-31##jhn.19.1-17@@CR:John 19:1-17##isa.50.6@@CR:Isaiah 50:6##isa.52.13-15@@CR:Isaiah 52:13-15##isa.53@@53##psa.22.16-18@@CR:Psalms 22:16-18`,
       studyGuide:         `NONE`,
 //?   studyGuide:         `https://www.bible.com/reading-plans/58733-the-chosen-bibleproject-season-5-reading-plan/day/1@@Devo-1`,
-      date:               `12/06/2026`,
+      date:               `DeepDive:X5MQLA_KZyU@@Luke##FsyN9N84zPc@@HowCrucifixionWorks##kPNLVeu5T18@@QuintusRevenge##PC-JDvGQ-Qs@@StationsOfTheCross`,
     },
     { divider: `The Chosen Season 6 Finale (The Crucifixion)<br/>will be initially released in Theaters on 03/12/2027`,},
   ]
