@@ -71,5 +71,7 @@ Wow: Over 10 services ...
     {                 divider: `2026` },
     { id: `20261213`, sermon: `A Hanukkah Christmas`,                                scripture: `jhn.10.22-28@@John 10:22-28`, studyGuide: `NONE`, },
     { id: `20261220`, sermon: `The Messiah Prophecy (Pastor Austin Hamrick)`,        scripture: `isa.9@@Isaiah 9`,             },
+    { id: `20261224`, sermon: `<r>Jesus, Immanuel</r>`,                              scripture: `mat.1.18-25@@Matthew 1:18-25`, studyGuide: `NONE`, },
+    { id: `20261227`, sermon: `Losing Sight of Jesus (Pastor Tyler Hamrick)`,        scripture: `luk.2.41-52@@Luke 2:41-52`,    studyGuide: `NONE`, },
   ]
 }) }M
